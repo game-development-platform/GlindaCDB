@@ -111,6 +111,10 @@ plain name with the cropID, doc and Finding.
     substitute, part-ripe (~Sep-Dec) for juice, and ripe/orange (~Dec-Jan) eaten raw — so taking a fruit
     green for acid precludes its sweet ripe use (the "maturity chosen per harvest" sub-pattern, as with
     seed lotus below).
+  - `wheat_spelt` (`wheat-spelt.md`, Finding 3): a spelt crop harvested **half-ripe (~late June-July) and
+    kiln-dried for Grünkern** (green spelt) cannot then ripen for mature grain — one crop, two
+    mutually-exclusive maturity-staged products from a cereal (the same "maturity chosen per harvest"
+    sub-pattern as shiikuwasha, here with a roasting/kilning step on the green take).
 - **Seen in (imported):** bitter orange (blossoms for neroli are taken at the cost of fruit); coconut
   (a tapped spadix sets no nuts); date palm (trunk tapping means no dates for 2-4 years and can kill the
   palm); okra (pod vs seed); giant granadilla (immature vegetable vs ripe fruit); cassava (five leaf cuts

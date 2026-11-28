@@ -35,6 +35,23 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### wheat_spelt (2026-11-28)
+
+First research of `wheat-spelt.md` (*Triticum spelta*), the hexaploid hulled
+spelt, deferring shared *Triticum* biology to `wheat.md`. Strong on genome/origin,
+Grünkern and baking quality; thin on absolute yield/composition and the Grünkern
+protected-origin status.
+
+- [ ] **`wheat_spelt--yield-composition`** (Online): an absolute spelt yield (t/ha)
+  and a clean per-100 g composition.
+  - **Needed for:** the Yield and Composition bullets (Finding 4) [2][3].
+- [ ] **`wheat_spelt--grunkern-pdo`** (Online): whether Grünkern carries a PGI/PDO
+  (e.g. "Fränkischer Grünkern") — if so it is a schema Entry 66 case.
+  - **Needed for:** the Grünkern product note (Finding 3) [2].
+- [ ] **`wheat_spelt--origin`** (Library): the European-vs-Asian spelt origin
+  question (independent secondary hybridisation vs shared bread-wheat ancestry).
+  - **Needed for:** Finding 2 [1].
+
 ### wheat_emmer (2026-11-28)
 
 First research of `wheat-emmer.md` (*Triticum dicoccum*), the tetraploid hulled

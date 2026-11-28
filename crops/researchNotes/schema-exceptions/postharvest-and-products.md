@@ -234,6 +234,10 @@ plain name with the cropID, doc and Finding.
     **below bread wheat but above einkorn**, bakeable but giving poorer leavened loaves than modern wheat;
     the gluten structure, not the amount, again sets the baking quality (completing the wheat spectrum
     bread > durum > emmer > einkorn).
+  - `wheat_spelt` (`wheat-spelt.md`, Finding 4): the ploidy-doesn't-decide case — spelt shares bread
+    wheat's **hexaploid AABBDD genome** yet bakes worse, because it carries **more gliadin and lacks key
+    glutenin bands**, giving weaker, more extensible dough and lower loaf volume (so it also suits
+    crackers/cookies); higher protein than bread wheat does not rescue the structure.
 - **Seen in (imported):** edible canna (30-100 µm granules, among the largest known; fast settling, clear
   firm gels for glass noodles) vs arrowroot (fine granules).
 - **Possible home:** a note under "Composition".
