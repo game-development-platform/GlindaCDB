@@ -226,6 +226,10 @@ plain name with the cropID, doc and Finding.
     structure** (milled to coarse semolina, not fine flour) and its gluten make it the pasta wheat, where
     bread wheat's softer, D-genome gluten makes the bread; the yellow carotenoid pigment is a further
     structural/quality trait no composition amount captures.
+  - `wheat_einkorn` (`wheat-einkorn.md`, Finding 3): the weak-gluten pole — einkorn's **gliadin-over-
+    glutenin gluten structure** gives a very low gluten index, so despite high protein it makes sticky,
+    poorly-rising dough and is confined to cookies, unleavened foods and dry pasta rather than leavened
+    bread; the glutenin/gliadin ratio, not the protein amount, is the determinant.
 - **Seen in (imported):** edible canna (30-100 µm granules, among the largest known; fast settling, clear
   firm gels for glass noodles) vs arrowroot (fine granules).
 - **Possible home:** a note under "Composition".

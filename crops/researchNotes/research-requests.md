@@ -35,6 +35,23 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### wheat_einkorn (2026-11-28)
+
+First research of `wheat-einkorn.md` (*Triticum monococcum*), the diploid hulled
+einkorn, as a focused species doc deferring shared *Triticum* biology to
+`wheat.md`. Strong on genome, gluten and the heritage/marginal-land niche; thin on
+quantitative yield and dehulling.
+
+- [ ] **`wheat_einkorn--yield`** (Online): an absolute einkorn yield figure (t/ha)
+  on marginal vs good land, beyond the "~30-60% below common wheat" relative.
+  - **Needed for:** the Yield bullet (Finding 4) [2][3].
+- [ ] **`wheat_einkorn--dehulling`** (Library): dehulling yield fractions and
+  labour for hulled wheats (shared with emmer/spelt).
+  - **Needed for:** the Labor/Uses dehulling detail (Finding 2) [1].
+- [ ] **`wheat_einkorn--gluten-clinical`** (Library): clinical studies on whether
+  einkorn's lower immunostimulatory-peptide content has any safety significance.
+  - **Needed for:** the coeliac honesty note (Finding 3) [2].
+
 ### wheat_durum_spring (2026-11-28)
 
 First research of `wheat-durum-spring.md`, the spring-habit durum sub-row,
