@@ -217,6 +217,11 @@ plain name with the cropID, doc and Finding.
     percentage alone, decide whether a wheat becomes bread flour (hard, strong gluten), pasta semolina
     (durum, hardest) or cake/pastry flour (soft, weak gluten); the elastic gluten network is itself a
     structural property no "amount" captures.
+  - `wheat_bread` (`wheat-bread.md`, Finding 1): the mechanistic instance — bread wheat's D-genome
+    **HMW glutenin subunits at *Glu-D1*** (allele structure, e.g. Dx5+Dy10 vs Dx2+Dy12) set dough
+    strength and loaf volume, and large loaves need an elasticity/extensibility *balance* rather than
+    maximum strength; the glutenin-subunit composition, a structural/genetic trait, is the quality
+    determinant, not the protein amount.
 - **Seen in (imported):** edible canna (30-100 µm granules, among the largest known; fast settling, clear
   firm gels for glass noodles) vs arrowroot (fine granules).
 - **Possible home:** a note under "Composition".

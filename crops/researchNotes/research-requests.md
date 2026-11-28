@@ -35,6 +35,22 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### wheat_bread (2026-11-28)
+
+First research of `wheat-bread.md` (*Triticum aestivum*), the hexaploid common
+wheat, as a focused species doc deferring shared *Triticum* biology to `wheat.md`.
+Strong on the D-genome/bread-making quality and the market classes; thin on
+quantitative utilisation shares.
+
+- [ ] **`wheat_bread--class-utilisation`** (Online): USDA/ERS wheat utilisation
+  data by class and end use (bread vs pastry vs export shares).
+  - **Needed for:** turning the qualitative class uses into shares (Finding 2)
+    [3].
+- [ ] **`wheat_bread--glu-d1-baking`** (Library): a controlled hexaploid-vs-durum
+  baking study with *Glu-D1* subunits held constant.
+  - **Needed for:** firming the D-genome bread-quality claim beyond conflicting
+    introgression/near-isogenic abstracts (Finding 1) [2].
+
 ### wheat (2026-11-28)
 
 First research of `wheat.md` (*Triticum* spp., the genus-level umbrella row) after
