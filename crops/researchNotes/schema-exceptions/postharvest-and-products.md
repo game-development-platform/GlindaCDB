@@ -222,6 +222,10 @@ plain name with the cropID, doc and Finding.
     strength and loaf volume, and large loaves need an elasticity/extensibility *balance* rather than
     maximum strength; the glutenin-subunit composition, a structural/genetic trait, is the quality
     determinant, not the protein amount.
+  - `wheat_durum` (`wheat-durum.md`, Finding 1): the hard/pasta pole — durum's **hard, vitreous grain
+    structure** (milled to coarse semolina, not fine flour) and its gluten make it the pasta wheat, where
+    bread wheat's softer, D-genome gluten makes the bread; the yellow carotenoid pigment is a further
+    structural/quality trait no composition amount captures.
 - **Seen in (imported):** edible canna (30-100 µm granules, among the largest known; fast settling, clear
   firm gels for glass noodles) vs arrowroot (fine granules).
 - **Possible home:** a note under "Composition".

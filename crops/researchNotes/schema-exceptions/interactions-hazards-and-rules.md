@@ -171,6 +171,11 @@ plain name with the cropID, doc and Finding.
 
 - **Status:** OPEN (imported 2026-11-24).
 - **What doesn't fit:** hazards are recorded as properties of the crop. These come from the site.
+- **Seen in:**
+  - `wheat_durum` (`wheat-durum.md`, Finding 4): durum takes up **cadmium** from the soil into the grain
+    more than bread wheat does, enough to be a food-safety concern; a single locus (*Cdu1* on 5B) controls
+    ~80-90% of the variation via root-to-shoot transport, so low-cadmium cultivars are the main management
+    route — a site-sourced contaminant, varietally managed, concentrated in the edible grain.
 - **Seen in (imported):** Chinese water chestnut, lotus root, water spinach, watercress (fluke cysts from
   the water; pigs and manure close the loop); water spinach (heavy metals); mustard greens and brown
   mustard (cadmium uptake); arrowroot (lead arsenate left in the soil from past spraying).
@@ -213,6 +218,9 @@ plain name with the cropID, doc and Finding.
     Japan — a 2010 ordinance set demarcated regulated areas with mandatory destruction of infested trees
     and bans on moving host plant material; nationwide emergency control ended 31 March 2021 but movement
     restrictions still apply in the target areas.
+  - `wheat_durum` (`wheat-durum.md`, Finding 4): a **content limit** on the grain — the EU maximum for
+    **cadmium in durum grain is 0.18 mg/kg** (fresh weight), a product limit that drives the low-cadmium
+    breeding above.
   - Imported: mustard oil (erucic-acid limits); head mustard (fertilizer and pesticide intervals before
     harvest); wild rocket (EU leaf nitrate limit); makrut lime (leaf movement under a citrus-greening
     quarantine); bergamot (protected-origin yield cap of 40 t/ha); maypop (pharmacopoeia marker limit);

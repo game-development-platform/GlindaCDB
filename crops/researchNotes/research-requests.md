@@ -35,6 +35,25 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### wheat_durum (2026-11-28)
+
+First research of `wheat-durum.md` (*Triticum durum*), the tetraploid pasta wheat,
+as a focused species doc deferring shared *Triticum* biology to `wheat.md`. Strong
+on pasta quality, geography and the cadmium hazard; thin on durum-specific
+composition/yield and the salinity contrast.
+
+- [ ] **`wheat_durum--salinity-vs-bread`** (Online): a comparison of durum vs
+  bread-wheat salt tolerance (the D-genome Na-exclusion difference).
+  - **Needed for:** the Soil bullet, where durum's expected greater salt-
+    sensitivity was not sourced [4].
+- [ ] **`wheat_durum--composition-yield`** (Online): a clean durum-specific
+  per-100 g composition and a representative per-ha yield figure.
+  - **Needed for:** the Composition and Yield bullets (Findings 2-3) [1][2].
+- [ ] **`wheat_durum--pigment-gluten`** (Library): the γ-gliadin/LMW-glutenin and
+  carotenoid-retention pasta-quality literature in full.
+  - **Needed for:** resolving the debated gluten-marker/cooking-quality link
+    (Finding 2) [2].
+
 ### wheat_bread (2026-11-28)
 
 First research of `wheat-bread.md` (*Triticum aestivum*), the hexaploid common
