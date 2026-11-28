@@ -230,6 +230,10 @@ plain name with the cropID, doc and Finding.
     glutenin gluten structure** gives a very low gluten index, so despite high protein it makes sticky,
     poorly-rising dough and is confined to cookies, unleavened foods and dry pasta rather than leavened
     bread; the glutenin/gliadin ratio, not the protein amount, is the determinant.
+  - `wheat_emmer` (`wheat-emmer.md`, Finding 4): the intermediate point — emmer's gluten strength sits
+    **below bread wheat but above einkorn**, bakeable but giving poorer leavened loaves than modern wheat;
+    the gluten structure, not the amount, again sets the baking quality (completing the wheat spectrum
+    bread > durum > emmer > einkorn).
 - **Seen in (imported):** edible canna (30-100 µm granules, among the largest known; fast settling, clear
   firm gels for glass noodles) vs arrowroot (fine granules).
 - **Possible home:** a note under "Composition".

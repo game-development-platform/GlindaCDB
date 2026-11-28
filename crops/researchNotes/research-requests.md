@@ -35,6 +35,21 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### wheat_emmer (2026-11-28)
+
+First research of `wheat-emmer.md` (*Triticum dicoccum*), the tetraploid hulled
+emmer, deferring shared *Triticum* biology to `wheat.md`. Strong on ancestry,
+history and the Garfagnana/Ethiopia niches; thin on quantitative yield/composition
+and non-European cultivation.
+
+- [ ] **`wheat_emmer--ethiopia-india`** (Online): emmer cultivation and share in
+  Ethiopia (warka/dulse) and India, with production figures.
+  - **Needed for:** firming the ~7%-of-Ethiopian-wheat figure and the unsourced
+    Indian cultivation (Finding 4) [2].
+- [ ] **`wheat_emmer--composition-yield`** (Online): a clean emmer per-100 g
+  composition and a representative yield figure.
+  - **Needed for:** the Composition and Yield bullets (Finding 4) [2][3].
+
 ### wheat_einkorn (2026-11-28)
 
 First research of `wheat-einkorn.md` (*Triticum monococcum*), the diploid hulled

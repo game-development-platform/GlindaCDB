@@ -221,6 +221,9 @@ plain name with the cropID, doc and Finding.
   - `wheat_durum` (`wheat-durum.md`, Finding 4): a **content limit** on the grain — the EU maximum for
     **cadmium in durum grain is 0.18 mg/kg** (fresh weight), a product limit that drives the low-cadmium
     breeding above.
+  - `wheat_emmer` (`wheat-emmer.md`, Finding 4): a **protected-origin yield cap** — the Farro della
+    Garfagnana PGI permits a maximum of **2,500 kg/ha of dressed farro**, a limit on the harvest itself
+    (compare bergamot's 40 t/ha origin cap), alongside its place-of-origin rules (Entry 66).
   - Imported: mustard oil (erucic-acid limits); head mustard (fertilizer and pesticide intervals before
     harvest); wild rocket (EU leaf nitrate limit); makrut lime (leaf movement under a citrus-greening
     quarantine); bergamot (protected-origin yield cap of 40 t/ha); maypop (pharmacopoeia marker limit);
@@ -271,6 +274,9 @@ plain name with the cropID, doc and Finding.
     consistent bright-yellow, high-protein, strong-gluten quality is tied to that desert growing
     environment and commands an export premium (Italy the top buyer); the mark is held jointly by the
     Arizona and California grain bodies.
+  - `wheat_emmer` (`wheat-emmer.md`, Finding 4): **Farro della Garfagnana**, emmer with a protected
+    geographical indication (PGI/IGP) for the Garfagnana area of Tuscany, run by a growers' consortium —
+    a place-tied protected product (its yield cap is at Entry 64).
   - Imported: bergamot (protected origin; microclimate); arrowhead (a geographic indication, with intact
     sprouts as a grade).
 - **Possible home:** a "Protected origin" note under "Uses and processing".
