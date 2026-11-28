@@ -266,6 +266,11 @@ plain name with the cropID, doc and Finding.
   - `pear` (`pear.md`, Finding 7): Poiré Domfront AOC/PDO (at least 40% 'Plant de Blanc');
     Gloucestershire, Herefordshire and Worcestershire perry PGIs (Herefordshire: local perry pears only,
     up to 25% cider apple juice).
+  - `wheat_durum_spring` (`wheat-durum-spring.md`, Finding 3): **Desert Durum**, a certification-marked
+    spring durum limited to irrigated low-desert valleys of Arizona and southern California, whose
+    consistent bright-yellow, high-protein, strong-gluten quality is tied to that desert growing
+    environment and commands an export premium (Italy the top buyer); the mark is held jointly by the
+    Arizona and California grain bodies.
   - Imported: bergamot (protected origin; microclimate); arrowhead (a geographic indication, with intact
     sprouts as a grade).
 - **Possible home:** a "Protected origin" note under "Uses and processing".

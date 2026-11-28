@@ -7,7 +7,7 @@ No sanitized cereal crop files exist yet in this repository's `cereal/` subdirec
 | wheat | *Triticum spp.* | wheat.md | `wheat_bread`, `wheat_durum`, `wheat_einkorn`, `wheat_emmer`, `wheat_spelt`, `wheat_khorasan`, `wheat_club`, `triticale` | 2026-11-28 | RESEARCHED |
 | wheat_bread | *Triticum aestivum* | wheat-bread.md | `wheat`, `wheat_durum`, `wheat_club`, `wheat_spelt` | 2026-11-28 | RESEARCHED |
 | wheat_durum | *Triticum durum* | wheat-durum.md | `wheat`, `wheat_durum_spring`, `wheat_bread` | 2026-11-28 | RESEARCHED |
-| wheat_durum_spring | *Triticum durum* |  | `wheat_durum` |  | OUT-OF-DATE |
+| wheat_durum_spring | *Triticum durum* | wheat-durum-spring.md | `wheat_durum`, `wheat` | 2026-11-28 | RESEARCHED |
 | wheat_einkorn | *Triticum monococcum* |  | `wheat` |  | OUT-OF-DATE |
 | wheat_emmer | *Triticum dicoccum* |  | `wheat` |  | OUT-OF-DATE |
 | wheat_spelt | *Triticum spelta* |  | `wheat` |  | OUT-OF-DATE |

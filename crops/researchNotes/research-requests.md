@@ -35,6 +35,21 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### wheat_durum_spring (2026-11-28)
+
+First research of `wheat-durum-spring.md`, the spring-habit durum sub-row,
+deferring species biology to `wheat-durum.md`. Covers the spring/winter habit
+distinction and Desert Durum; thin on regional sowing calendars and any
+spring-vs-winter quality difference.
+
+- [ ] **`wheat_durum_spring--sowing-calendars`** (Online): Canadian-Prairie /
+  North-Dakota / Kazakh spring-durum sowing and harvest windows.
+  - **Needed for:** the Harvest-pattern bullet, where only "spring-planted" and
+    the Desert Durum calendar were sourced (Finding 1) [1].
+- [ ] **`wheat_durum_spring--habit-quality`** (Library): whether spring vs winter/
+  facultative durum differ in grain/pasta quality beyond timing.
+  - **Needed for:** the open question on habit vs quality (Finding 1) [1].
+
 ### wheat_durum (2026-11-28)
 
 First research of `wheat-durum.md` (*Triticum durum*), the tetraploid pasta wheat,
