@@ -63,3 +63,33 @@ in the template's "Agronomic data" section:
 **Rows affected:** every row that was `RESEARCHED` as of 2026-11-11 was moved
 to `OUT-OF-DATE` on this date - 39 rows total, across `fruit` (32) and
 `algae` (7). No other category had any `RESEARCHED` rows on this date.
+
+## 2026-11-28 — product behaviour set by a structural trait
+
+Promotion of schema exception **Entry 52** ("Product behaviour set by a
+structural trait"), the user's decision, after the wheat umbrella's research
+filled its "Seen in" list across the full gluten/end-use spectrum (plus the
+imported canna/arrowroot starch-granule case). The angle is broadly
+applicable - grains, starches, and any crop whose product behaviour or
+end-use is set by a *structural* property rather than a composition figure -
+so it was added to both Step 3's checklist and the template's "Composition"
+bullet:
+
+1. **Product/end-use behaviour set by a structural trait** - grain hardness,
+   gluten-network strength, starch-granule size, vitreousness/pigment and the
+   like - rather than a composition *amount*, where that structure decides
+   what the harvest is used for or how its product behaves. Record the
+   structural property itself, not just the quantity.
+
+**Rows affected:** every row that was `RESEARCHED` as of 2026-11-28 was moved
+to `OUT-OF-DATE` on this date - 177 rows total, across `fruit` (140), `algae`
+(28) and `cereal` (9). This includes the nine wheat rows (`wheat` and its
+eight species) researched earlier in the same session that generated this
+angle: per the mechanical versioning rule they predate the formal checklist
+addition, so they are flipped too (as `orange`/`bitter_orange`/`chinotto`
+were on 2026-11-08), even though several already address the structural-trait
+angle explicitly and will re-confirm quickly. No other category had any
+`RESEARCHED` rows on this date.
+
+Entry 52's status is set to `PROMOTED` (2026-11-28) in the schema-exceptions
+index and section file, pointing to this entry.

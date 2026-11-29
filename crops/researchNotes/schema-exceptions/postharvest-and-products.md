@@ -208,7 +208,9 @@ plain name with the cropID, doc and Finding.
 
 ## 52 — Product behaviour set by a structural trait
 
-- **Status:** OPEN (imported 2026-11-24).
+- **Status:** PROMOTED 2026-11-28 — became a Step 3 checklist angle and a note under the template's
+  "Composition" bullet; see `checklist-additions.md`'s "2026-11-28 — product behaviour set by a structural
+  trait" entry. (Imported 2026-11-24; "Seen in" list retained below as the evidence it was promoted on.)
 - **What doesn't fit:** "Composition" gives amounts, not structure. Starch granule size changes how a
   starch settles and gels, and so what it is used for.
 - **Seen in:**

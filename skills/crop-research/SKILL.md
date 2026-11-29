@@ -94,7 +94,10 @@ from this file.
    ripening as a harvest-pattern shape distinct from ordinary cut-and-come-again; and invasiveness/
    biosecurity - native vs. introduced range, any invasive-species listing or assessment (national/regional
    lists, the IUCN/ISSG "100 of the world's worst" list, etc.), weedy/volunteer escape behavior, and any
-   legal restriction on cultivating, importing, or moving the crop or its propagation material.
+   legal restriction on cultivating, importing, or moving the crop or its propagation material; and product
+   or end-use behaviour set by a **structural** trait (grain hardness, gluten-network strength, starch-
+   granule size, vitreousness/pigment, and the like) rather than a composition amount, where that structure
+   decides what the harvest is used for or how its product behaves.
    **Request every work worth reading, wherever it is.** Requests can be filled from a research
    library, or by other contributors working from their own devices. So any work that looks useful goes
    on the request list, not only web pages that block scripts. This includes:

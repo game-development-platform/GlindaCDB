@@ -56,7 +56,9 @@ future candidate row gets flagged, the way walnut.md flags Black Walnut without 
 - **Climate zones:** <hardiness zones / climate-zone descriptions, elevation range if the crop is grown at a
   notably high or low elevation band, with any chill-hour/vernalization requirement>.
 - **Composition:** <key nutrition figures per 100 g or per kg, with how confidently sourced (primary
-  database vs. an aggregator reproducing one)>.
+  database vs. an aggregator reproducing one). Where a **structural** trait rather than an amount sets how
+  the product behaves or what it is used for - grain hardness, gluten-network strength, starch-granule
+  size, pigment/vitreousness, and the like - record that structural property too, not just the figures>.
 - **Edibility:** <raw-edible? cooked only? what prep is required?>
 - **Pollination:** <required or not; mechanism; any cultivar-compatibility wrinkle>.
 - **Photoperiod sensitivity:** <day-length effect on flowering, AND, separately, on tuberization/bulbing/

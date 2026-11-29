@@ -93,7 +93,7 @@ section files under [`schema-exceptions/`](schema-exceptions/):
 | 49 | Product eaten in grams | OPEN | postharvest-and-products |
 | 50 | A living plant as the product | OPEN | postharvest-and-products |
 | 51 | Product made without growing the plant in a field | OPEN | postharvest-and-products |
-| 52 | Product behaviour set by a structural trait | OPEN | postharvest-and-products |
+| 52 | Product behaviour set by a structural trait | PROMOTED 2026-11-28 | postharvest-and-products |
 | 53 | Crop that hosts another crop's disease | OPEN | interactions-hazards-and-rules |
 | 54 | Disease shared with neighbouring or nursery crops | OPEN | interactions-hazards-and-rules |
 | 55 | Disease that decides where a crop can be grown | OPEN | interactions-hazards-and-rules |
