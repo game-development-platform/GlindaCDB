@@ -35,6 +35,23 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### wheat_club (2026-11-28)
+
+First research of `wheat-club.md` (*Triticum compactum*), the hexaploid club
+wheat, deferring shared *Triticum* biology to `wheat.md`. Strong on the C-gene
+genetics and the soft-white/Western White market; thin on absolute yield/
+composition and the free-threshing confirmation.
+
+- [ ] **`wheat_club--yield-composition`** (Online): an absolute club yield (t/ha)
+  and a clean per-100 g composition / protein range.
+  - **Needed for:** the Yield and Composition bullets (Findings 1-2) [1][2].
+- [ ] **`wheat_club--acreage`** (Online): current club acreage and its share within
+  PNW soft white production.
+  - **Needed for:** Finding 3 [2].
+- [ ] **`wheat_club--free-threshing`** (Library): a direct source on club's
+  free-threshing habit and the 2D free-threshing/compactness loci.
+  - **Needed for:** Finding 1 [1].
+
 ### wheat_khorasan (2026-11-28)
 
 First research of `wheat-khorasan.md` (*Triticum turanicum*), the tetraploid

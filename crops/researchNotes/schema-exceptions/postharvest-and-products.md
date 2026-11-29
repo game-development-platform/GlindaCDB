@@ -238,6 +238,10 @@ plain name with the cropID, doc and Finding.
     wheat's **hexaploid AABBDD genome** yet bakes worse, because it carries **more gliadin and lacks key
     glutenin bands**, giving weaker, more extensible dough and lower loaf volume (so it also suits
     crackers/cookies); higher protein than bread wheat does not rescue the structure.
+  - `wheat_club` (`wheat-club.md`, Finding 2): the soft/pastry pole — club is a **hexaploid bread-wheat
+    subspecies** whose **soft, low-protein, uniformly weak gluten** makes it the classic **cake and
+    pastry** wheat (blended into the Western White export grade), not a bread wheat; same genome as bread
+    wheat, opposite end-use, set by the soft/weak-gluten endosperm, not the ploidy.
 - **Seen in (imported):** edible canna (30-100 µm granules, among the largest known; fast settling, clear
   firm gels for glass noodles) vs arrowroot (fine granules).
 - **Possible home:** a note under "Composition".
