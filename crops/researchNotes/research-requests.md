@@ -35,6 +35,23 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### wheat_khorasan (2026-11-28)
+
+First research of `wheat-khorasan.md` (*Triticum turanicum*), the tetraploid
+khorasan wheat / KAMUT, deferring shared *Triticum* biology to `wheat.md`. Strong
+on the trademark regime and taxonomy; thin on absolute yield/composition and
+independent nutrition data. Opened schema Entry 73 (trademark-defined crop).
+
+- [ ] **`wheat_khorasan--yield-composition`** (Online): an absolute khorasan yield
+  (t/ha) and a clean per-100 g composition beyond the 12-18% protein spec.
+  - **Needed for:** the Yield and Composition bullets (Findings 1-3) [1][2][3].
+- [ ] **`wheat_khorasan--independent-nutrition`** (Library): non-company-funded
+  clinical/nutrition studies (the 2017 review's urgent gap).
+  - **Needed for:** Finding 3 [3].
+- [ ] **`wheat_khorasan--trademark-status`** (Online): the current KAMUT trademark/
+  licensing status (registration reportedly lapsed) and up-to-date grower/area.
+  - **Needed for:** Finding 2 and schema Entry 73 [1][2].
+
 ### wheat_spelt (2026-11-28)
 
 First research of `wheat-spelt.md` (*Triticum spelta*), the hexaploid hulled

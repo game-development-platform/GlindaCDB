@@ -298,3 +298,22 @@ plain name with the cropID, doc and Finding.
     another crop's product, not as a fresh fruit.
 - **Possible home:** a "Blended into another crop's product" note under "Uses and processing" (target
   product, proportion, function).
+
+## 73 — A private trademark or single protected variety defines the marketable crop and dictates its production
+
+- **Status:** OPEN (2026-11-28; first Glinda doc the same day).
+- **What doesn't fit:** "Cultivars" lists varieties and "Uses and processing" lists products, but neither
+  records that a crop's entire commercial trade can be governed by a **private trademark / protected
+  variety** that fixes a **single cultivar**, mandates a **growing method** (e.g. certified organic) and
+  sets **compositional/purity specs** as the condition of sale — a control that is **not tied to a place**
+  (so it is distinct from Entry 66's geographic protected origins) and is a production-and-market regime,
+  not mere naming.
+- **Seen in:**
+  - `wheat_khorasan` (`wheat-khorasan.md`, Finding 2): almost all commercial khorasan is sold as
+    **KAMUT®**, a trademark guaranteeing a single unhybridised cultivar (khorasan **QK-77**, USDA 1990,
+    once Plant-Variety-Protection-certified), grown **only on certified-organic farms**, **≥99%** free of
+    contaminating modern wheat, **≥98%** free of disease signs and within a **12-18% protein** range, under
+    a licensee agreement — so the marketable product is defined by the mark, independent of geography (the
+    place-tied marks are at Entry 66).
+- **Possible home:** a "Trademark / protected-variety regime" note under "Cultivars" or "Uses and
+  processing" (controlling body, mandated cultivar, growing method, purity/composition specs).
