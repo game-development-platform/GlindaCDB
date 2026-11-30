@@ -10,13 +10,24 @@ filled, the crop it belongs to is reopened and its doc updated.
 Anyone can work on these, from any device. The fetched documents themselves
 are never committed: this project keeps citations and findings only.
 
-1. Pick an open request. **Online** ones are on the open web but block
-   automated access (HTTP 403, Cloudflare or reCAPTCHA pages, redirect
-   loops). **Library** ones are paywalled, print-only or otherwise need
-   institutional access (books, chapters, theses, proceedings, older
-   bulletins).
-2. Find the work from its citation, URL or search hint, and check the title,
-   year and edition match.
+1. Pick an open request. Each is tagged by how findable its source is, and a
+   tag may only be used when its condition holds:
+   - **Online** — a specific document, or a specific web site identified as a
+     likely source, is named for the item, and it is reachable on the open
+     web but blocks automated access (HTTP 403, Cloudflare or reCAPTCHA
+     pages, redirect loops). The `Where:` line gives that document or site.
+   - **Library** — a specific document is identified that is not available
+     from any accessible online source (paywalled, print-only or otherwise
+     needing institutional access: books, chapters, theses, proceedings,
+     older bulletins). The `Where:` line names the work.
+   - **Open** — in any other case: no specific document and no specific
+     likely site has been identified, only a fact the research still needs.
+     An Open request carries a `Keywords:` line to search on and a separate
+     detailed explanation (`Needs:`) of what is wanted and why. Filling it
+     begins with finding a source: once a likely site or a specific work
+     turns up, retag the request Online or Library and add its `Where:`.
+2. Find the work from its citation, URL, `Where:` site or `Keywords:`, and
+   check the title, year and edition match.
 3. Save the document itself, not a landing page:
    - **PDF:** download the PDF, or scan the pages needed for a print work.
    - **Excel or other data files:** download the original file (`.xlsx`,
@@ -44,13 +55,29 @@ composition and the free-threshing confirmation.
 
 - [ ] **`wheat_club--yield-composition`** (Online): an absolute club yield (t/ha)
   and a clean per-100 g composition / protein range.
+  - **Where:** WSU Cereal Variety Testing (varietytesting.wsu.edu) reports
+    club-variety yields from PNW trials; USDA FoodData Central and soft-white
+    cereal-chemistry literature are the likely source for a per-100 g
+    composition and protein range (club is a soft white class, so a
+    club-specific figure may not be reported separately).
   - **Needed for:** the Yield and Composition bullets (Findings 1-2) [1][2].
 - [ ] **`wheat_club--acreage`** (Online): current club acreage and its share within
   PNW soft white production.
+  - **Where:** USDA NASS (Small Grains Annual Summary / Quick Stats) and the
+    Washington Grain Commission report soft white and club acreage.
   - **Needed for:** Finding 3 [2].
-- [ ] **`wheat_club--free-threshing`** (Library): a direct source on club's
-  free-threshing habit and the 2D free-threshing/compactness loci.
-  - **Needed for:** Finding 1 [1].
+- [ ] **`wheat_club--free-threshing`** (Open): a direct confirmation of club's
+  free-threshing habit and how the 2D free-threshing/compactness loci relate.
+  - **Keywords:** Triticum compactum free-threshing; tenacious glume Tg 2D;
+    Q gene hexaploid; club wheat compactness C locus; naked vs hulled wheat.
+  - **Needs:** Finding 1 currently infers that club wheat threshes free
+    (unlike hulled einkorn, emmer and spelt) rather than stating it from a
+    source, and the link between the 2D free-threshing/compactness loci and
+    the C-gene compact habit is asserted without a direct citation. No single
+    authoritative document or obvious host site has been identified; a
+    contributor should locate a wheat-domestication or Triticum-genetics
+    review that states both plainly, then retag this Online or Library with
+    its `Where:`.
 
 ### wheat_khorasan (2026-11-28)
 
@@ -61,12 +88,23 @@ independent nutrition data. Opened schema Entry 73 (trademark-defined crop).
 
 - [ ] **`wheat_khorasan--yield-composition`** (Online): an absolute khorasan yield
   (t/ha) and a clean per-100 g composition beyond the 12-18% protein spec.
+  - **Where:** USDA FoodData Central (khorasan / KAMUT wheat) for the per-100 g
+    composition; Kamut International and published organic khorasan-agronomy
+    trials for a representative yield.
   - **Needed for:** the Yield and Composition bullets (Findings 1-3) [1][2][3].
-- [ ] **`wheat_khorasan--independent-nutrition`** (Library): non-company-funded
-  clinical/nutrition studies (the 2017 review's urgent gap).
-  - **Needed for:** Finding 3 [3].
+- [ ] **`wheat_khorasan--independent-nutrition`** (Open): non-company-funded
+  clinical/nutrition studies, the gap the 2017 review called urgent.
+  - **Keywords:** khorasan KAMUT clinical trial; non-industry-funded; inflammation
+    metabolic markers; PubMed / Europe PMC.
+  - **Needs:** Finding 3 leans on company-linked nutrition claims; a contributor
+    should search the biomedical databases for independent trials of khorasan on
+    inflammatory or metabolic markers and report what does or does not exist. No
+    specific paper is identified, so this is a search, not a named document [3].
 - [ ] **`wheat_khorasan--trademark-status`** (Online): the current KAMUT trademark/
   licensing status (registration reportedly lapsed) and up-to-date grower/area.
+  - **Where:** the USPTO (tmsearch.uspto.gov) and EUIPO (euipo.europa.eu)
+    trademark registers for the "KAMUT" mark; Kamut International for licensing
+    terms and current grower numbers / area.
   - **Needed for:** Finding 2 and schema Entry 73 [1][2].
 
 ### wheat_spelt (2026-11-28)
@@ -78,13 +116,23 @@ protected-origin status.
 
 - [ ] **`wheat_spelt--yield-composition`** (Online): an absolute spelt yield (t/ha)
   and a clean per-100 g composition.
+  - **Where:** USDA FoodData Central (spelt) for the per-100 g composition;
+    German, Austrian and Swiss spelt (Dinkel) variety-trial reports for a
+    representative yield.
   - **Needed for:** the Yield and Composition bullets (Finding 4) [2][3].
 - [ ] **`wheat_spelt--grunkern-pdo`** (Online): whether Grünkern carries a PGI/PDO
   (e.g. "Fränkischer Grünkern") — if so it is a schema Entry 66 case.
+  - **Where:** the EU geographical-indications register (eAmbrosia / GIview on
+    ec.europa.eu), searched for "Grünkern" and "Fränkischer Grünkern".
   - **Needed for:** the Grünkern product note (Finding 3) [2].
-- [ ] **`wheat_spelt--origin`** (Library): the European-vs-Asian spelt origin
+- [ ] **`wheat_spelt--origin`** (Open): the European-vs-Asian spelt origin
   question (independent secondary hybridisation vs shared bread-wheat ancestry).
-  - **Needed for:** Finding 2 [1].
+  - **Keywords:** Triticum spelta origin; European vs Asian spelt; secondary
+    hybridisation hexaploid; free-threshing introgression; spelt phylogeny.
+  - **Needs:** Finding 2 states the origin debate without resolving it; a
+    contributor should find a spelt-phylogeny / wheat-evolution source that
+    weighs the independent-hybridisation and shared-ancestry models. No single
+    document is identified, so it is a literature search, not a named work [1].
 
 ### wheat_emmer (2026-11-28)
 
@@ -95,10 +143,16 @@ and non-European cultivation.
 
 - [ ] **`wheat_emmer--ethiopia-india`** (Online): emmer cultivation and share in
   Ethiopia (warka/dulse) and India, with production figures.
+  - **Where:** the Ethiopian Statistics Service agricultural sample survey and
+    FAO country data for the Ethiopian share; ICAR and Indian state-agriculture
+    sources for khapli (emmer) in India.
   - **Needed for:** firming the ~7%-of-Ethiopian-wheat figure and the unsourced
     Indian cultivation (Finding 4) [2].
 - [ ] **`wheat_emmer--composition-yield`** (Online): a clean emmer per-100 g
   composition and a representative yield figure.
+  - **Where:** USDA FoodData Central (emmer / farro) for the per-100 g
+    composition; Italian farro (Garfagnana IGP, Monteleone di Spoleto IGP) and
+    Ethiopian emmer trials for a representative yield.
   - **Needed for:** the Composition and Yield bullets (Finding 4) [2][3].
 
 ### wheat_einkorn (2026-11-28)
@@ -108,15 +162,28 @@ einkorn, as a focused species doc deferring shared *Triticum* biology to
 `wheat.md`. Strong on genome, gluten and the heritage/marginal-land niche; thin on
 quantitative yield and dehulling.
 
-- [ ] **`wheat_einkorn--yield`** (Online): an absolute einkorn yield figure (t/ha)
+- [ ] **`wheat_einkorn--yield`** (Open): an absolute einkorn yield figure (t/ha)
   on marginal vs good land, beyond the "~30-60% below common wheat" relative.
-  - **Needed for:** the Yield bullet (Finding 4) [2][3].
-- [ ] **`wheat_einkorn--dehulling`** (Library): dehulling yield fractions and
+  - **Keywords:** Triticum monococcum einkorn grain yield t/ha; marginal land;
+    organic heritage grain trial; hulled wheat yield.
+  - **Needs:** Finding 4 gives only a relative yield; a contributor should find an
+    einkorn field trial or heritage-grain agronomy report with absolute t/ha on
+    both poor and good land. No specific trial is identified [2][3].
+- [ ] **`wheat_einkorn--dehulling`** (Open): dehulling yield fractions and
   labour for hulled wheats (shared with emmer/spelt).
-  - **Needed for:** the Labor/Uses dehulling detail (Finding 2) [1].
-- [ ] **`wheat_einkorn--gluten-clinical`** (Library): clinical studies on whether
+  - **Keywords:** einkorn emmer spelt dehulling; hulling yield fraction; spelt
+    de-huller kernel recovery; hulled wheat processing labour.
+  - **Needs:** the Labor/Uses dehulling detail (Finding 2) wants the share of
+    grain recovered after de-hulling and the effort involved; this applies to
+    emmer and spelt too. No specific source is identified, so it is a search [1].
+- [ ] **`wheat_einkorn--gluten-clinical`** (Open): clinical studies on whether
   einkorn's lower immunostimulatory-peptide content has any safety significance.
-  - **Needed for:** the coeliac honesty note (Finding 3) [2].
+  - **Keywords:** einkorn Triticum monococcum coeliac; immunostimulatory gliadin
+    33-mer peptide; in vitro toxicity; not safe for coeliac; PubMed.
+  - **Needs:** the coeliac honesty note (Finding 3) needs to know whether any
+    clinical (not just in-vitro) evidence bears on einkorn safety for coeliacs;
+    a contributor should search the biomedical databases. No specific paper is
+    identified [2].
 
 ### wheat_durum_spring (2026-11-28)
 
@@ -127,11 +194,19 @@ spring-vs-winter quality difference.
 
 - [ ] **`wheat_durum_spring--sowing-calendars`** (Online): Canadian-Prairie /
   North-Dakota / Kazakh spring-durum sowing and harvest windows.
+  - **Where:** NDSU Extension and Saskatchewan / Alberta provincial crop guides
+    for the North American windows, and the FAO crop calendar, searched for
+    spring durum.
   - **Needed for:** the Harvest-pattern bullet, where only "spring-planted" and
     the Desert Durum calendar were sourced (Finding 1) [1].
-- [ ] **`wheat_durum_spring--habit-quality`** (Library): whether spring vs winter/
+- [ ] **`wheat_durum_spring--habit-quality`** (Open): whether spring vs winter/
   facultative durum differ in grain/pasta quality beyond timing.
-  - **Needed for:** the open question on habit vs quality (Finding 1) [1].
+  - **Keywords:** spring vs winter durum quality; facultative durum semolina
+    protein; growth habit grain quality; Triticum durum vernalization quality.
+  - **Needs:** the open question in Finding 1 is whether habit itself (not just
+    harvest timing) changes grain or pasta quality; a contributor should find a
+    study comparing spring, winter and facultative durum on quality. No specific
+    document is identified [1].
 
 ### wheat_durum (2026-11-28)
 
@@ -140,17 +215,28 @@ as a focused species doc deferring shared *Triticum* biology to `wheat.md`. Stro
 on pasta quality, geography and the cadmium hazard; thin on durum-specific
 composition/yield and the salinity contrast.
 
-- [ ] **`wheat_durum--salinity-vs-bread`** (Online): a comparison of durum vs
+- [ ] **`wheat_durum--salinity-vs-bread`** (Open): a comparison of durum vs
   bread-wheat salt tolerance (the D-genome Na-exclusion difference).
-  - **Needed for:** the Soil bullet, where durum's expected greater salt-
-    sensitivity was not sourced [4].
+  - **Keywords:** durum vs bread wheat salinity; Na+ exclusion Kna1 D-genome;
+    Nax1 Nax2 Triticum durum; sodium tolerance tetraploid hexaploid.
+  - **Needs:** the Soil bullet expects durum to be more salt-sensitive than bread
+    wheat because it lacks the D-genome Kna1 Na-exclusion locus, but this was not
+    sourced; a contributor should find a durum-vs-bread-wheat salinity comparison.
+    No specific document is identified [4].
 - [ ] **`wheat_durum--composition-yield`** (Online): a clean durum-specific
   per-100 g composition and a representative per-ha yield figure.
+  - **Where:** USDA FoodData Central (durum wheat) for the per-100 g composition;
+    Statistics Canada and Italian / EU durum statistics for a representative
+    yield.
   - **Needed for:** the Composition and Yield bullets (Findings 2-3) [1][2].
-- [ ] **`wheat_durum--pigment-gluten`** (Library): the γ-gliadin/LMW-glutenin and
+- [ ] **`wheat_durum--pigment-gluten`** (Open): the γ-gliadin/LMW-glutenin and
   carotenoid-retention pasta-quality literature in full.
-  - **Needed for:** resolving the debated gluten-marker/cooking-quality link
-    (Finding 2) [2].
+  - **Keywords:** durum LMW-glutenin γ-gliadin pasta quality; gluten strength
+    cooking quality; carotenoid lutein retention semolina; Glu-B3.
+  - **Needs:** Finding 2 leaves the gluten-marker / cooking-quality link debated;
+    a contributor should gather the durum pasta-quality literature on the
+    LMW-glutenin/γ-gliadin markers and carotenoid retention. This is a literature
+    review, with no single document identified [2].
 
 ### wheat_bread (2026-11-28)
 
@@ -161,12 +247,18 @@ quantitative utilisation shares.
 
 - [ ] **`wheat_bread--class-utilisation`** (Online): USDA/ERS wheat utilisation
   data by class and end use (bread vs pastry vs export shares).
+  - **Where:** USDA ERS Wheat Data (Wheat Yearbook / Wheat Outlook) and
+    USDA-NASS for utilisation by class and end use.
   - **Needed for:** turning the qualitative class uses into shares (Finding 2)
     [3].
-- [ ] **`wheat_bread--glu-d1-baking`** (Library): a controlled hexaploid-vs-durum
+- [ ] **`wheat_bread--glu-d1-baking`** (Open): a controlled hexaploid-vs-durum
   baking study with *Glu-D1* subunits held constant.
-  - **Needed for:** firming the D-genome bread-quality claim beyond conflicting
-    introgression/near-isogenic abstracts (Finding 1) [2].
+  - **Keywords:** Glu-D1 subunit baking quality; D-genome HMW glutenin loaf
+    volume; hexaploid vs durum bread; near-isogenic Glu-D1.
+  - **Needs:** Finding 1's D-genome bread-quality claim rests on conflicting
+    introgression / near-isogenic abstracts; a contributor should find a
+    controlled baking study isolating *Glu-D1*. No specific study is identified,
+    so it is a targeted search [2].
 
 ### wheat (2026-11-28)
 
@@ -177,19 +269,28 @@ on a few quantitative fractions and two quarantine diseases.
 
 - [ ] **`wheat--faostat-2023`** (Online): the FAOSTAT Crops and Livestock
   Products table for wheat, 2023 (world area, production, derived yield).
+  - **Where:** FAOSTAT (fao.org/faostat) → Crops and Livestock Products →
+    wheat, year 2023.
   - **Needed for:** firming the world area/yield figures, read this pass only
     from secondary summaries (Finding 6) [1].
 - [ ] **`wheat--karnal-bunt-blast`** (Online): quarantine status and spread of
   **Karnal bunt** (*Tilletia indica*) and **wheat blast** (*Magnaporthe oryzae*
   Triticum pathotype).
+  - **Where:** the EPPO Global Database (gd.eppo.int) and CABI datasheets for
+    *Tilletia indica* and *Magnaporthe oryzae* (Triticum pathotype).
   - **Needed for:** the Invasiveness/biosecurity bullet, where both were
     identified but not sourced (Finding 7) [6].
-- [ ] **`wheat--hybrid-seed`** (Library): hybrid-wheat seed-production methods
+- [ ] **`wheat--hybrid-seed`** (Open): hybrid-wheat seed-production methods
   (cytoplasmic male sterility, chemical hybridising agents).
-  - **Needed for:** the Pollination/Propagation note on why hybrid wheat lags
-    (Finding 5) [8].
+  - **Keywords:** hybrid wheat seed production; cytoplasmic male sterility
+    *Triticum timopheevii*; chemical hybridising agent; why hybrid wheat lags.
+  - **Needs:** the Pollination/Propagation note (Finding 5) explains why hybrid
+    wheat lags other hybrid crops; a contributor should find a hybrid-wheat
+    breeding review covering CMS and chemical hybridising agents. No specific
+    document is identified [8].
 - [ ] **`wheat--durum-composition`** (Online): a clean per-100 g durum-wheat
   composition breakdown.
+  - **Where:** USDA FoodData Central (durum wheat).
   - **Needed for:** the Composition bullet, which lacks a durum-specific set
     (Finding 4) [3].
 

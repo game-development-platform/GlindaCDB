@@ -112,12 +112,22 @@ from this file.
    - **Try the obvious alternates first:** Europe PMC for PMC articles, the site's own API, an
      institutional mirror, an open-access copy.
    - **Request it:** add an entry to `crops/researchNotes/research-requests.md` under the current
-     crop's heading. Give the full citation (authors, year, title, journal or publisher, volume and
-     pages, DOI or ISBN), the URL or a search hint, what it's needed for, and a file name of the form
-     `<crop-id>--<short-name>.<ext>`. Mark it **Online** (on the open web but blocked to scripts) or
-     **Library** (paywalled, print-only or otherwise needing institutional access). The file is
-     committed with the research, so the requests can be worked on from anywhere. Write it to the same
-     standard as a research doc: citations and needs only, no personal details.
+     crop's heading, with a file name of the form `<crop-id>--<short-name>.<ext>`, and tag it by how
+     findable its source is. A tag may only be used when its condition holds:
+     - **Online** — a specific document, or a specific web site identified as a likely source, is named,
+       and it is on the open web but blocks automated access (403, Cloudflare, reCAPTCHA, redirect
+       loops). Give the full citation (authors, year, title, journal or publisher, volume and pages,
+       DOI or ISBN) or the site, as a `Where:` line, plus what it's needed for.
+     - **Library** — a specific document is identified that is not available from any accessible online
+       source (paywalled, print-only or needing institutional access: books, chapters, theses,
+       proceedings, older bulletins). Give its full citation as a `Where:` line.
+     - **Open** — in any other case, where no specific document and no specific likely site has been
+       identified, only a fact the research still needs. Give a `Keywords:` line to search on and a
+       separate detailed `Needs:` explanation of what is wanted and why. Do not file a described data
+       gap as Online or Library; if you can name even a likely host site, it is Online, otherwise it is
+       Open. (A found Open source is then retagged Online or Library with its `Where:`.)
+     The file is committed with the research, so the requests can be worked on from anywhere. Write it to
+     the same standard as a research doc: citations and needs only, no personal details.
    - **Requests never hold up research.** Finish the doc with what could be read and set the row to
      `RESEARCHED` as usual. Each unread work goes in the doc's "Open research questions" with its
      citation and what it would settle, written as "identified, not yet read", and the line that needs
