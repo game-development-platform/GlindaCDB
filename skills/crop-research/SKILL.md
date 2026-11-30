@@ -98,6 +98,14 @@ from this file.
    or end-use behaviour set by a **structural** trait (grain hardness, gluten-network strength, starch-
    granule size, vitreousness/pigment, and the like) rather than a composition amount, where that structure
    decides what the harvest is used for or how its product behaves.
+   Three angles exist mainly to feed the downstream use/commodity/process model, so check them even when
+   they feel like bookkeeping: the **harvest-stage trade-off** (when a crop has several harvestable organs
+   or stages, what taking one forecloses for another, whether a split is possible, and what decides it);
+   the **processing yield fraction and spoilage deadline for every processing step** (output mass per unit
+   input, plus how long before the input spoils - an unsourced yield becomes an unknown amount downstream,
+   so source it or file a request for it, never drop it); and **religious/ritual use as a structured
+   per-tradition block** (the tradition, whether the use is required or customary, and the rules that
+   constrain it), not just a prose mention. See `templates/research-doc.md` for the shape of each.
    **Request every work worth reading, wherever it is.** Requests can be filled from a research
    library, or by other contributors working from their own devices. So any work that looks useful goes
    on the request list, not only web pages that block scripts. This includes:
@@ -196,12 +204,30 @@ from this file.
      *is* still an exception: log it like any other, since a later crop may show the same kind of trait.
    - Logging an exception never changes the status table and never marks other rows `OUT-OF-DATE`. Only
      promoting one (see "Keeping this skill current", below) does that.
-8. **Report**: the doc's path, the key findings, what's estimated or left unsourced (and the weakest of
+8. **Use-type and activity check.** The end uses and the operations a crop needs are a controlled
+   vocabulary, kept in `crops/metadata/use-types.json` (end uses) and `crops/metadata/activities.json`
+   (field operations, post-harvest handling and processing steps). Unlike the free-prose doc, these are
+   closed lists a downstream use/commodity/process model builds from, so a use or operation the vocabulary
+   can't name has to be caught here, not left as prose only. After the doc is written, go through its
+   "Uses and processing" end uses and every field/processing operation it describes, and for each:
+   - **An accepted id fits?** Nothing to add (optionally add this cropID to that entry's `seenIn`).
+   - **No accepted id fits?** Add an entry to the right file with a sensible `id`, a `name`, a one-line
+     `description`, `status: "proposed"`, `seenIn` holding this cropID, and a `note` saying what it is and
+     why no accepted id covers it (name the closest ones you rejected). This is the use/activity analogue
+     of a PROPOSED status-table row or a schema exception: flag it, don't gatekeep. Accepting, merging or
+     renaming a proposed entry is the user's decision, never done automatically by a research run.
+   - **Don't force a poor fit** just to avoid a proposal, and don't split an operation finer than the
+     vocabulary already does unless the doc genuinely shows a distinct step - if unsure, propose it and say
+     so in the `note`.
+   - Logging a proposed use-type or activity never changes a status table and never marks rows
+     `OUT-OF-DATE` (the same rule as a schema exception).
+9. **Report**: the doc's path, the key findings, what's estimated or left unsourced (and the weakest of
    those), any open questions worth flagging, the status-table rows changed, and the sources used. Also
-   list the research requests added or still outstanding for this crop, split into **Online** and
-   **Library**, and any requests satisfied this run (with the crops they reopened). List any schema
+   list the research requests added or still outstanding for this crop, split into **Online**, **Library**
+   and **Open**, and any requests satisfied this run (with the crops they reopened). List any schema
    exceptions opened or added to this run, by number, and say which open exceptions now have three or
-   more crops in **Seen in** (candidates for promotion).
+   more crops in **Seen in** (candidates for promotion). List any use-types or activities proposed this
+   run, by id.
 
 ## Keeping this skill current
 
@@ -225,6 +251,15 @@ checklist-versioning rule above (log it in `checklist-additions.md` and mark the
 `OUT-OF-DATE`), and set the exception's status to `PROMOTED` with the date and the checklist-additions
 entry it became. An exception the user decides not to promote is set to `DECLINED` with the reason, and
 kept so the decision isn't re-litigated.
+
+**Accepting a proposed use-type or activity.** `crops/metadata/use-types.json` and
+`crops/metadata/activities.json` (filled by step 8) collect uses and operations that no accepted id
+covered. Accepting one is the user's decision, never automatic. To accept, set its `status` to `accepted`
+(renaming the `id`, tightening the `description`, or merging it into an existing entry first if that is the
+call) and clear the `note` to a short rationale if useful; a candidate the user rejects can be merged into
+the accepted entry it duplicates or removed, with the reason recorded wherever that decision is tracked.
+Unlike a schema exception, a use-type or activity is a downstream-catalogue vocabulary, not a research
+angle, so accepting one does not touch the status table or `checklist-additions.md`.
 
 This log is necessarily incomplete for anything that changed before it existed: many of this project's raw-
 data files were migrated from an earlier, outside research process with its own history of changes, none of

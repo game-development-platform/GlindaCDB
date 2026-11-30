@@ -1,0 +1,577 @@
+{
+  "schemaVersion": 1,
+  "note": "Glinda's controlled vocabulary of crop-related operations: field operations, post-harvest handling and processing steps. Each field operation or processing step described in a research doc maps to one id here. An operation with no matching id is added with status \"proposed\" and the crop(s) that surfaced it (seenIn), for later review; accepting or merging a proposed entry is the maintainer's decision. Engine-agnostic: no downstream-engine bindings are kept here. seenIn is populated as crops are mapped and is not yet a complete audit of the accepted entries. See skills/crop-research/SKILL.md step 8.",
+  "status": {
+    "accepted": "part of the established vocabulary",
+    "proposed": "newly surfaced by research; not yet accepted"
+  },
+  "groups": {
+    "land_preparation": "Preparing the ground before planting.",
+    "planting": "Establishing the crop in the field or nursery.",
+    "care": "In-season crop husbandry.",
+    "irrigation": "Applying water.",
+    "weeding": "Weed control.",
+    "soil": "Soil fertility and amendment.",
+    "seed": "Seed and planting-stock preparation and saving.",
+    "orchard": "Woody-plant and tree operations.",
+    "harvesting": "Taking the harvested organ.",
+    "observation": "Scouting and inspection.",
+    "post_harvest": "Handling the harvest before processing or storage.",
+    "processing": "Transforming the harvest into products."
+  },
+  "activities": [
+    {
+      "id": "till_soil",
+      "name": "Till soil",
+      "group": "land_preparation",
+      "description": "Break up and prepare the soil before planting.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "sow_seed",
+      "name": "Sow seed",
+      "group": "planting",
+      "description": "Sow seed directly in the field or a nursery bed.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "plant_propagules",
+      "name": "Plant propagules",
+      "group": "planting",
+      "description": "Plant vegetative propagules: sets, tubers, cuttings, crowns or rooted plants.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "transplant_seedlings",
+      "name": "Transplant seedlings",
+      "group": "planting",
+      "description": "Move raised seedlings to their growing position.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "blanch_heads",
+      "name": "Blanch heads",
+      "group": "care",
+      "description": "Exclude light from heads or stems (earthing up, tying, covering) to blanch them.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "burn_field",
+      "name": "Burn field",
+      "group": "care",
+      "description": "Burn crop residue or standing growth in place (stubble or cane burning).",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "hand_pollinate",
+      "name": "Hand-pollinate",
+      "group": "care",
+      "description": "Transfer pollen by hand where natural pollination is insufficient.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "hill_soil",
+      "name": "Hill soil",
+      "group": "care",
+      "description": "Draw soil up around the base of plants (earthing up).",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "induce_flowering",
+      "name": "Induce flowering",
+      "group": "care",
+      "description": "Trigger flowering deliberately (smoke, hormones, stress).",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "lift_side_roots",
+      "name": "Lift side roots",
+      "group": "care",
+      "description": "Remove side or surface roots to force a single storage root.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "pinch_tips",
+      "name": "Pinch tips",
+      "group": "care",
+      "description": "Remove growing tips to control growth or force branching.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "remove_flowers",
+      "name": "Remove flowers",
+      "group": "care",
+      "description": "Remove flowers or flower stalks (disbudding) to redirect growth to the harvested organ.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "stake_plants",
+      "name": "Stake plants",
+      "group": "care",
+      "description": "Provide stakes, poles or trellis support for the crop.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "tend_shade",
+      "name": "Tend shade",
+      "group": "care",
+      "description": "Manage shade (shade cloth, nurse trees) over a shade-requiring crop.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "thin_seedlings",
+      "name": "Thin seedlings",
+      "group": "care",
+      "description": "Remove surplus seedlings to the target stand density.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "water_plot",
+      "name": "Water plot",
+      "group": "irrigation",
+      "description": "Apply irrigation water to the plot.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "weed_plot",
+      "name": "Weed plot",
+      "group": "weeding",
+      "description": "Remove weeds from the plot.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "apply_amendment",
+      "name": "Apply amendment",
+      "group": "soil",
+      "description": "Apply fertiliser, manure, lime or other soil amendment.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "prepare_sets",
+      "name": "Prepare sets",
+      "group": "seed",
+      "description": "Prepare planting sets: cut seed tubers, divided crowns, bulbils.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "save_seed",
+      "name": "Save seed",
+      "group": "seed",
+      "description": "Save and clean seed from the crop for replanting.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "graft_trees",
+      "name": "Graft trees",
+      "group": "orchard",
+      "description": "Graft or bud scion material onto a rootstock.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "prune_trees",
+      "name": "Prune trees",
+      "group": "orchard",
+      "description": "Prune woody plants to shape, renew or control them.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "thin_fruit",
+      "name": "Thin fruit",
+      "group": "orchard",
+      "description": "Remove excess fruit or clusters to improve the size and quality of the rest.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "harvest_crop",
+      "name": "Harvest crop",
+      "group": "harvesting",
+      "description": "Cut or gather the whole harvested organ in bulk (grain, hay, leafy herb).",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "pick_crop",
+      "name": "Pick crop",
+      "group": "harvesting",
+      "description": "Hand-pick fruit or other organs selectively, often over several passes.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "tap_latex",
+      "name": "Tap latex",
+      "group": "harvesting",
+      "description": "Tap a plant for latex (rubber, chicle) by scoring the bark.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "tap_sap",
+      "name": "Tap sap",
+      "group": "harvesting",
+      "description": "Tap a plant for sap (maple, palm, birch).",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "inspect_crop",
+      "name": "Inspect crop",
+      "group": "observation",
+      "description": "Scout the crop for pests, disease, maturity or condition.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "clean_produce",
+      "name": "Clean produce",
+      "group": "post_harvest",
+      "description": "Wash or clean harvested produce of soil and debris.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "cure_produce",
+      "name": "Cure produce",
+      "group": "post_harvest",
+      "description": "Cure produce to set skins or develop quality (onions, sweet potato, garlic).",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "dry_produce",
+      "name": "Dry produce",
+      "group": "post_harvest",
+      "description": "Dry produce to a storable moisture (sun, air or heated drying).",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "store_produce",
+      "name": "Store produce",
+      "group": "post_harvest",
+      "description": "Hold produce in storage under controlled conditions.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "thresh_grain",
+      "name": "Thresh grain",
+      "group": "post_harvest",
+      "description": "Separate grain from the ear, head or pod.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "trim_grade",
+      "name": "Trim and grade",
+      "group": "post_harvest",
+      "description": "Trim, sort and grade produce by size and quality.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "winnow_grain",
+      "name": "Winnow grain",
+      "group": "post_harvest",
+      "description": "Separate grain from chaff by air.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "cook_preserve",
+      "name": "Cook to preserve",
+      "group": "processing",
+      "description": "Cook with sugar or heat to preserve (jam, jelly, syrup, canning).",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "crack_shells",
+      "name": "Crack shells",
+      "group": "processing",
+      "description": "Crack and remove shells from nuts.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "detoxify_produce",
+      "name": "Detoxify produce",
+      "group": "processing",
+      "description": "Remove a natural toxin by soaking, leaching, fermenting or cooking (cassava, acorn, konjac).",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "diffuse_juice",
+      "name": "Diffuse juice",
+      "group": "processing",
+      "description": "Extract juice by diffusion (sugar beet, sugarcane).",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "distill_essential_oil",
+      "name": "Distill essential oil",
+      "group": "processing",
+      "description": "Steam- or water-distill an essential oil.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "distill_spirit",
+      "name": "Distill spirit",
+      "group": "processing",
+      "description": "Distil fermented material into a spirit.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "express_peel_oil",
+      "name": "Express peel oil",
+      "group": "processing",
+      "description": "Cold-express oil from citrus peel.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "extract_fibre",
+      "name": "Extract fibre",
+      "group": "processing",
+      "description": "Separate fibre from the plant (retting, decortication, scutching).",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "extract_fruit_oil",
+      "name": "Extract fruit oil",
+      "group": "processing",
+      "description": "Extract oil from fleshy fruit (olive, avocado, palm).",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "extract_saponin",
+      "name": "Extract saponin",
+      "group": "processing",
+      "description": "Extract or wash out saponins (soapnut, quinoa).",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "extract_starch",
+      "name": "Extract starch",
+      "group": "processing",
+      "description": "Wash and settle starch from pulp or roots.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "ferment_alcohol",
+      "name": "Ferment alcohol",
+      "group": "processing",
+      "description": "Ferment sugars to alcohol (wine, beer, cider).",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "infuse_spirit",
+      "name": "Infuse spirit",
+      "group": "processing",
+      "description": "Steep plant material in spirit to make a tincture or liqueur.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "make_konnyaku",
+      "name": "Make konnyaku",
+      "group": "processing",
+      "description": "Make konnyaku / konjac gel from glucomannan flour.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "make_starch_noodles",
+      "name": "Make starch noodles",
+      "group": "processing",
+      "description": "Make noodles from starch (glass / cellophane noodles).",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "mill_dry",
+      "name": "Mill dry material",
+      "group": "processing",
+      "description": "Mill or grind a dried material to flour, meal or cut herb.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "pickle_preserve",
+      "name": "Pickle / preserve",
+      "group": "processing",
+      "description": "Preserve in brine, vinegar or by lactic fermentation.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "pit_fruit",
+      "name": "Pit fruit",
+      "group": "processing",
+      "description": "Remove pits or stones from fruit.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "press_juice",
+      "name": "Press juice",
+      "group": "processing",
+      "description": "Press or squeeze juice from fruit or vegetables.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "press_oil",
+      "name": "Press oil",
+      "group": "processing",
+      "description": "Press oil from seeds or kernels.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "reduce_to_pulp",
+      "name": "Reduce to pulp",
+      "group": "processing",
+      "description": "Reduce fruit or vegetables to pulp or puree.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "refine_sugar",
+      "name": "Refine sugar",
+      "group": "processing",
+      "description": "Refine sugar from juice (boiling, crystallising).",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "roast_produce",
+      "name": "Roast produce",
+      "group": "processing",
+      "description": "Roast produce (coffee, nuts, chicory, cacao).",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "slice_produce",
+      "name": "Slice produce",
+      "group": "processing",
+      "description": "Slice produce for drying or further processing.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "smoke_cure_produce",
+      "name": "Smoke-cure produce",
+      "group": "processing",
+      "description": "Smoke produce to cure or flavour it.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "malt_grain",
+      "name": "Malt grain",
+      "group": "processing",
+      "description": "Germinate grain and kiln it to make malt.",
+      "status": "proposed",
+      "seenIn": [
+        "wheat",
+        "wheat_bread",
+        "wheat_einkorn"
+      ],
+      "note": "Surfaced by research; no accepted activity covers malting (distinct from mill_dry, roast_produce and ferment_alcohol). Awaiting review (see GitHub issue for the vocabulary backfill)."
+    }
+  ]
+}

@@ -84,7 +84,11 @@ future candidate row gets flagged, the way walnut.md flags Black Walnut without 
   different from irrigation (standing water depth, submersion tolerance), if the crop needs the latter>.
 - **Harvest stages / windows:** <single stage/window, or describe multiple maturity stages or separate
   annual harvest windows if the crop has them; note if ripening is asynchronous/successive within one
-  planting (not every unit ready at once) rather than a single harvest or simple repeated cut-and-come-again>.
+  planting (not every unit ready at once) rather than a single harvest or simple repeated cut-and-come-again.
+  When the crop offers more than one harvestable organ or maturity stage, state the **trade-off**: whether
+  taking one forecloses another (e.g. cutting a leafy herb at flowering removes that shoot's fruit crop;
+  lifting the root ends the leaf harvest), whether a split is possible, and what normally decides the choice.
+  The downstream use model needs to know what each harvest gives up, not just that several exist>.
 - **Soil biology:** <symbiont dependence, replant disease, allelopathy - if anything was found>.
 - **Invasiveness / biosecurity:** <native range vs. introduced range; any invasive-species listing or
   formal assessment, naming the list and jurisdiction; weedy/volunteer escape behavior; any legal restriction
@@ -105,12 +109,30 @@ future candidate row gets flagged, the way walnut.md flags Black Walnut without 
 
 ## Uses and processing
 
-<!-- Every real harvested organ, every processing step in order (input, output, byproduct, yield fraction
-     if known, time limit before spoilage), and every end use (food, beverage, industrial, medicinal,
-     fiber, ornamental, etc.). List real uses with no sourced process data too, rather than dropping them. -->
+<!-- Every real harvested organ, every processing step in order, and every end use (food, beverage,
+     industrial, medicinal, fiber, ornamental, etc.). List real uses with no sourced process data too,
+     rather than dropping them.
+     For EACH processing step give, when sourced: the input, the output, any byproduct, the YIELD FRACTION
+     (output mass per unit of input - e.g. "1 kg fruit -> ~0.6 kg juice + 0.4 kg pomace"), and the TIME
+     LIMIT before the input spoils (the processing deadline). The downstream model turns each step into a
+     process with an input:output:byproduct mass balance, so an unstated yield fraction becomes an unknown
+     amount in the catalogue. Don't leave it silent: if a step's yield isn't sourced, write "yield not
+     sourced" on that step AND add a research request for it (see SKILL.md step 3's request rules). -->
 
-- **Chain:** <harvested form> → <processing steps> → <end product(s)>; <byproduct, if any>.
+- **Chain:** <harvested form> → <processing steps, each with its yield fraction and spoilage deadline when
+  sourced> → <end product(s)>; <byproduct, if any>.
 - **Not otherwise detailed here:** <uses that exist but weren't chased down this pass>.
+
+### Religious / ritual use
+
+<!-- A STRUCTURED block, not just a prose aside, whenever any religious or ritual use is sourced: the use
+     model records each tradition and the rules that constrain it. One labelled entry per tradition, with
+     the fields below. If nothing is found, keep a single line "Not sourced." or "none found.", as the
+     existing docs do. This supersedes the older free-form "Ritual and religious:" line for new work. -->
+
+- **<tradition / culture>:** <what the use is (ritual object, offering, sacrament, festival requirement);
+  whether it is **required or customary**; any **rules** that constrain it - which part of the plant, the
+  timing or calendar, the preparation, who may use or prepare it, and any prohibitions; and the citation>.
 
 ## Open research questions
 

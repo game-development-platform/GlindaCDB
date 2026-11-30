@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "note": "Glinda's controlled vocabulary of crop end-use types. Each end use recorded in a research doc maps to one id here. A use with no matching id is added with status \"proposed\" and the crop(s) that surfaced it (seenIn), for later review; accepting or merging a proposed entry is the maintainer's decision. Engine-agnostic: downstream consumers map these ids to their own catalogues. seenIn is populated as crops are mapped and is not yet a complete audit of the accepted entries. See skills/crop-research/SKILL.md step 8.",
+  "status": {
+    "accepted": "part of the established vocabulary",
+    "proposed": "newly surfaced by research; not yet accepted"
+  },
+  "useTypes": [
+    {
+      "id": "food_human",
+      "name": "Human food",
+      "description": "Eaten as food - fresh, boiled, roasted or otherwise simply cooked. Everyday cooking is not itself a processing step unless it is needed for safety.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "culinary_ingredient",
+      "name": "Culinary ingredient",
+      "description": "Flour, starch, gelling agent or thickener used in preparing other food.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "condiment_flavouring",
+      "name": "Condiment / flavouring",
+      "description": "Used in small amounts for flavour: spices, herbs and seasonings.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "beverage_juice",
+      "name": "Juice beverage",
+      "description": "Juiced or pressed drinks, such as fruit and vegetable juices.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "beverage_brewed",
+      "name": "Brewed beverage",
+      "description": "Brewed or infused drinks: teas, herbal teas, coffee and coffee substitutes.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "beverage_fermented",
+      "name": "Fermented beverage",
+      "description": "Fermented drinks: wine, beer, cider, kombucha, kvass and similar.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "feed_livestock",
+      "name": "Livestock feed",
+      "description": "Fed to animals; may need supplementation.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "propagation",
+      "name": "Propagation stock",
+      "description": "Seed or vegetative planting stock for the next crop.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "industrial_material",
+      "name": "Industrial material",
+      "description": "Industrial material: paper, adhesives, tablets, films, gums and the like.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "cosmetic_personal_care",
+      "name": "Cosmetic / personal care",
+      "description": "Cosmetic and personal-care products: powders, sponges, skin and hair products.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "medicinal_supplement",
+      "name": "Medicinal / supplement",
+      "description": "Medicinal or dietary-supplement use.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "fibre_material",
+      "name": "Fibre / material",
+      "description": "Fibre, cordage, textile or building material.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "soil_amendment",
+      "name": "Soil amendment",
+      "description": "Returned to the soil as compost, mulch or green manure.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "fuel",
+      "name": "Fuel",
+      "description": "Burned or fermented for energy.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "ornamental",
+      "name": "Ornamental",
+      "description": "Grown or used for decoration.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "religious_ritual",
+      "name": "Religious / ritual",
+      "description": "Used in religious or ritual practice: ritual objects, offerings, sacraments, festival requirements. The crop's research doc records the tradition and its rules in its Religious / ritual use block.",
+      "status": "accepted",
+      "seenIn": [],
+      "note": ""
+    },
+    {
+      "id": "dye_colorant",
+      "name": "Dye / colorant",
+      "description": "A plant dye, stain or natural colorant.",
+      "status": "proposed",
+      "seenIn": [
+        "guava",
+        "black_raspberry",
+        "mamoncillo",
+        "champedak",
+        "bush_cherry"
+      ],
+      "note": "Surfaced by research; no accepted use-type covers a dye/colorant end use (industrial_material is about paper/adhesives/films/gums). Awaiting review (see GitHub issue for the vocabulary backfill)."
+    }
+  ]
+}
