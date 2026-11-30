@@ -1,7 +1,11 @@
 # Wheat (*Triticum* spp.)
 
 **Category:** Cereal · **Path:** `crops/raw-data/cereal/wheat.md`
-**Researched:** 2026-11-28
+**Researched:** 2026-11-28 (updated 2026-11-30 against the current template:
+added a structured Religious / ritual use block, milling yield fractions, the
+grain-vs-forage harvest-stage trade-off and the harvest index, and mapped the
+crop's uses and operations to `crops/metadata/use-types.json` and
+`crops/metadata/activities.json`.)
 
 This file is original research synthesis, compiled from the public sources
 listed at the end of the document, with citations tracking each sourced
@@ -114,7 +118,8 @@ genes and can cut yield up to 90% [6].
 - **Life form / season:** Annual grass; **winter** (autumn-sown, over-wintered) or
   **spring** (spring-sown) habit (Finding 1) [2].
 - **Harvest pattern:** **Single annual harvest** at grain maturity; ripening is
-  uniform within a crop (not asynchronous), combine-harvested [1][7].
+  uniform within a crop (not asynchronous), combine-harvested [1][7]. The same
+  crop can instead be grazed or cut for forage (Harvest stages) [12].
 - **Days/years to first bearing:** Grown to maturity in **one season** — roughly
   ~4-5 months (spring) to ~8-10 months including over-wintering (winter); a
   precise days-to-maturity range was **Not sourced** here [2].
@@ -135,7 +140,10 @@ genes and can cut yield up to 90% [6].
   insensitive alleles enable low-latitude culture (Finding 1). Not a tuber/bulb
   crop, so no yield-organ photoperiod effect [2].
 - **Yield:** **World avg ~3.6 t/ha**; intensive ~9+ t/ha; rainfed ~1.3 t/ha;
-  figures conflict by system and FAOSTAT yield is derived (Finding 6) [1].
+  figures conflict by system and FAOSTAT yield is derived (Finding 6) [1]. Modern
+  semidwarf **harvest index is ~0.5** (grain ~half of above-ground dry matter), up
+  from ~0.3-0.35 in tall pre-Green-Revolution wheats — the **Rht** genes raised the
+  grain share, not just biomass (Finding 5) [12].
 - **Water use:** **~450-650 mm** maximum crop evapotranspiration for high yields
   (FAO); a semi-arid Ethiopian lysimeter measured ~427 mm. **Kc** by stage ≈
   0.3-0.4 (initial), 1.05-1.2 (mid-season), 0.2-0.25 (harvest) [4].
@@ -166,8 +174,17 @@ genes and can cut yield up to 90% [6].
   event** [2]. Dose-response figures Not sourced.
 - **Water regime:** **Ordinary rainfed/irrigated** — not a flooded/paddy crop
   (unlike `rice`) [4].
-- **Harvest stages / windows:** **Single stage/window** at grain maturity;
-  uniform ripening (not successive) [1][7].
+- **Harvest stages / windows:** **Single grain-harvest window** at maturity, with
+  uniform (not successive) ripening [1][7]. But the crop carries a real **use
+  trade-off decided before harvest**: it can be (i) taken for **grain** only; (ii)
+  grown **dual-purpose** ("graze and grain") — grazed through winter, then left to
+  grain, costing ~10-20% of grain yield if stock come off by **first hollow stem**
+  (much more if grazed past it); or (iii) cut whole for **hay or whole-crop silage**
+  (or sacrificially grazed on a failing crop), **forgoing the grain entirely** [12].
+  The **straw** is a **sequential** co-product of grain harvest, not a competing
+  one: at a harvest index of ~0.5 the above-ground dry matter runs roughly 51%
+  grain / 32% straw / 11% chaff / 6% leaf, so straw is baled after the grain is
+  combined [12].
 - **Soil biology:** Non-mycorrhizal-dependent cereal in rotation; **volunteer
   wheat** acts as a disease "green bridge" (see Invasiveness). Allelopathy/replant
   specifics Not sourced.
@@ -209,11 +226,13 @@ genes and can cut yield up to 90% [6].
 
 ## Uses and processing
 
-- **Chain (grain → flour → food):** grain → **milled** (bran/germ/endosperm
-  separated for white flour, or whole-milled) → **flour/semolina** → baked
-  (bread), extruded (pasta), made into noodles, bulgur, couscous, porridge,
-  breakfast cereal; **bran and germ** are byproducts (germ pressed for **wheat-germ
-  oil**) [3][7].
+- **Chain (grain → flour → food):** grain → **milled** → **flour/semolina** →
+  baked (bread), made into pasta, noodles, bulgur, couscous, porridge, breakfast
+  cereal. Milling ~100 kg of grain gives about **72-76 kg of white (straight-run /
+  patent) flour** at ~72-76% **extraction**, or ~100% as **wholemeal**; the
+  endosperm is ~85% of the kernel, with ~12-14% **bran** and ~2.5% **germ** removed
+  for white flour (the rest offal/shorts). Bran and germ are byproducts, and the
+  germ is pressed for **wheat-germ oil** [3][7][10].
 - **Chain (hulled wheats):** spikelets → **dehulled** → grain → as above (extra
   step vs free-threshing wheat) (Finding 3) [7].
 - **Chain (whole grain / malt / other):** grain → **malted**, **fermented**
@@ -222,9 +241,32 @@ genes and can cut yield up to 90% [6].
   [7].
 - **Chain (straw):** the **straw** is a major co-product — bedding, fodder,
   thatch, mushroom substrate, biomass [7].
-- **Not otherwise detailed here:** quantitative milling-yield fractions, malting
-  specifications, and industrial starch/gluten yields were not chased down this
-  pass.
+- **Chain (forage / dual-purpose):** the standing crop can be **grazed**, cut for
+  **hay or whole-crop silage**, or grown **dual-purpose** ("graze and grain") —
+  grazed through winter then left to grain (Harvest stages) [12].
+- **Not otherwise detailed here:** malting specifications and industrial
+  starch/gluten yields were not chased down this pass; whole-crop silage yield and
+  feed value were not sourced (only the graze-and-grain penalty).
+
+### Religious / ritual use
+
+Wheat is the required grain for two major rites, which makes its ritual role
+unusually rule-bound — no substitute grain is valid:
+
+- **Christianity (Eucharist):** the Eucharistic bread must be made of **wheat**.
+  Catholic canon law treats wheat as the condition for **valid** matter (canon
+  924 §2), and a completely **gluten-free host is invalid**, gluten being taken as
+  a constituent of wheat bread (very-low-gluten hosts are permitted). The Latin
+  (Western) Church requires **unleavened** bread for a **licit** celebration (canon
+  926), while most **Eastern** churches use **leavened** wheat bread. Substituting
+  another grain is rejected [11].
+- **Judaism (Passover matzah and chametz):** matzah must be made from one of the
+  **five species of grain** (wheat, barley, spelt, rye, oats), and in practice
+  **wheat** is used. It must be **unleavened**, baked fast enough that the dough
+  does not ferment — **under ~18 minutes** from contact with water, by most
+  opinions. The same five grains are what can become **chametz** (leaven),
+  prohibited during Passover, and what carry the dough-offering (**challah**)
+  obligation [11].
 
 ## Open research questions
 
@@ -234,8 +276,10 @@ genes and can cut yield up to 90% [6].
   source [2].
 - **Karnal bunt and wheat blast** quarantine status and spread were **identified,
   not yet sourced** this pass [6].
-- **Milling-yield fractions, labour-hours, and storage shelf-life** figures were
-  not sourced [1][5].
+- **Labour-hours and storage shelf-life** figures were not sourced [1][5].
+  (Milling-yield fractions are now sourced [10].)
+- **Whole-crop wheat silage** yield and feed value (vs grain) were not sourced;
+  only the graze-and-grain grain penalty was [12].
 - **Hybrid-wheat seed-production** methods (chemical hybridising agents, CMS) were
   identified as relevant but not sourced [8].
 - **Controlled-environment/space-agriculture** dwarf-wheat trial figures were not
@@ -313,3 +357,29 @@ disease ~1% prevalence (gliadin/glutenin trigger); wheat allergy up to ~1% (glut
 and α-amylase-inhibitor proteins); the uncertain non-coeliac gluten/wheat
 sensitivity estimates; and gluten's presence in rye and barley. Accessed
 2026-11-28, search snippets/abstracts only.
+
+[10] Flour-milling / extraction sources (Wikipedia "Flour extraction"; the
+openTextBC / eCampusOntario "Milling of Wheat" chapter; an older Cambridge
+extraction-rate table). Supplied: the extraction-rate definition; white
+(straight-run / patent) flour at ~72-76% extraction and wholemeal at ~100%; and
+the kernel split (~85% endosperm, ~12-14% bran, ~2.5% germ) that lower-extraction
+milling removes. Accessed 2026-11-30, search snippets only.
+
+[11] Religious / ritual-use sources. Christianity: catholic.com, Adoremus and EWTN
+summaries of canon 924 §2 (wheat required for valid matter), canon 926 (unleavened
+bread for licit celebration in the Latin Church; leavened in the East), and the
+invalidity of gluten-free hosts. Judaism: Wikipedia "Five species of grain" and
+Orthodox Union / Aish material on matzah (one of the five grains, wheat in
+practice; unleavened, baked under ~18 minutes), chametz and the challah
+obligation. Supplied: the rule that wheat is the sole valid grain for the
+Eucharist and the dominant grain for matzah, with their leaven and timing rules.
+Accessed 2026-11-30, search snippets only; primary texts (the canons, halachic
+codes) were not opened.
+
+[12] Harvest-index and dual-purpose sources (AHDB "main components of yield in
+wheat"; Oklahoma State and GRDC dual-purpose / graze-and-grain fact sheets; a
+cereal-physiology review). Supplied: the modern harvest index ~0.5 (vs ~0.3-0.35
+in tall wheats) and the 51% grain / 32% straw / 11% chaff / 6% leaf benchmark
+split; and the dual-purpose trade-off (graze to first hollow stem for a ~10-20%
+grain penalty, more if later; hay / whole-crop silage / sacrificial grazing as
+grain-forgoing alternatives). Accessed 2026-11-30, search snippets only.

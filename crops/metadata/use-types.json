@@ -11,7 +11,9 @@
       "name": "Human food",
       "description": "Eaten as food - fresh, boiled, roasted or otherwise simply cooked. Everyday cooking is not itself a processing step unless it is needed for safety.",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "wheat"
+      ],
       "note": ""
     },
     {
@@ -19,7 +21,9 @@
       "name": "Culinary ingredient",
       "description": "Flour, starch, gelling agent or thickener used in preparing other food.",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "wheat"
+      ],
       "note": ""
     },
     {
@@ -27,7 +31,9 @@
       "name": "Condiment / flavouring",
       "description": "Used in small amounts for flavour: spices, herbs and seasonings.",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "wheat"
+      ],
       "note": ""
     },
     {
@@ -51,7 +57,9 @@
       "name": "Fermented beverage",
       "description": "Fermented drinks: wine, beer, cider, kombucha, kvass and similar.",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "wheat"
+      ],
       "note": ""
     },
     {
@@ -59,7 +67,9 @@
       "name": "Livestock feed",
       "description": "Fed to animals; may need supplementation.",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "wheat"
+      ],
       "note": ""
     },
     {
@@ -67,7 +77,9 @@
       "name": "Propagation stock",
       "description": "Seed or vegetative planting stock for the next crop.",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "wheat"
+      ],
       "note": ""
     },
     {
@@ -75,7 +87,9 @@
       "name": "Industrial material",
       "description": "Industrial material: paper, adhesives, tablets, films, gums and the like.",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "wheat"
+      ],
       "note": ""
     },
     {
@@ -99,7 +113,9 @@
       "name": "Fibre / material",
       "description": "Fibre, cordage, textile or building material.",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "wheat"
+      ],
       "note": ""
     },
     {
@@ -115,7 +131,9 @@
       "name": "Fuel",
       "description": "Burned or fermented for energy.",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "wheat"
+      ],
       "note": ""
     },
     {
@@ -131,7 +149,9 @@
       "name": "Religious / ritual",
       "description": "Used in religious or ritual practice: ritual objects, offerings, sacraments, festival requirements. The crop's research doc records the tradition and its rules in its Religious / ritual use block.",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "wheat"
+      ],
       "note": ""
     },
     {
