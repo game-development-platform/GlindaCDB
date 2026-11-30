@@ -51,3 +51,22 @@ work was used. The documents themselves are never in this repository.
   self-infertility and pollinizer choice.
   - **Result:** Read 2026-11-20 (HS168, revised February 2024); used in
     mandarin.md [16].
+- [x] **`loquat--ciheam-2003`**: Caballero and Fernández, "Loquat,
+  Production and Market," in Llácer and Badenes (eds.), *First
+  International Symposium on Loquat*, Options Méditerranéennes Série A
+  no. 58: 11-20 (CIHEAM Zaragoza, 2003).
+  - **Where:** om.ciheam.org (its host did not resolve and its mirror gave
+    404 to scripts). Search the volume's table of contents for the
+    production or market chapter.
+  - **Needed for:** the 13-country production table, labour-by-operation
+    shares, purple-spot incidence, calcium-spray results, rootstock
+    lifespans.
+  - **Result:** Read 2026-11-28 (fetched manually, then read); used
+    throughout loquat.md as [14]. It supplied the 13-country world table
+    (and its totals, world shares and the FAO-statistics gap), the Japanese
+    1985-2000 series, the Spanish regional breakdown, the 75%-of-cost
+    labour figure, the ~20-year quince-rootstock lifespan, and the
+    purple-spot incidence (15-25%), value loss (~40%) and calcium-salt
+    control (51-65% reduction). The one requested item not obtained was the
+    per-operation labour split: it appears only in the paper's cost figure
+    (Fig. 1), an image, not in its text.

@@ -1885,13 +1885,3 @@ hybrids.
   - **Where:** extension.umaine.edu/blueberries → enterprise budget page.
     The Excel links aren't exposed to scripts.
   - **Needed for:** labour hours by operation, costs, yields assumed.
-- [ ] **`loquat--ciheam-2003`** (Online): the loquat production and market paper
-  in Llácer and Badenes (eds.), *First International Symposium on
-  Loquat*, Options Méditerranéennes Série A no. 58 (CIHEAM Zaragoza,
-  2003).
-  - **Where:** om.ciheam.org (its host did not resolve and its mirror
-    gave 404 to scripts). Search the volume's table of contents for the
-    production or market chapter.
-  - **Needed for:** the 13-country production table, labour-by-operation
-    shares, purple-spot incidence, calcium-spray results, rootstock
-    lifespans.

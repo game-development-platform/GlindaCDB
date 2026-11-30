@@ -9,12 +9,15 @@ entry and the Almería deficit-irrigation papers. Added: the Lin, Sharpe
 and Janick review in *Horticultural Reviews*, USDA composition data, the
 Hawaii weed risk assessment, the Global Invasive Species Database
 profile, the Soler et al. abstract on Spanish production and a 2023
-Callosa d'en Sarrià press report. The old doc's CIHEAM production and
-market paper could not be reached (its host does not resolve and its
-mirror returns 404), so its labour-by-operation shares, purple-spot
-incidence, calcium-spray results, rootstock-lifespan figures and
-13-country table were dropped. Its world-production abstract was replaced
-by the Lin review and snippets. Estimates are shown in full.)
+Callosa d'en Sarrià press report. On 2026-11-28 the CIHEAM production and
+market paper (Caballero and Fernández 2003 [14]), unreachable on 2026-11-20,
+was fetched manually and read, restoring its 13-country world table,
+purple-spot incidence and calcium-spray results, rootstock lifespans and
+75%-of-cost labour figure, and promoting the former snippet-level CIHEAM
+world-production and Spanish figures to a full citation. The one item not
+recovered is the per-operation labour split: it appears only in the paper's
+cost-breakdown figure (Fig. 1), an image, not in its text. Estimates are
+shown in full.)
 
 This file is original research synthesis, compiled from the public sources
 listed at the end of the document, with citations tracking each sourced
@@ -64,7 +67,9 @@ deflexa* and *Photinia serrulata* appear only as Chinese rootstocks [1].
   other spring fruit" [4].
 - **Spain:** prices are "very high at the beginning of the season (March
   and April), but sharply fall on May and June" when cherries, peaches
-  and plums arrive [4].
+  and plums arrive [4]. Yet most fruit sells into that falling-price part
+  of the window: the Alicante crop is marketed 3% in March, 26% in April,
+  62% in May and 9% in June [14].
 - **Japan:** marketing runs from January to July, with more than 50% of
   fruit sold in June. April sales are rising as protected culture spreads
   [1].
@@ -101,10 +106,14 @@ deflexa* and *Photinia serrulata* appear only as Chinese rootstocks [1].
   not faster development [5].
 
 **Finding 3 — a delicate, hand-intensive fresh fruit.**
-- **Spain:** labour is 66% of total costs, "the highest relative amount of
-  all horticultural crops in Spain" [8]. The old doc's "about
-  three-quarters" figure came from the unreachable CIHEAM paper (Open
-  research questions).
+- **Spain:** labour is the largest cost, and two sources from the same
+  Valencian group rank loquat first among Spanish horticultural crops for
+  it: 75% of total cost on an Alicante 'Algerie' orchard yielding 24,926
+  kg/ha (CIHEAM, Fig. 1) [14], and 66%, "the highest relative amount of
+  all horticultural crops in Spain," in the later Soler abstract [8]. The
+  CIHEAM figure charts the split by operation in an image (Fig. 1) that the
+  text does not transcribe, so only the 75% total and its concentration in
+  thinning and harvesting are recoverable [14] (Open research questions).
 - **Thinning:** Japan leaves 1-4 fruit per panicle [1], one for 'Tanaka'
   and two for 'Mogi' [2]. China leaves 4-6 [1]. Putian growers remove up
   to 30% of whole panicles [1]. Almería leaves 4-5 on main shoots and 1-2
@@ -133,6 +142,8 @@ deflexa* and *Photinia serrulata* appear only as Chinese rootstocks [1].
   - Korean cold injury to young fruit: 10% at -2 °C, 40-49% at -3 °C and
     95-100% at -4 °C. Immature 'Mogi' fruit freezes at -1.4 to -1.8 °C,
     and smaller fruit are more susceptible [1].
+  - Spain: open flowers and small fruit are damaged below -2 °C, and
+    recently set fruit as warm as -1 °C [14].
 - **Field events:** undamaged at -6.7 °C for 12-14 hours on three nights
   in Florida in 1977, and at -6 °C in France in 1985 [1].
 - **Limit for regular cropping:** -3 °C for young fruit limits cropping in
@@ -145,44 +156,89 @@ deflexa* and *Photinia serrulata* appear only as Chinese rootstocks [1].
 
 **Finding 5 — quince rootstock for dwarf, labour-saving orchards.**
 - **Default:** loquat seedlings are preferred over apple, pear, quince or
-  pyracantha rootstocks "under most conditions" (Turkey) [1][2].
+  pyracantha rootstocks "under most conditions" (Turkey) [1][2]. In the
+  three Spanish producing areas a seedling rootstock is used in 90-95% of
+  cases: a relatively large, lime-tolerant tree that bears 3 years after
+  grafting and has a "very extensive productive period"; quince is used in
+  the other 5% [14].
 - **Quince:**
   - **Dwarfing:** quince and pyracantha can cause "extreme dwarfing", to
     under 2.5 m [2].
   - **Uptake:** quince has driven Israeli expansion since 1960 [1][2]. It
     is widely used in Egypt because it tolerates heavier, wetter soils
     [1][2], and in Almería [4][5].
+  - **Benefits (Spain):** on quince the tree becomes productive more
+    quickly and gives larger fruit, and it is more resistant to root
+    choking and more tolerant of salinity than a loquat seedling [14].
   - **Drawbacks:** it puts out numerous suckers [2]. Most quince roots
-    stay within 1 m in Almería [5].
+    stay within 1 m in Almería [5]. In Spain its lack of graft affinity
+    cuts the tree's lifespan to about 20 years, against the seedling's much
+    longer productive life [14].
 - **Israeli dwarf yields:** 7 t/ha at 3 years and 25 t/ha at 7 years [2].
 
 **Finding 6 — China dominates production; Spain dominates exports.**
+- **World table (no FAO series exists):** the CIHEAM paper assembled the
+  only global picture, from researchers in each country, for the countries
+  where loquat is a regular crop on more than 30 ha [14]:
+
+  | Country | Area (ha) | Production (t) | Exports (t) |
+  |---|---|---|---|
+  | China | 42,000 | 200,000 | 2,000 |
+  | Spain | 2,914 | 41,487 | 19,400 |
+  | Turkey | 1,470 | 13,500 | 147 |
+  | Pakistan (local vars.) | 10,000 | 12,800 | — |
+  | Pakistan ('Tanaka') | 1,000 | 16,000 | 1,600 |
+  | Japan | 2,420 | 10,245 | — |
+  | Morocco | 385 | 6,400 | — |
+  | Italy | 663 | 4,412 | — |
+  | Israel | 330 | 3,000 | — |
+  | Greece | 300 | 2,750 | — |
+  | Brazil | 300 | 2,400 | — |
+  | Portugal | 243 | 950 | — |
+  | Egypt | 33 | 440 | — |
+  | Chile | 138 | — | 37 |
+  | **Total** | **62,196** | **314,384** | **23,184** |
+
+  China is 64% of production, Spain 83% of the little that is traded, and
+  world trade is only 7.4% of production; after China the main producers
+  are Spain, Pakistan, Turkey and Japan [14]. (The body text gives
+  Pakistan's local production as 128,000 t, but the table's 12,800 t is
+  what makes all three column totals add up, so the table value is kept and
+  the text figure flagged in Open research questions.)
 - **China:**
   - **1949-1994:** 1,700 ha in 1949 [1], rising to 25,900 ha and 102,000
     t (Fujisaki 1994), led by Fujian and Zhejiang [1].
-  - **Later figures:** about 42,000 ha and 200,000 t, of which about
-    2,000 t is exported (snippet) [13]. Others give about 130,000 ha and
-    over 650,000 t, and 1.2 million t in 2010 (snippets) [13]; the
-    encyclopedia gives about 120,000 ha and 400,000 t [11].
-  - **Range:** grown in 19 provinces, from the Yangtze to Hainan [1].
+  - **Around 2003:** 42,000 ha and 200,000 t, about 2,000 t (<1%)
+    exported, mainly to South-East Asia; area and production had doubled
+    in the preceding ten years [14]. Others give about 130,000 ha and over
+    650,000 t, and 1.2 million t in 2010 (snippets) [13]; the encyclopedia
+    gives about 120,000 ha and 400,000 t [11].
+  - **Range:** grown in 19 provinces, from the Yangtze to Hainan [1]; the
+    CIHEAM paper says 10 provinces plus millions of isolated trees [14].
 - **Japan:**
   - **Area:** 4,162 ha in 1934, displaced by citrus after the war [1].
-  - **Output:** 2,800 ha and 13,000 t (Fujisaki 1994) [1]; 17,000 t
-    (Morton) [2].
+  - **Series (CIHEAM):** 2,580 ha/10,300 t (1985), 2,810/13,000 (1990),
+    2,570/12,300 (1995) and 2,270/7,190 (2000), led by Nagasaki and
+    Kagoshima [14]. Also 2,800 ha and 13,000 t (Fujisaki 1994) [1] and
+    17,000 t (Morton) [2].
   - **Cultivars:** 'Mogi' is 60% of the crop and 'Tanaka' 35% [2].
 - **Spain:**
-  - **Area and output:** 2,914 ha, 41,487 t and 19,400 t exported
-    (CIHEAM 2003 table, snippet) [13]; the encyclopedia also gives
-    41,487 t [11].
+  - **Area and output:** 2,914 ha and 41,487 t, with 19,400 t exported
+    (CIHEAM Table 1) [14]; the encyclopedia also gives 41,487 t [11].
+  - **Regions (CIHEAM Table 3):** Alicante 1,483 ha/22,016 t; Granada 725
+    ha/10,875 t; Málaga 416 ha/6,160 t; Castellón-Valencia 250 ha/2,036 t;
+    Murcia 40 ha/400 t [14]. Andalusia (Granada + Málaga) is thus about
+    41% of national output, close to Soler's "second region, 39%" [8].
   - **Trade:** exports are 36-47% of production, and over 80% of them go
-    to Italy, Portugal and France [8].
-  - **Regions and cultivar:** Andalusia is the second region, with 39% of
-    production. 'Algerie' and its mutations are 98% of south-east coast
-    production [8].
+    to Italy, Portugal and France [8][14].
+  - **Cultivar:** 'Algerie' and its mutations (Cardona, Buenet, Cayetana,
+    Amadeo) are 95% of Marina Baja (Alicante) production [14], and 98% of
+    south-east coast production in the later abstract [8]. Granada's
+    subtropical zone is 80% 'Golden Nugget' [14].
   - **Valencia:** 1,079 ha in 2022, 892 of them in the Callosa d'en
     Sarrià PDO (snippet) [13]. Callosa expected 12,000-13,000 t in 2023,
     about 80% exported, mainly to Italy [12].
-- **Statistics gap:** FAO held no loquat statistics (snippet) [13].
+- **Statistics gap:** FAO keeps no loquat statistics [14].
 
 ## Agronomic data
 
@@ -195,10 +251,13 @@ deflexa* and *Photinia serrulata* appear only as Chinese rootstocks [1].
   only 7-10 days [1]. Seasons: Florida from February, California from
   April, Israel March-May, Brazil May-October [2]; China May-June [1].
 - **Days/years to first bearing:**
-  - **Grafted trees:** bear in 5 years or less [2]. Dwarf Israeli trees
-    give 7 t/ha at 3 years [2].
+  - **Grafted trees:** bear in 5 years or less [2]; Spanish trees grafted
+    on a loquat seedling begin production 3 years after grafting [14].
+    Dwarf Israeli trees give 7 t/ha at 3 years [2].
   - **Seedlings:** take 8-10 years [2].
-  - **Lifespan:** orchards over 30 years old stay productive [1].
+  - **Lifespan:** orchards over 30 years old stay productive [1]; a
+    seedling rootstock gives a "very extensive productive period," but a
+    quince rootstock lasts only about 20 years (Finding 5) [14].
   - **Ramp-up:** 'Wolfe' gives 45 kg per tree at 5 years and 136 kg at
     15-20 years [2].
 - **Climate zones:**
@@ -256,8 +315,10 @@ deflexa* and *Photinia serrulata* appear only as Chinese rootstocks [1].
     Estimates).
   - **Per hectare:** dwarf Israeli trees give 25 t/ha at 7 years [2].
     Japanese fertiliser rates are set for an expected 10 t/ha [1].
-  - **National averages** (derived): China about 3.9 t/ha, Japan about
-    4.6 t/ha and Spain about 14.2 t/ha (see Estimates) [1][13].
+  - **National averages** (derived): from the CIHEAM world table, China
+    about 4.8 t/ha, Spain about 14.2 t/ha, Turkey about 9.2 t/ha and Japan
+    about 3.2 t/ha in 2000; earlier Fujisaki figures give China about 3.9
+    and Japan about 4.6 t/ha (see Estimates) [1][14].
 - **Water use:**
   - **Rainfed:** "In general, loquat does not require irrigation" in Asia.
     Sprinklers are used at maturation against sunburn [1].
@@ -298,11 +359,15 @@ deflexa* and *Photinia serrulata* appear only as Chinese rootstocks [1].
     7.8 [5].
   - **Calcium:** a black fruit pit disorder linked to low soil Ca was
     corrected with 100 kg/ha Ca [1].
-  - **Salinity:** Not sourced.
+  - **Salinity:** no threshold sourced; a quince rootstock is more
+    salinity-tolerant than a loquat seedling (Finding 5) [14].
 - **Storage (postharvest):**
   - **Precooling:** to below 5 °C within 20 hours of harvest [3].
   - **Conditions:** 0-5 °C at over 90% RH. Fruit keeps 3-4 weeks at 0 °C
     and 2 weeks at 10 °C [3].
+  - **Spain (CIHEAM):** 20-25 days in a cold chamber at 3-6 °C, the main
+    drawback being a gradual loss of acidity that strongly lowers quality
+    [14].
   - **Older figures:** 10 days at ordinary temperatures and 4 weeks to 60
     days in cool storage, with a 3-5 day shelf life afterwards [1][2].
   - **CA:** over 40 days at 3 °C with low O2 [1]. The USDA chapter says
@@ -389,6 +454,10 @@ deflexa* and *Photinia serrulata* appear only as Chinese rootstocks [1].
     Nights should stay at or below 15 °C and days at or below 25 °C [1].
   - **Spain:** an EVA cover from budbreak to ripening advanced harvest 6
     days with no yield change [1].
+  - **Spain (mesh screen):** anti-wind/anti-hail netting covered 10% of
+    Alicante acreage around 2003. It adds about 0.174 €/kg to unit cost
+    (19% of income) but is estimated to raise orchard income by about 20%
+    and secures viability where wind damage is a risk [14].
 
 ## Hazards
 
@@ -406,12 +475,31 @@ deflexa* and *Photinia serrulata* appear only as Chinese rootstocks [1].
   - **Fire blight:** Finding 5 and Propagation [1][2].
   - **Root and crown rots:** *Rosellinia necatrix* root rot is the most
     severe disease in China [1]. *Phytophthora* crown rot and
-    *Diplodia natalensis* collar rot are also recorded [2].
+    *Diplodia natalensis* collar rot are also recorded [2]. In Spain soil
+    fungi (*Armillaria*, *Rosellinia*, *Phytophthora* and *Polyporus*) kill
+    1-5% of trees [14].
   - **Leaf and fruit spots:** black spot and scab (*Spilocaea
-    eriobotryae*) in Italy and Australia, and *Entomosporium* leaf spot
-    [1][2].
-- **Physiological disorders:** purple spot is "the main limiting factor" in
-  Spain [8]; black fruit pit (Soil) [1].
+    eriobotryae*, anamorph *Fusicladium eriobotryae*) in Italy and
+    Australia, and *Entomosporium* leaf spot [1][2]. In Spain scab is a
+    leading limiting disease that attacks flowers and fruit through the
+    season, can cost the whole crop, and is held with 3-4 fungicide
+    treatments [14].
+- **Physiological disorders:**
+  - **Purple spot:** "the main limiting factor" in Spain [8][14]. The
+    Spanish literature treats it as a physiological disorder of unclear
+    origin, accentuated by heavier thinning and linked to skin and pulp
+    growth, sugar concentration and a fall in skin mineral content
+    (Cariglio et al. 2002); Lin and Morton instead describe it as sunburn
+    (Weather response) [1][2][14]. It affects 15-25% of fruit and can cut
+    commercial value by about 40% against clean fruit (Tuset et al. 1990),
+    and raises marketing cost because affected fruit must be sorted out and
+    graded separately [14].
+  - **Purple-spot controls:** calcium salts applied over the five weeks
+    before fruit colour change reduce the share of affected fruit by 51-65%;
+    gibberellic acid also has a positive effect; and bagging, common in
+    Japan, is effective but is costly manual labour [14] (and Finding 3).
+  - **Black fruit pit:** a low-soil-calcium disorder corrected with 100
+    kg/ha Ca (Soil) [1].
 - **Pests:** fruit flies, scales, aphids, thrips, codling moth and birds;
   Israel uses wire netting against birds [2].
 - **Postharvest rots:** *Diplodia natalensis*, *Pestalotia* and
@@ -433,7 +521,9 @@ until this project has a place for this kind of health/safety data.
   from Taiwan and increasingly made in Fujian and Zhejiang [1][2].
 - **Chain 3 (preserves):** jam; jelly from slightly underripe fruit, which
   has enough pectin; juice, syrup and candied fruit [1][2]. Poor grades go
-  to jam in India [1].
+  to jam in India [1]. In Alicante unmarketable fruit goes to juice, 10-20%
+  of production depending on the weather, and Category I fruit is conserved
+  in syrup, averaging about 100 t a year [14].
 - **Chain 4 (alcohol):**
   - **Fruit wine:** made from the fruit [1][11].
   - **Seed wine:** seeds (20% starch) have been used for wine [1].
@@ -453,12 +543,14 @@ until this project has a place for this kind of health/safety data.
 
 ## Open research questions
 
-- **Labour share:** 66% of cost [8] against the old doc's "about
-  three-quarters" from the unreachable CIHEAM paper. The labour-by-
-  operation split was not re-found.
-- **Purple spot:** incidence, value loss and the calcium-spray results are
-  not re-sourced. Only "main limiting factor" [8] and bagging [1][2]
-  remain.
+- **Labour share:** two figures from the same Valencian group, 75% of cost
+  [14] and 66% [8], both ranking loquat first among Spanish horticultural
+  crops. The per-operation split is charted only in the CIHEAM cost figure
+  (Fig. 1), an image, so it is still not recoverable as numbers.
+- **Purple spot:** incidence (15-25%), value loss (about 40%) and the
+  calcium-salt control (51-65% reduction) are now sourced from the CIHEAM
+  paper [14]; the only open point is its physiological-disorder framing
+  [14] against Lin's and Morton's sunburn framing [1][2].
 - **Bloom to harvest:** 150-200 days [1] against 90 days [2].
 - **Morton's composition table:** 168 calories and 43.3 g carbohydrate,
   about 3.6 times USDA's fresh values, which suggests a dry or
@@ -470,8 +562,13 @@ until this project has a place for this kind of health/safety data.
 - **Dwarf density:** 4 × 2 m gives 1,250 trees/ha, not Morton's 500 (see
   Estimates) [2].
 - **Chinese area and production:** figures span 25,900-130,000 ha and
-  102,000 t to 1.2 million t across sources and years [1][11][13]. No
-  FAOSTAT series exists [13].
+  102,000 t to 1.2 million t across sources and years [1][11][13]; the
+  CIHEAM table's 42,000 ha / 200,000 t is now a full citation [14]. No
+  FAOSTAT series exists [14].
+- **Pakistan production:** the CIHEAM table gives local-variety production
+  as 12,800 t, which is what balances its three column totals, while the
+  same paper's body text says 128,000 t. The discrepancy is unresolved; the
+  table value is used here [14].
 - **Invasive listings:** Florida, Queensland and South Africa are snippet
   level only [13].
 - **Not sourced:** salinity threshold, labour hours, soil biology and
@@ -486,13 +583,26 @@ until this project has a place for this kind of health/safety data.
 - Fujian: 35,000 ÷ 11,900 = 2.94 t/ha; Zhejiang: 35,000 ÷ 9,100 = 3.85
   t/ha; Jiangsu: 5,000 ÷ 600 = 8.3 t/ha.
 
+**CIHEAM world table** [14] (derived yields and shares from Table 1):
+- World: 314,384 t ÷ 62,196 ha = 5.05 t/ha average.
+- China: 200,000 ÷ 42,000 = 4.76 t/ha; 200,000 ÷ 314,384 = 64% of world
+  production; exports 2,000 ÷ 200,000 = 1%.
+- Spain: 41,487 ÷ 2,914 = 14.2 t/ha; exports 19,400 ÷ 41,487 = 47%, the top
+  of Soler's 36-47% range [8], and 19,400 ÷ 23,184 = 84% of world exports.
+- Others: Turkey 13,500 ÷ 1,470 = 9.2; Japan (2000) 7,190 ÷ 2,270 = 3.2;
+  Morocco 6,400 ÷ 385 = 16.6 (matches the paper's stated 15-25 t/ha);
+  Israel 3,000 ÷ 330 = 9.1; Italy 4,412 ÷ 663 = 6.7; Brazil 2,400 ÷ 300 =
+  8.0; Greece 2,750 ÷ 300 = 9.2; Egypt 440 ÷ 33 = 13.3; Portugal 950 ÷ 243
+  = 3.9 t/ha.
+- World trade: 23,184 ÷ 314,384 = 7.4% of production.
+- The three column totals (62,196 ha, 314,384 t, 23,184 t) are the exact
+  sums of the country rows; that check is what fixes Pakistan's local
+  production at the table's 12,800 t rather than the body text's 128,000 t,
+  and leaves Chile's production blank.
+
 **Later yield checks** [11][13]:
-- China (snippet): 200,000 ÷ 42,000 = 4.76 t/ha; 650,000 ÷ 130,000 = 5.0
-  t/ha.
+- China (snippet): 650,000 ÷ 130,000 = 5.0 t/ha.
 - China (encyclopedia): 400,000 ÷ 120,000 = 3.33 t/ha.
-- Spain (CIHEAM table): 41,487 ÷ 2,914 = 14.2 t/ha. Exports 19,400 ÷
-  41,487 = 47%, the top of Soler's 36-47% range [8].
-- China exports: 2,000 ÷ 200,000 = 1% of production.
 
 **Valencian yield** [12][13] (rough, since the 2023 Callosa figure is
 compared with 2022 regional area): 12,000-13,000 t ÷ 1,079 ha = 11.1-12.0
@@ -631,9 +741,34 @@ forecast; cost rise and causes; export share; 'Xirlero'. Accessed
 - Hueso and Cuevas, *Irrigation Science* (2008), on postharvest RDI water
   savings;
 - a 2021 *Agronomy* (MDPI) paper giving loquat Kc values;
-- the CIHEAM 2003 production table (Spain and China) and its note on FAO;
 - Chinese area and production reports;
 - Valencian 2022 area and PDO share; Callosa labour needs;
 - UF/IFAS, Queensland and South African invasiveness notes.
 
 Accessed 2026-11-20, search snippets only.
+
+[14] Caballero and Fernández, "Loquat, Production and Market," in Llácer
+and Badenes (eds.), *First International Symposium on Loquat*, Options
+Méditerranéennes Série A no. 58: 11-20 (CIHEAM Zaragoza, 2003). The paper
+the 2026-11-20 run could not reach (its host did not resolve and its mirror
+returned 404); supplied in full on 2026-11-28. Supplied:
+- the 13-country world table of area, production and exports (Table 1), its
+  totals, the derived world shares, and the paper's statement that FAO keeps
+  no loquat statistics;
+- the Japanese area/production series 1985-2000 (Table 2) and the Spanish
+  regional breakdown by province (Table 3);
+- country notes (China, Japan, Pakistan, Israel, Egypt, Greece, Morocco,
+  Portugal, Italy, Turkey, Brazil, Chile) with cultivars and trade;
+- labour at 75% of production cost and loquat's first rank among Spanish
+  horticultural crops (Caballero et al. 1992), on an Alicante 'Algerie'
+  basis of 24,926 kg/ha;
+- rootstock shares (90-95% seedling, 5% quince) and the ~20-year quince
+  lifespan; the Alicante monthly marketing split; cold-damage thresholds;
+  scab control and soil-fungus tree losses;
+- purple-spot incidence, value loss and the calcium-salt, gibberellic-acid
+  and bagging controls (Tuset et al. 1990; Cariglio et al. 2002); storage
+  life at 3-6 °C; mesh-screen economics; juice and syrup outlets; export
+  share and destinations.
+Accessed 2026-11-28, fetched manually, then read. Its cost-breakdown
+figure (Fig. 1) and price-trend figure (Fig. 2) are images, so the
+per-operation labour split they chart is not recoverable from the text.
