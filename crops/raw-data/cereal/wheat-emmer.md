@@ -1,7 +1,12 @@
 # Emmer wheat (*Triticum dicoccum*)
 
 **Category:** Cereal · **Path:** `crops/raw-data/cereal/wheat-emmer.md`
-**Researched:** 2026-11-28
+**Researched:** 2026-11-28 (updated 2026-12-07 against the current template:
+added a structured Religious / ritual use block (emmer as the modern reading of
+*kusemet* among the five species; pharaonic bread and beer), sourced the dehulling
+kernel-recovery fraction, noted the harvest-stage trade-off as genus/species-level,
+and mapped uses and operations to `crops/metadata/use-types.json` and
+`crops/metadata/activities.json`.)
 
 This file is original research synthesis, compiled from the public sources
 listed at the end of the document, with citations tracking each sourced
@@ -109,7 +114,9 @@ Emmer-specifics; genus-shared items cited to `wheat.md` [4].
 - **Weather response:** Drought/poor-soil-tolerant; frost a hazard, not a quality
   event [2][4].
 - **Water regime:** Rainfed, not paddy [4].
-- **Harvest stages / windows:** Single uniform-ripening stage [1][4].
+- **Harvest stages / windows:** Single uniform-ripening stage, harvested as
+  **hulled spikelets** (Finding 2) [1][4]; the grain-vs-forage and green-harvest
+  trade-offs and the harvest index are genus/species-level (see `wheat.md`) [4].
 - **Soil biology:** Rotation cereal; suited to low-input rotations (Finding 4)
   [2].
 - **Invasiveness / biosecurity:** A cultivated tetraploid wheat; no invasive
@@ -126,13 +133,29 @@ Emmer-specifics; genus-shared items cited to `wheat.md` [4].
 
 ## Uses and processing
 
-- **Chain:** hulled spikelets → **dehulled** → grain → cooked **whole (farro)** in
-  soups/salads, or milled to **flour** for bread blends, **pasta**, and **beer**;
-  weak-to-moderate gluten limits leavened loaves (Findings 2-4) [1][3].
+- **Chain:** hulled spikelets → **dehulled** (kernel recovery **~70%** of hulled
+  weight — comparable to spelt, well above einkorn's ~58-61%; hull ~30%) → grain →
+  cooked **whole (farro)** in soups/salads, or milled to **flour** for bread blends,
+  **pasta**, and **beer**; weak-to-moderate gluten limits leavened loaves (Findings
+  2-4) [1][3][5].
 - **Protected product:** **Farro della Garfagnana** (PGI emmer) is the marquee
   commercial form (Finding 4) [2].
-- **Not otherwise detailed here:** dehulling yield fractions and malting specifics
-  were not chased this pass [1].
+- **Not otherwise detailed here:** malting specifics were not chased this pass [1];
+  the dehulling kernel-recovery fraction is now sourced (~70%) [5].
+
+### Religious / ritual use
+
+Emmer has a **named place** in the Jewish five-species grain framework. The
+Mishnah's five grains (Hallah 1:1) are ḥittim, se'orim, **kusmin/kusemet**,
+shibbolet shu'al and shippon; **kusemet** (כֻּסֶּמֶת), long translated "spelt", is
+under most modern scholarship identified as **emmer** (*T. dicoccum*) [6]. On that
+reading emmer is explicitly one of the five grains that **can become chametz** and
+from which **matzah** may be made — though the identifications remain disputed and
+the traditional Ashkenazi list names spelt, not emmer [6]. Emmer was also the
+**bread-and-beer grain of pharaonic Egypt** (Finding 3), a major offering grain in
+that now-extinct tradition rather than a living rule [1]. As a wheat with
+**intermediate gluten**, emmer leavens better than einkorn but worse than bread
+wheat (Finding 4) [3].
 
 ## Open research questions
 
@@ -140,7 +163,8 @@ Emmer-specifics; genus-shared items cited to `wheat.md` [4].
   "modestly below durum" and relative gluten/fibre statements) [2][3].
 - **Ethiopia's emmer share** (~7% of wheat) was found in a single source and not
   confirmed; **India's** emmer cultivation was not sourced at all [2].
-- **Dehulling yield fractions and labour** were not sourced [1].
+- **Dehulling labour** was not sourced; the kernel-recovery fraction is now sourced
+  (~70%) [1][5].
 - **The debated domestication geography** (single vs multiple wild populations) is
   unresolved in the sources (Finding 1) [1].
 - Genus-level gaps (FAOSTAT table, Karnal bunt/wheat blast, hybrid seed) are
@@ -179,4 +203,22 @@ beer. Accessed 2026-11-28, search snippets only; no emmer protein figure found.
 the shared *Triticum* biology not repeated here (vernalization/photoperiod,
 self-pollination, water baseline, the ergot/Fusarium/rust hazards) and for the
 hulled-vs-free-threshing and gluten-strength contrasts (emmer descends to durum and,
-via *Ae. tauschii*, to bread wheat). Accessed 2026-11-28.
+via *Ae. tauschii*, to bread wheat), and for the genus-level religious rule and the
+harvest-stage trade-off / harvest index. Accessed 2026-11-28; the genus-shared
+additions read 2026-12-07.
+
+[5] Dehulling-yield sources (a Longin et al. 2015 ancient-hulled-wheat comparison,
+University of Wyoming 2019-2020 ancient-grain trials, and eOrganic dehulling
+material). Supplied: emmer kernel recovery ~70-71% of hulled weight (Longin ~70%
+for emmer and spelt, Wyoming ~71%), comparable to spelt and well above einkorn's
+~58-61%, and that dehulling efficiency depends on grain being well dried. Accessed
+2026-12-07, search snippets/abstracts only.
+
+[6] "Five species of grain" / *kusemet*-identification sources (Wikipedia "Five
+species of grain"; a Tel Aviv University Hebrew-plant-name entry for *kusemet*; a
+yeshiva grain-taxonomy discussion). Supplied: the Mishnah's five grains (Hallah
+1:1) and that *kusemet* (כֻּסֶּמֶת), traditionally rendered "spelt", is under most
+modern scholarship (Felix) identified as emmer (*T. dicoccum*) — one of the five
+grains that can become chametz and be used for matzah; and that the traditional
+Ashkenazi list instead names spelt. Accessed 2026-12-07, search snippets only; the
+identifications are disputed.
