@@ -1,7 +1,11 @@
 # Bread wheat (*Triticum aestivum*)
 
 **Category:** Cereal · **Path:** `crops/raw-data/cereal/wheat-bread.md`
-**Researched:** 2026-11-28
+**Researched:** 2026-11-28 (updated 2026-12-07 against the current template:
+added a structured Religious / ritual use block, carried milling yield fractions
+and the grain-vs-forage harvest trade-off from the updated `wheat.md`, and mapped
+the crop's uses and operations to `crops/metadata/use-types.json` and
+`crops/metadata/activities.json`.)
 
 This file is original research synthesis, compiled from the public sources
 listed at the end of the document, with citations tracking each sourced
@@ -113,7 +117,11 @@ are stated briefly and cited to `wheat.md` [5].
   flowering, **heat/drought at grain-fill** shrivel grain; frost is a hazard, not
   a quality event (genus-shared) [5].
 - **Water regime:** **Rainfed/irrigated**, not paddy [5].
-- **Harvest stages / windows:** **Single** uniform-ripening stage [5].
+- **Harvest stages / windows:** **Single** uniform-ripening grain stage; the genus
+  grain-vs-forage trade-off and harvest index (~0.5) are covered in `wheat.md` [5].
+  Bread-wheat specific: it is the **main dual-purpose wheat** — autumn-sown **hard
+  red winter** is the classic **graze-and-grain** crop (grazed through winter, then
+  left to grain) [5].
 - **Soil biology:** Rotation cereal; **volunteer bread wheat** is a disease green
   bridge (genus-shared) [5].
 - **Invasiveness / biosecurity:** Not a serious invasive; **jointed goatgrass**
@@ -136,16 +144,38 @@ this pass.
 ## Uses and processing
 
 - **Chain (the defining use — leavened baking):** grain → **milled** to white or
-  whole flour → **kneaded and fermented** (the D-genome gluten network traps CO₂)
-  → **risen bread, rolls, buns** (Finding 1) [1][2].
+  whole flour (at the genus extraction fractions — ~72-76% white, ~100% wholemeal,
+  with ~12-14% bran and ~2.5% germ removed for white; see `wheat.md`) → **kneaded
+  and fermented** (the D-genome gluten network traps CO₂) → **risen bread, rolls,
+  buns** (Finding 1) [1][2][5].
 - **Chain (other food):** flour → **noodles, flatbreads, cakes/pastries/biscuits**
   (soft classes), **couscous/bulgur**, breakfast cereals; **bran and germ** are
   milling byproducts (germ → wheat-germ oil) [3][5].
 - **Chain (non-bread):** grain → **malted, fermented** (beer, spirits), **vital
   wheat gluten/seitan**, industrial **starch**; **straw** is a major co-product
   [5].
-- **Not otherwise detailed here:** quantitative milling-extraction fractions and
-  class-by-class utilisation shares were not sourced [3].
+- **Not otherwise detailed here:** class-by-class utilisation shares (bread vs
+  pastry vs export) were not sourced [3]; milling-extraction fractions are carried
+  from `wheat.md` [5].
+
+### Religious / ritual use
+
+The rule that makes **wheat** the required grain for the Eucharist and for Passover
+matzah is genus-level and is set out in `wheat.md` [5]. What is specific to **bread
+wheat** is **leavening**: a risen ritual loaf depends on the strong, gas-trapping
+**D-genome gluten** that defines bread wheat (Finding 1), so the **leavened**
+sacramental and ritual breads are bread wheat in particular.
+
+- **Eastern Christianity (prosphora):** the Orthodox and Byzantine-Catholic
+  Eucharist uses a small **leavened** loaf of wheat flour, yeast, water and
+  (usually) salt [6].
+- **Judaism (challah):** the Sabbath / festival **challah** is a yeast-**leavened**
+  wheat bread [6]. Passover **matzah** is the opposite case — deliberately
+  *unleavened* — so it does not need bread wheat's gluten strength and is a
+  genus-level wheat use, not a bread-wheat-specific one [5].
+- **Western Christianity:** the Latin-Rite host is **unleavened** and so is a
+  genus-level wheat use [5]; where a tradition uses **leavened** communion bread,
+  that is again specifically a bread-wheat product (Finding 1).
 
 ## Open research questions
 
@@ -155,8 +185,8 @@ this pass.
   somewhat (Finding 1) [2].
 - **National utilisation shares by class/end use** (bread vs pastry vs export)
   were not sourced — only qualitative class uses (Finding 2) [3].
-- **Days-to-maturity, milling-extraction fractions, labour-hours** were not
-  sourced [3][5].
+- **Days-to-maturity and labour-hours** were not sourced [3][5].
+  (Milling-extraction fractions are now carried from `wheat.md` [5].)
 - Shared-biology gaps (FAOSTAT 2023 table, Karnal bunt/wheat blast, hybrid-seed
   methods) are tracked under the `wheat` row's requests, not duplicated here [5].
 
@@ -192,5 +222,16 @@ spp.) row — cited for all biology shared across wheats and not repeated here:
 vernalization and the winter/spring split, the long-day photoperiod response,
 predominant self-pollination and isolation distances, water/salinity needs, the
 fungal-toxin (ergot, Fusarium DON) and gluten hazards, the rust/biosecurity
-complex, the semidwarf Rht breeding history, and the yield spread. Accessed
-2026-11-28.
+complex, the semidwarf Rht breeding history, the yield spread, the milling-yield
+fractions, the grain-vs-forage harvest trade-off and harvest index, and the
+genus-level religious rule that wheat is the required grain (with the unleavened
+matzah / Latin-host cases). Accessed 2026-11-28; the genus-shared additions read
+2026-12-07.
+
+[6] Sacramental / ritual leavened-bread sources (Wikipedia "Prosphora" and
+"Sacramental bread"; challah bread references). Supplied: that the Eastern
+Orthodox / Byzantine-Catholic Eucharist uses a small **leavened** wheat-flour loaf
+(prosphora, with yeast, water and usually salt), and that the Jewish Sabbath /
+festival challah is a yeast-**leavened** wheat bread — the leavened ritual breads
+that, by Finding 1, require bread wheat's D-genome gluten. Accessed 2026-12-07,
+search snippets only.

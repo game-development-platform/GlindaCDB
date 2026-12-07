@@ -12,7 +12,8 @@
       "description": "Eaten as food - fresh, boiled, roasted or otherwise simply cooked. Everyday cooking is not itself a processing step unless it is needed for safety.",
       "status": "accepted",
       "seenIn": [
-        "wheat"
+        "wheat",
+        "wheat_bread"
       ],
       "note": ""
     },
@@ -22,7 +23,8 @@
       "description": "Flour, starch, gelling agent or thickener used in preparing other food.",
       "status": "accepted",
       "seenIn": [
-        "wheat"
+        "wheat",
+        "wheat_bread"
       ],
       "note": ""
     },
@@ -58,7 +60,8 @@
       "description": "Fermented drinks: wine, beer, cider, kombucha, kvass and similar.",
       "status": "accepted",
       "seenIn": [
-        "wheat"
+        "wheat",
+        "wheat_bread"
       ],
       "note": ""
     },
@@ -68,7 +71,8 @@
       "description": "Fed to animals; may need supplementation.",
       "status": "accepted",
       "seenIn": [
-        "wheat"
+        "wheat",
+        "wheat_bread"
       ],
       "note": ""
     },
@@ -78,7 +82,8 @@
       "description": "Seed or vegetative planting stock for the next crop.",
       "status": "accepted",
       "seenIn": [
-        "wheat"
+        "wheat",
+        "wheat_bread"
       ],
       "note": ""
     },
@@ -88,7 +93,8 @@
       "description": "Industrial material: paper, adhesives, tablets, films, gums and the like.",
       "status": "accepted",
       "seenIn": [
-        "wheat"
+        "wheat",
+        "wheat_bread"
       ],
       "note": ""
     },
@@ -114,7 +120,8 @@
       "description": "Fibre, cordage, textile or building material.",
       "status": "accepted",
       "seenIn": [
-        "wheat"
+        "wheat",
+        "wheat_bread"
       ],
       "note": ""
     },
@@ -132,7 +139,8 @@
       "description": "Burned or fermented for energy.",
       "status": "accepted",
       "seenIn": [
-        "wheat"
+        "wheat",
+        "wheat_bread"
       ],
       "note": ""
     },
@@ -150,7 +158,8 @@
       "description": "Used in religious or ritual practice: ritual objects, offerings, sacraments, festival requirements. The crop's research doc records the tradition and its rules in its Religious / ritual use block.",
       "status": "accepted",
       "seenIn": [
-        "wheat"
+        "wheat",
+        "wheat_bread"
       ],
       "note": ""
     },
