@@ -41,7 +41,8 @@
         "wheat_durum",
         "wheat_durum_spring",
         "wheat_einkorn",
-        "wheat_emmer"
+        "wheat_emmer",
+        "wheat_spelt"
       ],
       "note": ""
     },
@@ -256,7 +257,8 @@
         "wheat_durum",
         "wheat_durum_spring",
         "wheat_einkorn",
-        "wheat_emmer"
+        "wheat_emmer",
+        "wheat_spelt"
       ],
       "note": ""
     },
@@ -326,7 +328,8 @@
         "wheat_durum",
         "wheat_durum_spring",
         "wheat_einkorn",
-        "wheat_emmer"
+        "wheat_emmer",
+        "wheat_spelt"
       ],
       "note": ""
     },
@@ -342,7 +345,8 @@
         "wheat_durum",
         "wheat_durum_spring",
         "wheat_einkorn",
-        "wheat_emmer"
+        "wheat_emmer",
+        "wheat_spelt"
       ],
       "note": ""
     },
@@ -358,7 +362,8 @@
         "wheat_durum",
         "wheat_durum_spring",
         "wheat_einkorn",
-        "wheat_emmer"
+        "wheat_emmer",
+        "wheat_spelt"
       ],
       "note": ""
     },
@@ -383,7 +388,8 @@
         "wheat_durum",
         "wheat_durum_spring",
         "wheat_einkorn",
-        "wheat_emmer"
+        "wheat_emmer",
+        "wheat_spelt"
       ],
       "note": ""
     },
@@ -544,7 +550,8 @@
         "wheat_durum",
         "wheat_durum_spring",
         "wheat_einkorn",
-        "wheat_emmer"
+        "wheat_emmer",
+        "wheat_spelt"
       ],
       "note": ""
     },
@@ -612,7 +619,8 @@
       "description": "Roast produce (coffee, nuts, chicory, cacao).",
       "status": "accepted",
       "seenIn": [
-        "wheat_durum"
+        "wheat_durum",
+        "wheat_spelt"
       ],
       "note": ""
     },
@@ -695,7 +703,8 @@
       "status": "proposed",
       "seenIn": [
         "wheat_einkorn",
-        "wheat_emmer"
+        "wheat_emmer",
+        "wheat_spelt"
       ],
       "note": "Surfaced by einkorn research. The hulled wheats (einkorn, emmer, spelt) and other hulled grains (hulled barley, rice, oats) need a dehulling step after threshing and before milling. No accepted id covers it: thresh_grain separates grain from the ear/head/pod, winnow_grain separates grain from chaff by air, and crack_shells is for nut shells - none removes the glumes clasping a cereal kernel. Awaiting review."
     }

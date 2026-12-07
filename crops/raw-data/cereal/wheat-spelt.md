@@ -1,7 +1,12 @@
 # Spelt wheat (*Triticum spelta*)
 
 **Category:** Cereal · **Path:** `crops/raw-data/cereal/wheat-spelt.md`
-**Researched:** 2026-11-28
+**Researched:** 2026-11-28 (updated 2026-12-07 against the current template:
+added a structured Religious / ritual use block (spelt named in the traditional
+five species; the *kusemet* reassignment; D-genome leavening), sourced the
+dehulling kernel-recovery fraction, confirmed the harvest-stage trade-off
+(Grünkern), and mapped uses and operations to `crops/metadata/use-types.json` and
+`crops/metadata/activities.json`.)
 
 This file is original research synthesis, compiled from the public sources
 listed at the end of the document, with citations tracking each sourced
@@ -111,7 +116,8 @@ Spelt-specifics; genus-shared items cited to `wheat.md` [4].
 - **Water regime:** Rainfed, not paddy [4].
 - **Harvest stages / windows:** **Two** — green (~late June-July, for Grünkern)
   and mature (for grain); taking the green one forgoes the mature grain (Finding
-  3; Entry 32) [2].
+  3; Entry 32) [2]. The genus grain-vs-forage trade-off and harvest index are in
+  `wheat.md` [4].
 - **Soil biology:** Rotation cereal; suited to low-input rotations [2].
 - **Invasiveness / biosecurity:** A cultivated hexaploid wheat; no invasive
   listing found; genus rust/biosecurity context applies [4].
@@ -128,13 +134,29 @@ Spelt-specifics; genus-shared items cited to `wheat.md` [4].
 
 ## Uses and processing
 
-- **Chain (grain):** hulled spikelets → **dehulled** → grain → milled to **flour**
-  for bread (weaker, lower-volume loaves; soakers used), **crackers and cookies**,
-  or cooked whole (farro grande) (Findings 3-4) [2][3].
+- **Chain (grain):** hulled spikelets → **dehulled** (kernel recovery **~70%** of
+  hulled weight, ~55-75% across lines — like emmer, well above einkorn's ~58-61%;
+  hull ~30%) → grain → milled to **flour** for bread (weaker, lower-volume loaves;
+  soakers used), **crackers and cookies**, or cooked whole (farro grande) (Findings
+  3-4) [2][3][5].
 - **Chain (Grünkern):** **half-ripe spelt → kiln-dried/roasted → Grünkern**, used
   in soups and patties (a Bauland specialty) (Finding 3) [2].
-- **Not otherwise detailed here:** beer/other uses, dehulling yield fractions and
-  the Grünkern kilning process in detail were not chased this pass [2].
+- **Not otherwise detailed here:** beer/other uses and the Grünkern kilning process
+  in detail were not chased this pass [2]; the dehulling kernel-recovery fraction is
+  now sourced (~70%) [5].
+
+### Religious / ritual use
+
+Spelt is the one hulled wheat **named in the traditional Jewish five-species list**
+— wheat, barley, oats, rye and **spelt** — so classically it is one of the grains
+that can become **chametz** and from which **matzah** may be made [6]. The modern
+reading complicates this: biblical *kusemet*, long rendered "spelt", is under most
+current scholarship identified instead as **emmer** (see `wheat-emmer.md`), which
+would displace spelt from that slot even as the traditional Ashkenazi list keeps it
+[6]. Unlike einkorn and emmer, spelt is **hexaploid and carries the D genome**
+(Finding 1), so it can raise a **leavened** loaf — making it the hulled wheat most
+usable for the leavened ritual breads (challah, communion bread), not only
+unleavened matzah [1][3].
 
 ## Open research questions
 
@@ -144,7 +166,8 @@ Spelt-specifics; genus-shared items cited to `wheat.md` [4].
   shared ancestry with bread wheat) is unresolved in the sources (Finding 2) [1].
 - **Whether Grünkern carries a protected geographical indication** (a "Fränkischer
   Grünkern"-type mark) was not confirmed this pass [2].
-- **Dehulling and Grünkern-kilning yields/labour** were not sourced [2].
+- **Grünkern-kilning yield/labour and dehulling labour** were not sourced; the
+  dehulling kernel-recovery fraction is now sourced (~70%) [2][5].
 - Genus-level gaps (FAOSTAT table, Karnal bunt/wheat blast, hybrid seed) are
   tracked under the `wheat` row [4].
 
@@ -183,5 +206,20 @@ coeliac source, treated as established wheat fact via `wheat.md`.
 the shared *Triticum* biology not repeated here (vernalization/photoperiod,
 self-pollination, water baseline, the ergot/Fusarium/rust hazards, the coeliac
 status of all wheats) and for the hulled-vs-free-threshing and gluten-strength
-contrasts (spelt shares bread wheat's hexaploid genome but is hulled). Accessed
-2026-11-28.
+contrasts (spelt shares bread wheat's hexaploid genome but is hulled), and for the genus-level religious rule and the harvest-stage
+trade-off / harvest index. Accessed 2026-11-28; the genus-shared additions read
+2026-12-07.
+
+[5] Dehulling-yield sources (a Longin et al. 2015 ancient-hulled-wheat comparison
+and University of Wyoming 2019-2020 ancient-grain trials). Supplied: spelt kernel
+recovery ~70% of hulled weight (Longin ~70% for spelt and emmer; spelt lines range
+~55-75%), like emmer and well above einkorn's ~58-61%, with efficiency depending on
+the grain being well dried. Accessed 2026-12-07, search snippets/abstracts only.
+
+[6] "Five species of grain" sources (Wikipedia "Five species of grain" and
+"Chametz", with the *kusemet*-identification material). Supplied: that the
+traditional Ashkenazi five grains are wheat, barley, oats, rye and spelt (spelt
+named), that matzah and chametz are restricted to them, and that biblical *kusemet*
+— long rendered "spelt" — is under most modern scholarship identified instead as
+emmer, contesting spelt's slot. Accessed 2026-12-07, search snippets only; the
+identifications are disputed.

@@ -115,6 +115,9 @@ plain name with the cropID, doc and Finding.
     kiln-dried for Grünkern** (green spelt) cannot then ripen for mature grain — one crop, two
     mutually-exclusive maturity-staged products from a cereal (the same "maturity chosen per harvest"
     sub-pattern as shiikuwasha, here with a roasting/kilning step on the green take).
+  - `wheat_durum` (`wheat-durum.md`, Uses → freekeh chain): a durum crop cut **green at the milk stage
+    and roasted for freekeh** cannot then ripen for mature grain/semolina — the same green-vs-mature
+    maturity trade-off as spelt's Grünkern, here on the pasta wheat.
 - **Seen in (imported):** bitter orange (blossoms for neroli are taken at the cost of fruit); coconut
   (a tapped spadix sets no nuts); date palm (trunk tapping means no dates for 2-4 years and can kill the
   palm); okra (pod vs seed); giant granadilla (immature vegetable vs ripe fruit); cassava (five leaf cuts
