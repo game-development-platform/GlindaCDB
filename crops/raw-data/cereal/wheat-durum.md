@@ -1,7 +1,11 @@
 # Durum wheat (*Triticum durum*)
 
 **Category:** Cereal · **Path:** `crops/raw-data/cereal/wheat-durum.md`
-**Researched:** 2026-11-28
+**Researched:** 2026-11-28 (updated 2026-12-07 against the current template:
+added a structured Religious / ritual use block, the durum semolina-extraction
+yield, and the green-harvest (freekeh) harvest-stage trade-off, and mapped the
+crop's uses and operations to `crops/metadata/use-types.json` and
+`crops/metadata/activities.json`.)
 
 This file is original research synthesis, compiled from the public sources
 listed at the end of the document, with citations tracking each sourced
@@ -123,7 +127,11 @@ briefly and cited to `wheat.md` [4].
   (more limiting than for bread wheat given where durum grows); frost a hazard,
   not a quality event (Finding 3) [1][4].
 - **Water regime:** **Rainfed/irrigated**, not paddy [4].
-- **Harvest stages / windows:** **Single** uniform-ripening stage [4].
+- **Harvest stages / windows:** Normally a **single** uniform-ripening grain stage
+  [4]; the genus grain-vs-forage trade-off and harvest index (~0.5) are in
+  `wheat.md` [4]. Durum-specific trade-off: the crop can instead be cut **green at
+  the milk stage for freekeh** (roasted green wheat), which forecloses the mature
+  semolina/pasta harvest of that portion (see Uses) [6].
 - **Soil biology:** Rotation cereal; **volunteer durum** a disease green bridge
   (genus-shared) [4].
 - **Invasiveness / biosecurity:** Not a serious invasive; jointed-goatgrass gene
@@ -144,14 +152,31 @@ briefly and cited to `wheat.md` [4].
 ## Uses and processing
 
 - **Chain (the defining use — pasta):** grain → **milled to semolina** (coarse,
-  not fine flour) → **extruded/shaped and dried** → **pasta**; also **couscous**
-  (rolled semolina), **bulgur** and **freekeh** (Finding 1) [1][2].
+  not fine flour; **~62-66% semolina**, ~70-75% total milling yield, higher from
+  larger, more-vitreous kernels) → **extruded/shaped and dried** → **pasta**; also
+  **couscous** (rolled, steamed semolina granules) and **bulgur** (parboiled, dried
+  and cracked wheat) (Finding 1) [1][2][5].
+- **Chain (freekeh — green, roasted):** durum cut **green, at the milk stage** →
+  briefly dried → **burned/roasted until the glumes char** (the smoky flavour) →
+  **rubbed** to strip the chaff (Arabic *farīk*, "to rub") → sun-dried for storage →
+  optionally **cracked**. Harvesting green for freekeh **forecloses the mature
+  semolina/pasta harvest** of that portion (a durum harvest-stage trade-off) [6].
 - **Chain (bread):** semolina/flour → dense **Mediterranean & North-African durum
   breads** (durum makes poorer *leavened* loaves than bread wheat) [1][2].
 - **Chain (byproducts):** **bran/middlings** from milling → feed; **straw** a
   co-product (genus-shared) [4].
-- **Not otherwise detailed here:** semolina-extraction fractions, pasta-drying
-  specifications and pigment-retention figures were not chased down this pass [2].
+- **Not otherwise detailed here:** pasta-drying specifications and pigment-retention
+  figures were not chased down this pass [2]; the semolina-extraction yield is now
+  sourced (~62-66% semolina) [5].
+
+### Religious / ritual use
+
+The genus rule that **wheat** is the required grain for the Eucharist and Passover
+matzah is in `wheat.md` [4]; durum has **no durum-specific religious requirement**.
+As a wheat it is valid for the **unleavened** ritual uses that accept any wheat
+(the Latin-Rite host, Passover matzah) [4], but it is **excluded from the leavened
+ritual breads** (Jewish challah, Orthodox prosphora): lacking the D genome, durum
+cannot form the gas-trapping gluten those risen loaves need (Finding 1) [2][4].
 
 ## Open research questions
 
@@ -159,8 +184,8 @@ briefly and cited to `wheat.md` [4].
   exclusion difference) was **not sourced** this pass — flagged under Soil [4].
 - **A clean durum-specific per-100 g composition** and a **stable per-ha yield**
   figure were not sourced [1][4].
-- **Days-to-maturity, semolina-extraction fractions, labour-hours** were not
-  sourced [1][2].
+- **Days-to-maturity and labour-hours** were not sourced [1][2].
+  (The semolina-extraction yield is now sourced [5].)
 - **The γ-gliadin / LMW-glutenin cooking-quality link** is debated in the sources
   (protein content dominates) and not resolved (Finding 2) [2].
 - Shared-biology gaps (FAOSTAT 2023 table, Karnal bunt/wheat blast, hybrid-seed
@@ -198,4 +223,21 @@ spp.) row, and `wheat-bread.md` (*T. aestivum*) — cited for the biology shared
 across wheats and not repeated here (vernalization and the winter/spring split,
 long-day photoperiod, self-pollination, water/salinity baseline, the fungal-toxin
 and gluten hazards with their EU DON limits, the rust/biosecurity complex, and the
-yield spread) and for the D-genome bread-making contrast. Accessed 2026-11-28.
+yield spread) and for the D-genome bread-making contrast, the genus-level religious rule, the
+grain-vs-forage harvest trade-off and the harvest index. Accessed 2026-11-28; the
+genus-shared additions read 2026-12-07.
+
+[5] Durum milling / semolina-yield sources (U.S. Wheat Associates San Joaquin
+durum crop-quality reports and Canadian Grain Commission durum harvest-quality
+data, plus a durum grain-tissue milling study). Supplied: semolina extraction
+~62-66% of cleaned grain with ~70-75% total milling yield, higher from larger,
+more-vitreous kernels, and that ash/colour rise sharply above ~65% extraction.
+Accessed 2026-12-07, search snippets only; figures come from different test mills
+and are not directly interchangeable.
+
+[6] Freekeh-process sources (Wikipedia "Freekeh"; ancient-grain and baking-trade
+descriptions). Supplied: that freekeh is durum cut **green at the milk stage**,
+briefly dried, then **burned/roasted until the glumes char** (the smoky flavour),
+**rubbed** to strip the chaff (Arabic *farīk*, "to rub"), sun-dried for storage,
+and optionally cracked. Accessed 2026-12-07, search snippets only; the
+accidental-fire origin story is anecdotal.

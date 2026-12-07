@@ -37,7 +37,8 @@
       "status": "accepted",
       "seenIn": [
         "wheat",
-        "wheat_bread"
+        "wheat_bread",
+        "wheat_durum"
       ],
       "note": ""
     },
@@ -166,7 +167,8 @@
       "status": "accepted",
       "seenIn": [
         "wheat",
-        "wheat_bread"
+        "wheat_bread",
+        "wheat_durum"
       ],
       "note": ""
     },
@@ -187,7 +189,8 @@
       "status": "accepted",
       "seenIn": [
         "wheat",
-        "wheat_bread"
+        "wheat_bread",
+        "wheat_durum"
       ],
       "note": ""
     },
@@ -244,7 +247,8 @@
       "status": "accepted",
       "seenIn": [
         "wheat",
-        "wheat_bread"
+        "wheat_bread",
+        "wheat_durum"
       ],
       "note": ""
     },
@@ -310,7 +314,8 @@
       "status": "accepted",
       "seenIn": [
         "wheat",
-        "wheat_bread"
+        "wheat_bread",
+        "wheat_durum"
       ],
       "note": ""
     },
@@ -322,7 +327,8 @@
       "status": "accepted",
       "seenIn": [
         "wheat",
-        "wheat_bread"
+        "wheat_bread",
+        "wheat_durum"
       ],
       "note": ""
     },
@@ -334,7 +340,8 @@
       "status": "accepted",
       "seenIn": [
         "wheat",
-        "wheat_bread"
+        "wheat_bread",
+        "wheat_durum"
       ],
       "note": ""
     },
@@ -355,7 +362,8 @@
       "status": "accepted",
       "seenIn": [
         "wheat",
-        "wheat_bread"
+        "wheat_bread",
+        "wheat_durum"
       ],
       "note": ""
     },
@@ -511,7 +519,8 @@
       "status": "accepted",
       "seenIn": [
         "wheat",
-        "wheat_bread"
+        "wheat_bread",
+        "wheat_durum"
       ],
       "note": ""
     },
@@ -578,7 +587,9 @@
       "group": "processing",
       "description": "Roast produce (coffee, nuts, chicory, cacao).",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "wheat_durum"
+      ],
       "note": ""
     },
     {
@@ -619,9 +630,32 @@
       "description": "Make pasta from semolina or flour (mix, extrude or roll, and dry).",
       "status": "proposed",
       "seenIn": [
-        "wheat"
+        "wheat",
+        "wheat_durum"
       ],
-      "note": "Surfaced by research; no accepted activity covers making dried pasta - the same product-level gap that make_starch_noodles and make_konnyaku already fill. Primarily a durum-wheat product (wheat_durum). Related granularities (couscous, bulgur) are deferred. Awaiting review."
+      "note": "Surfaced by research; no accepted activity covers making dried pasta - the same product-level gap that make_starch_noodles and make_konnyaku already fill. Durum (wheat_durum) is the primary pasta wheat. Sibling proposals make_couscous and make_bulgur cover the other distinct semolina/wheat products. Awaiting review."
+    },
+    {
+      "id": "make_couscous",
+      "name": "Make couscous",
+      "group": "processing",
+      "description": "Roll semolina into granules, steam, and dry to make couscous.",
+      "status": "proposed",
+      "seenIn": [
+        "wheat_durum"
+      ],
+      "note": "Surfaced by durum research. No accepted id covers it: it is not milling, and it adds a distinct steaming step that make_pasta (mix, extrude or roll, and dry) does not. Closest rejected: make_pasta. Awaiting review."
+    },
+    {
+      "id": "make_bulgur",
+      "name": "Make bulgur",
+      "group": "processing",
+      "description": "Parboil whole wheat grain, dry it, then crack or grind it to make bulgur.",
+      "status": "proposed",
+      "seenIn": [
+        "wheat_durum"
+      ],
+      "note": "Surfaced by durum research. No accepted id covers the parboiling-of-whole-grain step; the later drying and cracking map to dry_produce and mill_dry, but the parboil does not. Closest rejected: cook_preserve (which is about preserving by cooking, not pre-gelatinising grain for a shelf-stable staple). Awaiting review."
     }
   ]
 }

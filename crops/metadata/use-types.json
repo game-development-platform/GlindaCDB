@@ -13,7 +13,8 @@
       "status": "accepted",
       "seenIn": [
         "wheat",
-        "wheat_bread"
+        "wheat_bread",
+        "wheat_durum"
       ],
       "note": ""
     },
@@ -24,7 +25,8 @@
       "status": "accepted",
       "seenIn": [
         "wheat",
-        "wheat_bread"
+        "wheat_bread",
+        "wheat_durum"
       ],
       "note": ""
     },
@@ -72,7 +74,8 @@
       "status": "accepted",
       "seenIn": [
         "wheat",
-        "wheat_bread"
+        "wheat_bread",
+        "wheat_durum"
       ],
       "note": ""
     },
@@ -83,7 +86,8 @@
       "status": "accepted",
       "seenIn": [
         "wheat",
-        "wheat_bread"
+        "wheat_bread",
+        "wheat_durum"
       ],
       "note": ""
     },
@@ -121,7 +125,8 @@
       "status": "accepted",
       "seenIn": [
         "wheat",
-        "wheat_bread"
+        "wheat_bread",
+        "wheat_durum"
       ],
       "note": ""
     },
@@ -140,7 +145,8 @@
       "status": "accepted",
       "seenIn": [
         "wheat",
-        "wheat_bread"
+        "wheat_bread",
+        "wheat_durum"
       ],
       "note": ""
     },
