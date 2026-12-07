@@ -1,7 +1,11 @@
 # Spring durum wheat (*Triticum durum*, spring habit)
 
 **Category:** Cereal · **Path:** `crops/raw-data/cereal/wheat-durum-spring.md`
-**Researched:** 2026-11-28
+**Researched:** 2026-11-28 (updated 2026-12-07 against the current template: the
+new template angles — religious/ritual use, processing yields, the harvest-stage
+trade-off — are all species-level for spring durum and are carried from
+`wheat-durum.md`; added the short deferrals and mapped uses/operations to
+`crops/metadata/use-types.json` and `crops/metadata/activities.json`.)
 
 This file is original research synthesis, compiled from the public sources
 listed at the end of the document, with citations tracking each sourced
@@ -93,7 +97,9 @@ Spring-habit specifics only; everything else is in `wheat-durum.md` / `wheat.md`
 - **Soil / Storage / Establishment / Weather / Water regime / Harvest stages /
   Soil biology / Invasiveness / Controlled environment:** As `wheat_durum`
   (not repeated); the only spring-specific points are the **no-vernalization
-  habit** and the **two sowing calendars** above [3].
+  habit** and the **two sowing calendars** above [3]. The harvest-stage trade-offs
+  (grain-vs-forage, and the green-harvest **freekeh** option) and the harvest index
+  are species/genus-level — see `wheat-durum.md` / `wheat.md` [3].
 - **Cultivars:** Spring-habit durum varieties; Desert Durum survey leaders
   'Miwok' (California) and 'Powell' (Finding 3) [2].
 
@@ -110,8 +116,16 @@ was found this pass.
   bulgur**; dense durum breads [2][3].
 - **Desert Durum** specifically is milled for **premium pasta semolina**, much of
   it **exported identity-preserved** to Italian pasta makers (Finding 3) [2].
-- **Not otherwise detailed here:** the generic semolina/pasta processing chain is
-  in `wheat-durum.md` [3].
+- **Not otherwise detailed here:** the generic semolina/pasta processing chain and
+  its yields (~62-66% semolina) are in `wheat-durum.md` [3].
+
+### Religious / ritual use
+
+As `wheat_durum`: durum has **no durum-specific — and no spring-habit-specific —
+ritual requirement**. As a wheat it is valid for the **unleavened** ritual uses
+that accept any wheat (the Latin-Rite host, Passover matzah) and is **excluded from
+the leavened ritual breads** (challah, prosphora), which need bread wheat's
+D-genome gluten. See `wheat-durum.md` and `wheat.md` [3].
 
 ## Open research questions
 
@@ -158,4 +172,7 @@ snippets only; some figures not verified in detail.
 `wheat.md` (the genus row) — cited for all durum species biology (hard vitreous
 yellow grain, semolina/pasta use, cadmium, drought exposure, hazards) and all
 shared *Triticum* biology (the VRN/PPD machinery, self-pollination, water baseline,
-fungal-toxin and gluten hazards) not repeated here. Accessed 2026-11-28.
+fungal-toxin and gluten hazards) not repeated here, and now also for the
+species-level religious/ritual rule, the semolina-extraction yield (~62-66%) and
+the harvest-stage trade-offs / harvest index. Accessed 2026-11-28; the
+genus/species additions read 2026-12-07.
