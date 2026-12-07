@@ -39,7 +39,8 @@
         "wheat",
         "wheat_bread",
         "wheat_durum",
-        "wheat_durum_spring"
+        "wheat_durum_spring",
+        "wheat_einkorn"
       ],
       "note": ""
     },
@@ -252,7 +253,8 @@
         "wheat",
         "wheat_bread",
         "wheat_durum",
-        "wheat_durum_spring"
+        "wheat_durum_spring",
+        "wheat_einkorn"
       ],
       "note": ""
     },
@@ -320,7 +322,8 @@
         "wheat",
         "wheat_bread",
         "wheat_durum",
-        "wheat_durum_spring"
+        "wheat_durum_spring",
+        "wheat_einkorn"
       ],
       "note": ""
     },
@@ -334,7 +337,8 @@
         "wheat",
         "wheat_bread",
         "wheat_durum",
-        "wheat_durum_spring"
+        "wheat_durum_spring",
+        "wheat_einkorn"
       ],
       "note": ""
     },
@@ -348,7 +352,8 @@
         "wheat",
         "wheat_bread",
         "wheat_durum",
-        "wheat_durum_spring"
+        "wheat_durum_spring",
+        "wheat_einkorn"
       ],
       "note": ""
     },
@@ -371,7 +376,8 @@
         "wheat",
         "wheat_bread",
         "wheat_durum",
-        "wheat_durum_spring"
+        "wheat_durum_spring",
+        "wheat_einkorn"
       ],
       "note": ""
     },
@@ -529,7 +535,8 @@
         "wheat",
         "wheat_bread",
         "wheat_durum",
-        "wheat_durum_spring"
+        "wheat_durum_spring",
+        "wheat_einkorn"
       ],
       "note": ""
     },
@@ -641,7 +648,8 @@
       "seenIn": [
         "wheat",
         "wheat_durum",
-        "wheat_durum_spring"
+        "wheat_durum_spring",
+        "wheat_einkorn"
       ],
       "note": "Surfaced by research; no accepted activity covers making dried pasta - the same product-level gap that make_starch_noodles and make_konnyaku already fill. Durum (wheat_durum) is the primary pasta wheat. Sibling proposals make_couscous and make_bulgur cover the other distinct semolina/wheat products. Awaiting review."
     },
@@ -668,6 +676,17 @@
         "wheat_durum_spring"
       ],
       "note": "Surfaced by durum research. No accepted id covers the parboiling-of-whole-grain step; the later drying and cracking map to dry_produce and mill_dry, but the parboil does not. Closest rejected: cook_preserve (which is about preserving by cooking, not pre-gelatinising grain for a shelf-stable staple). Awaiting review."
+    },
+    {
+      "id": "dehull_grain",
+      "name": "Dehull grain",
+      "group": "post_harvest",
+      "description": "Remove the adhering hull/glumes from a hulled grain to free the kernel.",
+      "status": "proposed",
+      "seenIn": [
+        "wheat_einkorn"
+      ],
+      "note": "Surfaced by einkorn research. The hulled wheats (einkorn, emmer, spelt) and other hulled grains (hulled barley, rice, oats) need a dehulling step after threshing and before milling. No accepted id covers it: thresh_grain separates grain from the ear/head/pod, winnow_grain separates grain from chaff by air, and crack_shells is for nut shells - none removes the glumes clasping a cereal kernel. Awaiting review."
     }
   ]
 }

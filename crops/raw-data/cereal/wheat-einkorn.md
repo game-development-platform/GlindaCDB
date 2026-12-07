@@ -1,7 +1,11 @@
 # Einkorn wheat (*Triticum monococcum*)
 
 **Category:** Cereal · **Path:** `crops/raw-data/cereal/wheat-einkorn.md`
-**Researched:** 2026-11-28
+**Researched:** 2026-11-28 (updated 2026-12-07 against the current template:
+added a structured Religious / ritual use block (the five-species identification
+question), sourced the dehulling kernel-recovery fraction, noted the harvest-stage
+trade-off as genus/species-level, and mapped uses and operations to
+`crops/metadata/use-types.json` and `crops/metadata/activities.json`.)
 
 This file is original research synthesis, compiled from the public sources
 listed at the end of the document, with citations tracking each sourced
@@ -107,7 +111,9 @@ Einkorn-specifics; genus-shared items are cited to `wheat.md` [4].
 - **Weather response:** **Drought- and poor-soil-tolerant**, with better **yield
   stability** in harsh years (frost a hazard, not a quality event) (Finding 4) [3].
 - **Water regime:** Rainfed, not paddy [4].
-- **Harvest stages / windows:** Single uniform-ripening stage [1][4].
+- **Harvest stages / windows:** Single uniform-ripening stage, harvested as
+  **hulled spikelets** (Finding 2) [1][4]; the grain-vs-forage and green-harvest
+  trade-offs and the harvest index are genus/species-level (see `wheat.md`) [4].
 - **Soil biology:** Rotation cereal; suited to low-input/organic rotations
   (Finding 4) [3].
 - **Invasiveness / biosecurity:** A cultivated diploid wheat; no invasive listing
@@ -127,14 +133,31 @@ Einkorn-specifics; genus-shared items are cited to `wheat.md` [4].
 
 ## Uses and processing
 
-- **Chain:** hulled spikelets → **dehulled** → grain → milled to **flour**, or
-  cooked **whole (farro piccolo)** → **cookies, flatbreads/unleavened foods, dry
-  pasta, porridge**; weak gluten limits leavened bread (Findings 2-3) [1][2].
+- **Chain:** hulled spikelets → **dehulled** (kernel recovery **~58-61%** of hulled
+  weight — the **lowest of the hulled wheats**; hull ~40%, vs ~70% recovery for
+  emmer and spelt) → grain → milled to **flour**, or cooked **whole (farro
+  piccolo)** → **cookies, flatbreads/unleavened foods, dry pasta, porridge**; weak
+  gluten limits leavened bread (Findings 2-3) [1][2][5].
 - **Nutrition/positioning:** marketed as a **high-protein, high-mineral, high-
   lutein "ancient grain"** for low-input/organic and heritage markets (Finding 4)
   [2][3].
-- **Not otherwise detailed here:** dehulling yield fractions and malting/other uses
-  were not chased this pass [1].
+- **Not otherwise detailed here:** malting and other minor uses were not chased
+  this pass [1]; the dehulling kernel-recovery fraction is now sourced (~58-61%)
+  [5].
+
+### Religious / ritual use
+
+Einkorn's ritual relevance is a **wheat-species-identification** question in Jewish
+law. Matzah may be made only from the **five species of grain**, and only those
+five can become **chametz** (leaven); the traditional list is wheat, barley, oats,
+rye and spelt [6]. Einkorn is **not named in that traditional list**, but the
+ancient hulled wheats sit at the centre of a long-standing dispute over how the
+Talmudic species map onto modern botany — some modern scholarship identifies the
+five with einkorn, emmer, spelt and (two forms of) barley [6]. So whether einkorn
+counts as "wheat" for matzah and chametz **turns on that unsettled identification**,
+which this doc does not resolve. Independently of the ruling, einkorn's **weak
+gluten** (Finding 3) suits it to **unleavened** foods, so even where used ritually
+it fits matzah far better than a leavened loaf [2].
 
 ## Open research questions
 
@@ -143,7 +166,8 @@ Einkorn-specifics; genus-shared items are cited to `wheat.md` [4].
   [2][3].
 - **The lutein/carotenoid multiple vs bread wheat** is given inconsistently
   (~3-8×) across sources, several of them commercial (Finding 4) [2].
-- **Dehulling yield fractions and labour** were not sourced [1].
+- **Dehulling labour** was not sourced; the kernel-recovery fraction is now sourced
+  (~58-61%) [1][5].
 - **Whether einkorn's lower immunogenicity has any clinical significance** is
   unresolved — the literature establishes only that differences exist, not safety
   (Finding 3) [2].
@@ -183,4 +207,23 @@ extensively cultivated. Accessed 2026-11-28, search snippets only.
 `wheat-bread.md` and `wheat-durum.md` for contrast — cited for the shared *Triticum*
 biology not repeated here (vernalization/photoperiod machinery, self-pollination,
 water baseline, the ergot/Fusarium/rust hazards) and for the free-threshing vs
-hulled and strong/weak-gluten contrasts. Accessed 2026-11-28.
+hulled and strong/weak-gluten contrasts, and for the genus-level religious rule
+and the harvest-stage trade-off / harvest index. Accessed 2026-11-28; the
+genus-shared additions read 2026-12-07.
+
+[5] Dehulling-yield sources (a Longin et al. 2015 ancient-hulled-wheat comparison,
+University of Wyoming 2019-2020 ancient-grain trials, a J. Sci. Food Agric.
+dehulling-factor abstract, and eOrganic dehulling material). Supplied: einkorn
+kernel recovery ~58-61% of hulled weight (Longin ~58%, Wyoming ~61%), the lowest
+of the hulled wheats, vs ~70% for emmer and spelt (some dehulling-factor figures
+run higher, ~0.73-0.81); and that dehulling efficiency depends on grain being well
+dried. Accessed 2026-12-07, search snippets/abstracts only.
+
+[6] "Five species of grain" sources (Wikipedia "Five species of grain" and
+"Chametz", plus a secondary food-history discussion). Supplied: that matzah and
+chametz are restricted to the five grains (traditionally wheat, barley, oats, rye,
+spelt); that the mapping of the Talmudic species onto modern botany is disputed,
+with some modern scholarship identifying the five with einkorn, emmer, spelt and
+two barleys; and the leavening/spoilage (chimutz vs sirchon) distinction. Accessed
+2026-12-07, search snippets only; the einkorn identification is unsettled and the
+fuller food-history source was a secondary transcript.

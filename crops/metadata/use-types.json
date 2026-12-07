@@ -15,7 +15,8 @@
         "wheat",
         "wheat_bread",
         "wheat_durum",
-        "wheat_durum_spring"
+        "wheat_durum_spring",
+        "wheat_einkorn"
       ],
       "note": ""
     },
@@ -28,7 +29,8 @@
         "wheat",
         "wheat_bread",
         "wheat_durum",
-        "wheat_durum_spring"
+        "wheat_durum_spring",
+        "wheat_einkorn"
       ],
       "note": ""
     },
@@ -91,7 +93,8 @@
         "wheat",
         "wheat_bread",
         "wheat_durum",
-        "wheat_durum_spring"
+        "wheat_durum_spring",
+        "wheat_einkorn"
       ],
       "note": ""
     },
@@ -171,7 +174,8 @@
       "status": "accepted",
       "seenIn": [
         "wheat",
-        "wheat_bread"
+        "wheat_bread",
+        "wheat_einkorn"
       ],
       "note": ""
     },
