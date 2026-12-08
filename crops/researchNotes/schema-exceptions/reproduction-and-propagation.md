@@ -169,6 +169,12 @@ plain name with the cropID, doc and Finding.
   the seed system (cytoplasmic male sterility, F1-only, gynoecious lines, self-incompatibility used for
   hybrids), for isolation from *other crop rows* of the same species (sometimes in another category), for
   crossing with a wild weed, or for a crop that is a donor of a hybrid system used in other crops.
+- **Seen in:**
+  - `rye` (`rye.md`, Finding 2): the **only cross-pollinating small-grain cereal** — wind-pollinated and
+    self-incompatible, so population varieties are genetically heterogeneous and **hybrid rye** uses
+    **cytoplasmic male sterility (Pampa cytoplasm)** with restorer genes and self-fertile inbred lines;
+    seed stands need **strict isolation** and the crop **crosses with weedy/feral rye**. Rye is also the
+    genome donor to the man-made crop **triticale** (`triticale.md`).
 - **Seen in (imported):** *Beta vulgaris* rows (sugar beet, table beet, swiss chard; isolation about
   3 km); *Brassica oleracea* rows; all *B. rapa* rows (turnip, bok choy, napa cabbage, mizuna, komatsuna,
   choy sum, rapini) cross with each other; *B. juncea* mustards (CMS hybrids dominate); radish (its Ogura

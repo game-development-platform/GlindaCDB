@@ -89,12 +89,17 @@ plain name with the cropID, doc and Finding.
 - **What doesn't fit:** "Soil biology" covers replant disease. Nothing records required fallow, rotation
   intervals, nitrogen or soil-structure benefits passed to the next crop, or a crop grown only to be
   ploughed in.
+- **Seen in:**
+  - `rye` (`rye.md`, Finding 6): grown as a leading cool-season **cover crop / green manure** — often sown
+    only to be **terminated and ploughed in**, protecting soil, scavenging residual nitrogen, and
+    suppressing the following crop's weeds through **benzoxazinoid (DIBOA/BOA) allelopathy** that can carry
+    over to that crop (promoted from the imported "winter rye" plain name below).
 - **Seen in (imported):** maca (long fallow, historically 10-30 years); Andean potato (communal fallow,
   about 3 years cropped to 9 fallow); scorzonera (a non-host rotation cuts root-knot nematodes by 80%);
   konjac, celery; field pea and jicama (nitrogen left for the next crop; jicama fixes 175-199 kg N/ha but
   nets far less after root export); salsify (a cover crop ploughed in first raised yield about 45%);
   radish (deep-rooted "tillage" types used to break compacted subsoil); vetch, cowpea, field pea, faba
-  bean, lupin, winter rye, oats, buckwheat, sorghum-sudangrass, sunn hemp, annual ryegrass (cover crops
+  bean, lupin, oats, buckwheat, sorghum-sudangrass, sunn hemp, annual ryegrass (cover crops
   or green manures).
 - **Possible home:** a "Rotation" bullet: fallow or interval needed, effect on the next crop, cover-crop
   use.

@@ -45,7 +45,8 @@
         "wheat_spelt",
         "wheat_khorasan",
         "wheat_club",
-        "triticale"
+        "triticale",
+        "rye"
       ],
       "note": ""
     },
@@ -264,7 +265,8 @@
         "wheat_spelt",
         "wheat_khorasan",
         "wheat_club",
-        "triticale"
+        "triticale",
+        "rye"
       ],
       "note": ""
     },
@@ -338,7 +340,8 @@
         "wheat_spelt",
         "wheat_khorasan",
         "wheat_club",
-        "triticale"
+        "triticale",
+        "rye"
       ],
       "note": ""
     },
@@ -358,7 +361,8 @@
         "wheat_spelt",
         "wheat_khorasan",
         "wheat_club",
-        "triticale"
+        "triticale",
+        "rye"
       ],
       "note": ""
     },
@@ -378,7 +382,8 @@
         "wheat_spelt",
         "wheat_khorasan",
         "wheat_club",
-        "triticale"
+        "triticale",
+        "rye"
       ],
       "note": ""
     },
@@ -407,7 +412,8 @@
         "wheat_spelt",
         "wheat_khorasan",
         "wheat_club",
-        "triticale"
+        "triticale",
+        "rye"
       ],
       "note": ""
     },
@@ -465,7 +471,8 @@
       "seenIn": [
         "wheat",
         "wheat_bread",
-        "triticale"
+        "triticale",
+        "rye"
       ],
       "note": ""
     },
@@ -527,7 +534,8 @@
         "wheat",
         "wheat_bread",
         "wheat_emmer",
-        "triticale"
+        "triticale",
+        "rye"
       ],
       "note": ""
     },
@@ -574,7 +582,8 @@
         "wheat_spelt",
         "wheat_khorasan",
         "wheat_club",
-        "triticale"
+        "triticale",
+        "rye"
       ],
       "note": ""
     },
@@ -675,7 +684,8 @@
         "wheat",
         "wheat_bread",
         "wheat_einkorn",
-        "wheat_emmer"
+        "wheat_emmer",
+        "rye"
       ],
       "note": "Surfaced by research; no accepted activity covers malting (distinct from mill_dry, roast_produce and ferment_alcohol). Awaiting review (see GitHub issue for the vocabulary backfill)."
     },
@@ -740,7 +750,8 @@
       "status": "proposed",
       "seenIn": [
         "wheat",
-        "triticale"
+        "triticale",
+        "rye"
       ],
       "note": "Surfaced by triticale research (a major forage/dual-purpose cereal). No accepted id covers in-situ grazing: harvest_crop cuts/gathers the organ in bulk (including hay), pick_crop is selective hand-picking - neither is the animal removing the standing crop. Also fits wheat's graze-and-grain (wheat.md). Awaiting review."
     },
@@ -752,9 +763,21 @@
       "status": "proposed",
       "seenIn": [
         "wheat",
-        "triticale"
+        "triticale",
+        "rye"
       ],
       "note": "Surfaced by triticale research (whole-crop silage is a primary use). No accepted id covers lactic ensiling of bulk forage: ferment_alcohol is fermentation to alcohol, pickle_preserve is brine/vinegar/lactic preservation of food (not bulk feed silage), and harvest_crop/dry_produce cover cutting and haymaking but not ensiling. Also fits wheat's whole-crop silage (wheat.md). Awaiting review."
+    },
+    {
+      "id": "incorporate_green_manure",
+      "name": "Incorporate green manure",
+      "group": "soil",
+      "description": "Terminate a cover/green-manure crop and work it into the soil for fertility, structure and weed suppression.",
+      "status": "proposed",
+      "seenIn": [
+        "rye"
+      ],
+      "note": "Surfaced by rye research (rye is the leading cover crop / green manure, often grown only to be ploughed in). No accepted id covers terminating-and-incorporating a standing crop grown in place: apply_amendment applies external fertiliser/manure/lime, till_soil prepares a seedbed, and burn_field burns residue. Awaiting review."
     }
   ]
 }

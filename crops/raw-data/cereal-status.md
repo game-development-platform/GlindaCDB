@@ -34,7 +34,7 @@ No sanitized cereal crop files exist yet in this repository's `cereal/` subdirec
 | sorghum_forage | *Sorghum bicolor x S. sudanense* |  | `sorghum` |  | OUT-OF-DATE |
 | sorghum_broom | *Sorghum bicolor technicum* |  | `sorghum` |  | OUT-OF-DATE |
 | oats | *Avena sativa* |  |  |  | OUT-OF-DATE |
-| rye | *Secale cereale* |  | `triticale` |  | OUT-OF-DATE |
+| rye | *Secale cereale* | rye.md | `triticale`, `wheat`, `barley` | 2026-12-08 | RESEARCHED |
 | millet |  |  |  |  | OUT-OF-DATE |
 | millet_pearl | *Pennisetum glaucum* |  | `millet` |  | OUT-OF-DATE |
 | millet_finger | *Eleusine coracana* |  | `millet` |  | OUT-OF-DATE |

@@ -21,7 +21,8 @@
         "wheat_spelt",
         "wheat_khorasan",
         "wheat_club",
-        "triticale"
+        "triticale",
+        "rye"
       ],
       "note": ""
     },
@@ -40,7 +41,8 @@
         "wheat_spelt",
         "wheat_khorasan",
         "wheat_club",
-        "triticale"
+        "triticale",
+        "rye"
       ],
       "note": ""
     },
@@ -78,7 +80,8 @@
       "seenIn": [
         "wheat",
         "wheat_bread",
-        "wheat_emmer"
+        "wheat_emmer",
+        "rye"
       ],
       "note": ""
     },
@@ -92,7 +95,8 @@
         "wheat_bread",
         "wheat_durum",
         "wheat_durum_spring",
-        "triticale"
+        "triticale",
+        "rye"
       ],
       "note": ""
     },
@@ -111,7 +115,8 @@
         "wheat_spelt",
         "wheat_khorasan",
         "wheat_club",
-        "triticale"
+        "triticale",
+        "rye"
       ],
       "note": ""
     },
@@ -151,7 +156,8 @@
         "wheat",
         "wheat_bread",
         "wheat_durum",
-        "wheat_durum_spring"
+        "wheat_durum_spring",
+        "rye"
       ],
       "note": ""
     },
@@ -160,7 +166,9 @@
       "name": "Soil amendment",
       "description": "Returned to the soil as compost, mulch or green manure.",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "rye"
+      ],
       "note": ""
     },
     {
@@ -195,7 +203,8 @@
         "wheat_bread",
         "wheat_einkorn",
         "wheat_emmer",
-        "wheat_spelt"
+        "wheat_spelt",
+        "rye"
       ],
       "note": ""
     },
@@ -212,6 +221,18 @@
         "bush_cherry"
       ],
       "note": "Surfaced by research; no accepted use-type covers a dye/colorant end use (industrial_material is about paper/adhesives/films/gums). Awaiting review (see GitHub issue for the vocabulary backfill)."
+    },
+    {
+      "id": "beverage_distilled",
+      "name": "Distilled spirit",
+      "description": "Distilled alcoholic spirit: whisky, vodka, gin, brandy and similar.",
+      "status": "proposed",
+      "seenIn": [
+        "wheat",
+        "wheat_bread",
+        "rye"
+      ],
+      "note": "Surfaced by rye research (rye whiskey, vodka and gin are a signature use). The distill_spirit activity is accepted, but no use-type names the spirit product: beverage_fermented covers fermented drinks (wine, beer, cider, kvass), not distilled ones. Also seen in wheat/wheat_bread (both distilled - wheat.md, wheat-bread.md). Awaiting review."
     }
   ]
 }
