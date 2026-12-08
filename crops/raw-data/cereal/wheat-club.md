@@ -1,7 +1,8 @@
 # Club wheat (*Triticum compactum*)
 
 **Category:** Cereal · **Path:** `crops/raw-data/cereal/wheat-club.md`
-**Researched:** 2026-11-28
+**Researched:** 2026-11-28 (current-template angles — religious/ritual block,
+processing yields, harvest-stage trade-off — added 2026-12-08)
 
 This file is original research synthesis, compiled from the public sources
 listed at the end of the document, with citations tracking each sourced
@@ -87,7 +88,11 @@ Club-specifics; genus-shared items cited to `wheat.md` [3].
   trait; a weak-gluten soft-white subclass (Findings 1-2) [1][2].
 - **Weather response:** As genus; frost a hazard, not a quality event [3].
 - **Water regime:** Rainfed, not paddy [3].
-- **Harvest stages / windows:** Single uniform-ripening stage [1][3].
+- **Harvest stages / windows:** Single uniform-ripening grain stage; **free-threshing**,
+  so no dehulling and **no green-harvest product** like emmer/spelt's Grünkern or durum's
+  freekeh. The genus grain-vs-forage trade-off and harvest index are shared — see `wheat.md`
+  [3]. The only club-specific harvest-component trade-off is the C-gene one (smaller grains
+  but more grains per spike), already noted under Yield (Finding 1) [1][3].
 - **Soil biology:** PNW dryland rotation cereal [2].
 - **Invasiveness / biosecurity:** A cultivated hexaploid wheat; no invasive
   listing found; genus rust/biosecurity context applies [3].
@@ -106,7 +111,10 @@ Club-specifics; genus-shared items cited to `wheat.md` [3].
 
 - **Chain:** free-threshing grain → milled to **soft/pastry flour** → **cakes,
   cookies, crackers, delicate pastries** (and noodles in the Asian market); too
-  weak for bread (Findings 2-3) [2].
+  weak for bread (Findings 2-3) [2]. Milling yields are as the genus (~72-76% white
+  flour or ~100% wholemeal; ~85% endosperm / ~12-14% bran / ~2.5% germ) — see
+  `wheat.md` [3]; club's soft endosperm separates easily and mills cleanly to fine
+  cake/pastry flour but no club-specific extraction figure was sourced [2].
 - **Western White blend:** club is **contract-blended (~10-30%) with soft white
   common wheat** into the "Western White" export grade, chiefly for Japan and
   other Asian confection/noodle buyers (Findings 2-3) [2]. (A within-wheat market
@@ -114,6 +122,20 @@ Club-specifics; genus-shared items cited to `wheat.md` [3].
   like Entry 66.)
 - **Not otherwise detailed here:** specific milling-extraction and noodle
   performance were not chased this pass [2].
+
+### Religious / ritual use
+
+- **(Judaism / Christianity) — no club-specific requirement:** club has **no
+  club-specific ritual requirement or exclusion**; the genus-level rules govern it
+  (the five-species identification, the Eucharistic wheat requirement, the matzah
+  under-18-minute rule) — see `wheat.md` [3]. As a wheat it is valid for the
+  **unleavened** ritual uses, and — unlike durum and khorasan — it **is a hexaploid
+  carrying the D genome**, so it is **not categorically excluded from the leavened
+  ritual breads** (challah, prosphora) the way the tetraploid wheats are. In practice,
+  though, club is the **weakest-gluten soft-white** wheat (Finding 2), so it makes a
+  poor leavened loaf and is **not the grain chosen** for those breads — strong-gluten
+  bread wheat is. No club-specific tradition names it in its own right (`wheat-bread.md`
+  for the D-genome leavening point) [2][3].
 
 ## Open research questions
 
@@ -151,4 +173,10 @@ Accessed 2026-11-28, search snippets only.
 `wheat-spelt.md` as the other hexaploid — cited for the shared *Triticum* biology
 not repeated here (vernalization/photoperiod, self-pollination, water baseline, the
 ergot/Fusarium/rust hazards, the coeliac status of all wheats) and for club's status
-as a free-threshing hexaploid subspecies of bread wheat. Accessed 2026-11-28.
+as a free-threshing hexaploid subspecies of bread wheat. As of the 2026-12-08
+current-template pass it also carries the genus milling yields (~72-76% white /
+~100% wholemeal; ~85% endosperm / ~12-14% bran / ~2.5% germ), the genus religious
+rules (five-species identification, Eucharistic wheat, matzah timing) with the
+`wheat-bread.md` D-genome leavening point, and the genus grain-vs-forage harvest
+trade-off / harvest index — all deferred to those docs rather than repeated here.
+Accessed 2026-11-28; the current-template additions read 2026-12-08.

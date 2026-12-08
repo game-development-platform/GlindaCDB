@@ -12,7 +12,7 @@ No sanitized cereal crop files exist yet in this repository's `cereal/` subdirec
 | wheat_emmer | *Triticum dicoccum* | wheat-emmer.md | `wheat`, `wheat_einkorn`, `wheat_spelt`, `wheat_durum` | 2026-12-07 | RESEARCHED |
 | wheat_spelt | *Triticum spelta* | wheat-spelt.md | `wheat`, `wheat_bread`, `wheat_emmer`, `wheat_einkorn` | 2026-12-07 | RESEARCHED |
 | wheat_khorasan | *Triticum turanicum* | wheat-khorasan.md | `wheat`, `wheat_durum` | 2026-12-07 | RESEARCHED |
-| wheat_club | *Triticum compactum* | wheat-club.md | `wheat`, `wheat_bread`, `wheat_spelt` | 2026-11-28 | OUT-OF-DATE |
+| wheat_club | *Triticum compactum* | wheat-club.md | `wheat`, `wheat_bread`, `wheat_spelt` | 2026-12-08 | RESEARCHED |
 | rice | *Oryza sativa* |  |  |  | OUT-OF-DATE |
 | rice_indica | *Oryza sativa indica* |  | `rice` |  | OUT-OF-DATE |
 | rice_japonica | *Oryza sativa japonica* |  | `rice` |  | OUT-OF-DATE |
