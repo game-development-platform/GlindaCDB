@@ -46,7 +46,8 @@
         "wheat_khorasan",
         "wheat_club",
         "triticale",
-        "rye"
+        "rye",
+        "barley"
       ],
       "note": ""
     },
@@ -266,7 +267,8 @@
         "wheat_khorasan",
         "wheat_club",
         "triticale",
-        "rye"
+        "rye",
+        "barley"
       ],
       "note": ""
     },
@@ -341,7 +343,8 @@
         "wheat_khorasan",
         "wheat_club",
         "triticale",
-        "rye"
+        "rye",
+        "barley"
       ],
       "note": ""
     },
@@ -362,7 +365,8 @@
         "wheat_khorasan",
         "wheat_club",
         "triticale",
-        "rye"
+        "rye",
+        "barley"
       ],
       "note": ""
     },
@@ -383,7 +387,8 @@
         "wheat_khorasan",
         "wheat_club",
         "triticale",
-        "rye"
+        "rye",
+        "barley"
       ],
       "note": ""
     },
@@ -413,7 +418,8 @@
         "wheat_khorasan",
         "wheat_club",
         "triticale",
-        "rye"
+        "rye",
+        "barley"
       ],
       "note": ""
     },
@@ -472,7 +478,8 @@
         "wheat",
         "wheat_bread",
         "triticale",
-        "rye"
+        "rye",
+        "barley"
       ],
       "note": ""
     },
@@ -535,7 +542,8 @@
         "wheat_bread",
         "wheat_emmer",
         "triticale",
-        "rye"
+        "rye",
+        "barley"
       ],
       "note": ""
     },
@@ -583,7 +591,8 @@
         "wheat_khorasan",
         "wheat_club",
         "triticale",
-        "rye"
+        "rye",
+        "barley"
       ],
       "note": ""
     },
@@ -652,7 +661,8 @@
       "status": "accepted",
       "seenIn": [
         "wheat_durum",
-        "wheat_spelt"
+        "wheat_spelt",
+        "barley"
       ],
       "note": ""
     },
@@ -685,7 +695,8 @@
         "wheat_bread",
         "wheat_einkorn",
         "wheat_emmer",
-        "rye"
+        "rye",
+        "barley"
       ],
       "note": "Surfaced by research; no accepted activity covers malting (distinct from mill_dry, roast_produce and ferment_alcohol). Awaiting review (see GitHub issue for the vocabulary backfill)."
     },
@@ -751,7 +762,8 @@
       "seenIn": [
         "wheat",
         "triticale",
-        "rye"
+        "rye",
+        "barley"
       ],
       "note": "Surfaced by triticale research (a major forage/dual-purpose cereal). No accepted id covers in-situ grazing: harvest_crop cuts/gathers the organ in bulk (including hay), pick_crop is selective hand-picking - neither is the animal removing the standing crop. Also fits wheat's graze-and-grain (wheat.md). Awaiting review."
     },
@@ -764,7 +776,8 @@
       "seenIn": [
         "wheat",
         "triticale",
-        "rye"
+        "rye",
+        "barley"
       ],
       "note": "Surfaced by triticale research (whole-crop silage is a primary use). No accepted id covers lactic ensiling of bulk forage: ferment_alcohol is fermentation to alcohol, pickle_preserve is brine/vinegar/lactic preservation of food (not bulk feed silage), and harvest_crop/dry_produce cover cutting and haymaking but not ensiling. Also fits wheat's whole-crop silage (wheat.md). Awaiting review."
     },
@@ -778,6 +791,17 @@
         "rye"
       ],
       "note": "Surfaced by rye research (rye is the leading cover crop / green manure, often grown only to be ploughed in). No accepted id covers terminating-and-incorporating a standing crop grown in place: apply_amendment applies external fertiliser/manure/lime, till_soil prepares a seedbed, and burn_field burns residue. Awaiting review."
+    },
+    {
+      "id": "polish_grain",
+      "name": "Polish / pearl grain",
+      "group": "processing",
+      "description": "Abrasively remove the hull and/or outer bran layers from whole grain to produce pearled or polished grain (pot/pearl barley, polished rice).",
+      "status": "proposed",
+      "seenIn": [
+        "barley"
+      ],
+      "note": "Surfaced by barley research (pot and pearl barley). No accepted id covers abrasive pearling/polishing of a whole kernel: dehull_grain pops the loose glumes off hulled wheats to free the kernel, mill_dry grinds to flour/meal, and trim_grade sorts/grades - none abrades hull+bran off a whole grain to whiten/round it. Will also apply to polished rice. Awaiting review."
     }
   ]
 }

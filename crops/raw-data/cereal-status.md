@@ -27,7 +27,7 @@ No sanitized cereal crop files exist yet in this repository's `cereal/` subdirec
 | maize_flour | *Zea mays amylacea* |  | `maize` |  | OUT-OF-DATE |
 | maize_popcorn | *Zea mays everta* |  | `maize` |  | OUT-OF-DATE |
 | maize_waxy | *Zea mays ceratina* |  | `maize` |  | OUT-OF-DATE |
-| barley | *Hordeum vulgare* |  |  |  | OUT-OF-DATE |
+| barley | *Hordeum vulgare* | barley.md | `wheat`, `rye`, `triticale` | 2026-12-08 | RESEARCHED |
 | sorghum | *Sorghum bicolor* |  |  |  | OUT-OF-DATE |
 | sorghum_grain | *Sorghum bicolor* |  | `sorghum` |  | OUT-OF-DATE |
 | sorghum_sweet | *Sorghum bicolor var.* |  | `sorghum` |  | OUT-OF-DATE |

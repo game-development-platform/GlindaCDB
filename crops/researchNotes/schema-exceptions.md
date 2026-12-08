@@ -115,6 +115,7 @@ section files under [`schema-exceptions/`](schema-exceptions/):
 | 71 | A crop blended into another crop's product as a quality or processing additive | OPEN | interactions-hazards-and-rules |
 | 72 | The plant's own structure damages its harvested product | OPEN | stand-harvest-and-labour |
 | 73 | A private trademark or single protected variety defines the marketable crop and dictates its production | OPEN | interactions-hazards-and-rules |
+| 74 | A harvested product that must stay alive to be usable | OPEN | postharvest-and-products |
 
 ## Reviewed during the 2026-11-24 import and judged already covered
 

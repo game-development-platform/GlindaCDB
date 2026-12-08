@@ -22,7 +22,8 @@
         "wheat_khorasan",
         "wheat_club",
         "triticale",
-        "rye"
+        "rye",
+        "barley"
       ],
       "note": ""
     },
@@ -42,7 +43,8 @@
         "wheat_khorasan",
         "wheat_club",
         "triticale",
-        "rye"
+        "rye",
+        "barley"
       ],
       "note": ""
     },
@@ -69,7 +71,9 @@
       "name": "Brewed beverage",
       "description": "Brewed or infused drinks: teas, herbal teas, coffee and coffee substitutes.",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "barley"
+      ],
       "note": ""
     },
     {
@@ -81,7 +85,8 @@
         "wheat",
         "wheat_bread",
         "wheat_emmer",
-        "rye"
+        "rye",
+        "barley"
       ],
       "note": ""
     },
@@ -96,7 +101,8 @@
         "wheat_durum",
         "wheat_durum_spring",
         "triticale",
-        "rye"
+        "rye",
+        "barley"
       ],
       "note": ""
     },
@@ -116,7 +122,8 @@
         "wheat_khorasan",
         "wheat_club",
         "triticale",
-        "rye"
+        "rye",
+        "barley"
       ],
       "note": ""
     },
@@ -144,7 +151,9 @@
       "name": "Medicinal / supplement",
       "description": "Medicinal or dietary-supplement use.",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "barley"
+      ],
       "note": ""
     },
     {
@@ -157,7 +166,8 @@
         "wheat_bread",
         "wheat_durum",
         "wheat_durum_spring",
-        "rye"
+        "rye",
+        "barley"
       ],
       "note": ""
     },
@@ -204,7 +214,8 @@
         "wheat_einkorn",
         "wheat_emmer",
         "wheat_spelt",
-        "rye"
+        "rye",
+        "barley"
       ],
       "note": ""
     },
@@ -230,7 +241,8 @@
       "seenIn": [
         "wheat",
         "wheat_bread",
-        "rye"
+        "rye",
+        "barley"
       ],
       "note": "Surfaced by rye research (rye whiskey, vodka and gin are a signature use). The distill_spirit activity is accepted, but no use-type names the spirit product: beverage_fermented covers fermented drinks (wine, beer, cider, kvass), not distilled ones. Also seen in wheat/wheat_bread (both distilled - wheat.md, wheat-bread.md). Awaiting review."
     }

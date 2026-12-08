@@ -276,3 +276,20 @@ plain name with the cropID, doc and Finding.
     the "scald" defect — so the step has both a floor and a ceiling.
 - **Possible home:** let the processing time limit carry a maximum as well as a minimum, with the defect
   that over-processing causes.
+
+## 74 — A harvested product that must stay alive to be usable
+
+- **Status:** OPEN (first Glinda doc 2026-12-08).
+- **What doesn't fit:** "Storage" takes a regime, moisture and shelf life, and Entry 20 covers the
+  viability of **propagation seed**. Neither holds a case where the **harvested product itself** — not
+  planting stock — must remain **alive and able to germinate** to be usable for its **main processing
+  route**, so that germination capacity becomes a graded quality spec and drives harvest timing, drying
+  temperature and dormancy management in ways an ordinary dead-storable commodity does not.
+- **Seen in:**
+  - `barley` (`barley.md`, Finding 4 and Storage): **malting** barley must germinate on demand, so it is
+    dried gently, held at controlled moisture, and allowed to **after-ripen past dormancy**; **pre-harvest
+    sprouting ruins it**; and germination percentage is one of the malting-grade specs that, if unmet,
+    downgrades the grain to feed — yet the grain is a **processing input, not seed for the next crop**.
+- **Possible home:** a "Must remain viable" flag under "Storage" / the processing chain (the germination
+  requirement, its grade threshold, and the handling it forces), distinct from propagation-seed viability
+  (Entry 20). Would also cover other malting grains and any crop whose processing use needs live tissue.
