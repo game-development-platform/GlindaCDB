@@ -18,7 +18,8 @@
         "wheat_durum_spring",
         "wheat_einkorn",
         "wheat_emmer",
-        "wheat_spelt"
+        "wheat_spelt",
+        "wheat_khorasan"
       ],
       "note": ""
     },
@@ -34,7 +35,8 @@
         "wheat_durum_spring",
         "wheat_einkorn",
         "wheat_emmer",
-        "wheat_spelt"
+        "wheat_spelt",
+        "wheat_khorasan"
       ],
       "note": ""
     },
@@ -101,7 +103,8 @@
         "wheat_durum_spring",
         "wheat_einkorn",
         "wheat_emmer",
-        "wheat_spelt"
+        "wheat_spelt",
+        "wheat_khorasan"
       ],
       "note": ""
     },

@@ -42,7 +42,8 @@
         "wheat_durum_spring",
         "wheat_einkorn",
         "wheat_emmer",
-        "wheat_spelt"
+        "wheat_spelt",
+        "wheat_khorasan"
       ],
       "note": ""
     },
@@ -258,7 +259,8 @@
         "wheat_durum_spring",
         "wheat_einkorn",
         "wheat_emmer",
-        "wheat_spelt"
+        "wheat_spelt",
+        "wheat_khorasan"
       ],
       "note": ""
     },
@@ -329,7 +331,8 @@
         "wheat_durum_spring",
         "wheat_einkorn",
         "wheat_emmer",
-        "wheat_spelt"
+        "wheat_spelt",
+        "wheat_khorasan"
       ],
       "note": ""
     },
@@ -346,7 +349,8 @@
         "wheat_durum_spring",
         "wheat_einkorn",
         "wheat_emmer",
-        "wheat_spelt"
+        "wheat_spelt",
+        "wheat_khorasan"
       ],
       "note": ""
     },
@@ -363,7 +367,8 @@
         "wheat_durum_spring",
         "wheat_einkorn",
         "wheat_emmer",
-        "wheat_spelt"
+        "wheat_spelt",
+        "wheat_khorasan"
       ],
       "note": ""
     },
@@ -389,7 +394,8 @@
         "wheat_durum_spring",
         "wheat_einkorn",
         "wheat_emmer",
-        "wheat_spelt"
+        "wheat_spelt",
+        "wheat_khorasan"
       ],
       "note": ""
     },
@@ -551,7 +557,8 @@
         "wheat_durum_spring",
         "wheat_einkorn",
         "wheat_emmer",
-        "wheat_spelt"
+        "wheat_spelt",
+        "wheat_khorasan"
       ],
       "note": ""
     },
@@ -667,7 +674,8 @@
         "wheat_durum",
         "wheat_durum_spring",
         "wheat_einkorn",
-        "wheat_emmer"
+        "wheat_emmer",
+        "wheat_khorasan"
       ],
       "note": "Surfaced by research; no accepted activity covers making dried pasta - the same product-level gap that make_starch_noodles and make_konnyaku already fill. Durum (wheat_durum) is the primary pasta wheat. Sibling proposals make_couscous and make_bulgur cover the other distinct semolina/wheat products. Awaiting review."
     },

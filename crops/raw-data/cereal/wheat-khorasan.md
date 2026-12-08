@@ -1,7 +1,11 @@
 # Khorasan wheat (*Triticum turanicum*) — KAMUT
 
 **Category:** Cereal · **Path:** `crops/raw-data/cereal/wheat-khorasan.md`
-**Researched:** 2026-11-28
+**Researched:** 2026-11-28 (updated 2026-12-07 against the current template:
+added a structured Religious / ritual use block and noted the processing-yield and
+harvest-stage-trade-off angles as genus/species-level — khorasan is a free-threshing
+durum relative — and mapped uses and operations to `crops/metadata/use-types.json`
+and `crops/metadata/activities.json`.)
 
 This file is original research synthesis, compiled from the public sources
 listed at the end of the document, with citations tracking each sourced
@@ -113,7 +117,10 @@ Khorasan-specifics; genus-shared items cited to `wheat.md` [4].
 - **Weather response:** Suited to arid conditions; frost a hazard, not a quality
   event [1][4].
 - **Water regime:** Rainfed, not paddy [4].
-- **Harvest stages / windows:** Single uniform-ripening stage [1][4].
+- **Harvest stages / windows:** Single uniform-ripening stage [1][4]; the
+  grain-vs-forage trade-off and harvest index are genus-level (see `wheat.md`), and
+  khorasan has no green-harvest product like durum's freekeh or spelt's Grünkern
+  [4].
 - **Soil biology:** Certified-organic rotation cereal (Finding 4) [2].
 - **Invasiveness / biosecurity:** A cultivated tetraploid wheat; no invasive
   listing found; genus rust/biosecurity context applies [4].
@@ -130,13 +137,25 @@ Khorasan-specifics; genus-shared items cited to `wheat.md` [4].
 
 ## Uses and processing
 
-- **Chain:** free-threshing grain → milled to **flour** (bread, pasta, baked
+- **Chain:** **free-threshing** grain (no dehulling step, unlike the farro wheats)
+  → milled to **flour** or, as a durum relative, **semolina** (bread, pasta, baked
   goods) or cooked **whole (berries)** in salads/pilafs; a large, nutty kernel
-  marketed as a premium "ancient grain" (Findings 1-3) [1][3].
+  marketed as a premium "ancient grain" (Findings 1-3) [1][3]. Milling yields are as
+  the genus/durum (~72-76% white flour or ~100% wholemeal; ~62-66% semolina) — see
+  `wheat.md` / `wheat-durum.md` [4].
 - **Brand control:** sold almost entirely as **KAMUT® brand khorasan wheat**, from
   certified-organic farms to the brand's purity/protein specs (Finding 2) [2].
 - **Not otherwise detailed here:** specific baking performance and malting/other
   uses were not sourced this pass [3].
+
+### Religious / ritual use
+
+Khorasan has **no khorasan-specific ritual requirement**. As a wheat it is valid
+for the **unleavened** ritual uses that accept any wheat (the Latin-Rite host,
+Passover matzah), but — like durum, and for the same reason (it is a **tetraploid
+wheat without the D genome**) — it makes poor leavened bread and so is not the grain
+for the **leavened** ritual breads (challah, prosphora). See `wheat-durum.md` and
+`wheat.md` [4].
 
 ## Open research questions
 
@@ -198,4 +217,6 @@ largely from small, industry-associated studies.
 `wheat-emmer.md`/`wheat-spelt.md` for the hulled-farro contrast — cited for the
 shared *Triticum* biology not repeated here (vernalization/photoperiod,
 self-pollination, water baseline, the ergot/Fusarium/rust hazards, the coeliac
-status of all wheats). Accessed 2026-11-28.
+status of all wheats), and now also for the free-threshing milling yields, the
+genus-level religious rule and the harvest-stage trade-off / harvest index.
+Accessed 2026-11-28; the genus/species additions read 2026-12-07.
