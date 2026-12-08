@@ -20,7 +20,8 @@
         "wheat_emmer",
         "wheat_spelt",
         "wheat_khorasan",
-        "wheat_club"
+        "wheat_club",
+        "triticale"
       ],
       "note": ""
     },
@@ -38,7 +39,8 @@
         "wheat_emmer",
         "wheat_spelt",
         "wheat_khorasan",
-        "wheat_club"
+        "wheat_club",
+        "triticale"
       ],
       "note": ""
     },
@@ -89,7 +91,8 @@
         "wheat",
         "wheat_bread",
         "wheat_durum",
-        "wheat_durum_spring"
+        "wheat_durum_spring",
+        "triticale"
       ],
       "note": ""
     },
@@ -107,7 +110,8 @@
         "wheat_emmer",
         "wheat_spelt",
         "wheat_khorasan",
-        "wheat_club"
+        "wheat_club",
+        "triticale"
       ],
       "note": ""
     },
@@ -168,7 +172,8 @@
         "wheat",
         "wheat_bread",
         "wheat_durum",
-        "wheat_durum_spring"
+        "wheat_durum_spring",
+        "triticale"
       ],
       "note": ""
     },

@@ -34,7 +34,7 @@ No sanitized cereal crop files exist yet in this repository's `cereal/` subdirec
 | sorghum_forage | *Sorghum bicolor x S. sudanense* |  | `sorghum` |  | OUT-OF-DATE |
 | sorghum_broom | *Sorghum bicolor technicum* |  | `sorghum` |  | OUT-OF-DATE |
 | oats | *Avena sativa* |  |  |  | OUT-OF-DATE |
-| rye | *Secale cereale* |  |  |  | OUT-OF-DATE |
+| rye | *Secale cereale* |  | `triticale` |  | OUT-OF-DATE |
 | millet |  |  |  |  | OUT-OF-DATE |
 | millet_pearl | *Pennisetum glaucum* |  | `millet` |  | OUT-OF-DATE |
 | millet_finger | *Eleusine coracana* |  | `millet` |  | OUT-OF-DATE |
@@ -45,6 +45,6 @@ No sanitized cereal crop files exist yet in this repository's `cereal/` subdirec
 | amaranth | *Amaranthus spp.* |  |  |  | OUT-OF-DATE |
 | buckwheat | *Fagopyrum esculentum* |  |  |  | OUT-OF-DATE |
 | quinoa | *Chenopodium quinoa* |  |  |  | OUT-OF-DATE |
-| triticale | *Triticosecale* |  |  |  | OUT-OF-DATE |
+| triticale | ×*Triticosecale* | triticale.md | `wheat`, `rye`, `wheat_durum` | 2026-12-08 | RESEARCHED |
 | canary_seed | *Phalaris canariensis* |  |  |  | OUT-OF-DATE |
 | kernza | *Thinopyrum intermedium* |  |  |  | OUT-OF-DATE |
