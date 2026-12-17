@@ -26,7 +26,8 @@
         "barley",
         "rice",
         "rice_indica",
-        "rice_japonica"
+        "rice_japonica",
+        "rice_glutinous"
       ],
       "note": ""
     },
@@ -47,7 +48,8 @@
         "wheat_club",
         "triticale",
         "rye",
-        "barley"
+        "barley",
+        "rice_glutinous"
       ],
       "note": ""
     },
@@ -90,7 +92,8 @@
         "wheat_emmer",
         "rye",
         "barley",
-        "rice_japonica"
+        "rice_japonica",
+        "rice_glutinous"
       ],
       "note": ""
     },
@@ -223,7 +226,8 @@
         "rye",
         "barley",
         "rice",
-        "rice_indica"
+        "rice_indica",
+        "rice_glutinous"
       ],
       "note": ""
     },

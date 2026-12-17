@@ -176,6 +176,9 @@ plain name with the cropID, doc and Finding.
   - `rice_japonica` (`rice-japonica.md`, Finding 2): brown-rice grade depends on the share of chalky
     grains, which rises with daily temperature above ~26 °C in the days 8-27 after heading, with no
     yield loss needed; Koshihikari is more prone than Hitomebore, and shading the panicle reduces it.
+  - `rice_glutinous` (`rice-glutinous.md`, Finding 2): how fast cooled mochi hardens rises with warmer grain-filling
+    temperature, and Hokkaido cold-zone glutinous rice hardens slowly, so the growing season sets a product-quality
+    class with no yield loss needed (snippet only).
 - **Seen in (imported):** blood orange (red colour needs cold nights); table beet (fast growth in warm
   weather gives pale rings); carrot (soil above 25 °C makes roots fibrous and pale); maca (freeze-thaw
   field drying forms its active compounds).

@@ -98,6 +98,9 @@ plain name with the cropID, doc and Finding.
     move in spring); common bean (hard-to-cook defect develops in storage); asparagus (keeps growing and
     bends in store); chayote (sprouts in store); sweet potato and rutabaga (grading or waxing resets
     storage life).
+  - `rice_glutinous` (`rice-glutinous.md`, Finding 2 and Storage): cooked glutinous rice and pounded mochi **harden
+    as they cool and age**, at a rate set by amylopectin chain length; fresh mochi keeps only days (3-5 d fresh,
+    months frozen; blog-grade figures).
 - **Possible home:** a "Change in store" line under "Storage" (what changes, rate, threshold, reversible
   or not).
 
@@ -244,6 +247,9 @@ plain name with the cropID, doc and Finding.
     subspecies** whose **soft, low-protein, uniformly weak gluten** makes it the classic **cake and
     pastry** wheat (blended into the Western White export grade), not a bread wheat; same genome as bread
     wheat, opposite end-use, set by the soft/weak-gluten endosperm, not the ploidy.
+  - `rice_glutinous` (`rice-glutinous.md`, Findings 1-2): the null *Wx* allele (apparent amylose <2%) makes the whole
+    class — sticky, cohesive, steamed rather than boiled, made into mochi — and the amylopectin chain-length profile
+    sets a second axis, the hardening rate.
 - **Seen in (imported):** edible canna (30-100 µm granules, among the largest known; fast settling, clear
   firm gels for glass noodles) vs arrowroot (fine granules).
 - **Possible home:** a note under "Composition".

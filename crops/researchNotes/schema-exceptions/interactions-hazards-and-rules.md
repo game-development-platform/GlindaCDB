@@ -160,6 +160,9 @@ plain name with the cropID, doc and Finding.
   - `satsuma` (`satsuma.md`, Finding 5 and Hazards): a food-drug interaction in the *opposite* direction
     from grapefruit — dried/immature satsuma peel *induces* CYP3A and P-glycoprotein via PXR, rather than
     inhibiting the pathway as grapefruit does.
+  - `rice_glutinous` (`rice-glutinous.md`, Hazards): **choking on mochi** — recurring New Year deaths in Japan
+    (482 hospitalisations in Tokyo over five years in one report); the hazard comes from the product's texture and
+    the eater's age, not a toxin (news-report depth).
 - **Seen in (imported):**
   - food-drug interactions: grapefruit; cranberry (warfarin, disputed); durian with alcohol;
   - microbes on the rind: cantaloupe;
@@ -278,6 +281,8 @@ plain name with the cropID, doc and Finding.
     sown in a vineyard); date palm (closed fronds for ritual use); horseradish (Passover bitter herb);
     ahipa (a ritual cup carved from the root); radish (oversized roots carved for a December festival in
     Oaxaca); yam (no new yams eaten before the festival).
+  - `rice_glutinous` (`rice-glutinous.md`, Religious block): Japanese **kagami mochi** offered to Shinto and Buddhist
+    deities at New Year and broken and eaten on 11 January (*kagami biraki*); the offering is made from glutinous rice.
 - **Possible home:** a "Religious and cultural use" line under "Uses and processing", with any production
   rules noted under the bullet they affect.
 

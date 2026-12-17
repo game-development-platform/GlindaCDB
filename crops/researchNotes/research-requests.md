@@ -46,6 +46,40 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### rice_glutinous (2026-12-17)
+
+First research of `rice-glutinous.md` (*Oryza sativa* var. *glutinosa*), a child of `rice.md`. Strong on the
+*Wx* null allele and amylose class, the amylopectin-chain basis of mochi hardening, Laos and Thai Northeast
+dependence, the brewing trade into China, outcrossing and seed purity, RD6 and the choking hazard; every source
+was read at search-snippet depth only, and the Thai and Lao figures are about 2013.
+
+- [ ] **`rice_glutinous--faostat-area-yield`** (Online): current glutinous rice area, yield and output for
+  Thailand, Laos, Vietnam, Myanmar, China, Japan and Korea, to replace the 2013-era figures.
+  - **Where:** Thai Office of Agricultural Economics (oae.go.th) crop statistics; Lao Ministry of Agriculture and
+    Forestry statistics; MAFF Japan (mochigome area); FAOSTAT does not split glutinous from other paddy.
+  - **Needed for:** Finding 3, the Yield bullet and the Estimates section.
+- [ ] **`rice_glutinous--steaming-mochi-mass-balance`** (Open): cooked-to-raw mass ratio for steamed sticky rice,
+  mochi and *mochiko* flour yield per kg of milled rice, and the spoilage deadline for soaked and steamed grain.
+  - **Keywords:** sticky rice cooked weight ratio water uptake; mochi yield per kg mochigome; mochiko milling
+    yield; water activity mochi mould shelf life.
+  - **Needs:** the steamed, mochi and flour chains in Uses have no mass yield or deadline, and the shelf-life figures
+    are blog-grade.
+- [ ] **`rice_glutinous--waxy-seed-isolation`** (Open): an official isolation distance and purity threshold for
+  waxy rice seed production, from a seed-certification scheme.
+  - **Keywords:** waxy rice seed certification isolation distance; glutinous rice seed purity standard Thailand
+    Rice Department; Japan mochigome seed production isolation.
+  - **Needs:** Finding 5 has field outcrossing rates but no rule that a seed grower would follow.
+- [ ] **`rice_glutinous--brewing-demand`** (Open): how much glutinous rice goes to huangjiu, *makgeolli* and
+  liquor, with grain grade (whole against broken) and yield per kg.
+  - **Keywords:** glutinous rice huangjiu consumption tonnes; broken glutinous rice liquor; makgeolli
+    glutinous rice ratio.
+  - **Needs:** Finding 4 shows China imports for alcohol but gives no tonnage, grade rule or conversion.
+- [ ] **`rice_glutinous--wx-alleles-and-origin`** (Online): reconcile the 23-bp exon-2 insertion with the
+  intron-1 splice-donor allele, and where each occurs.
+  - **Where:** Olsen and Purugganan 2002, *Genetics* 162(2) (PMC1462305), and PMC9066796 (2,108-accession GWAS),
+    read in full.
+  - **Needs:** the Naming section's unresolved allele and origin conflict.
+
 ### rice_japonica (2026-12-17)
 
 First research of `rice-japonica.md` (*Oryza sativa* subsp. *japonica*), a child of `rice.md`. Strong on

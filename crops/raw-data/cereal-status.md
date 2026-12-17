@@ -16,7 +16,7 @@ No sanitized cereal crop files exist yet in this repository's `cereal/` subdirec
 | rice | *Oryza sativa* | rice.md | `rice_indica`, `rice_japonica`, `rice_glutinous`, `rice_upland`, `rice_african`, `rice_wild`, `rice_aromatic`, `rice_pigmented`, `rice_aus`, `rice_hybrid`, `rice_tropical_japonica`, `rice_sake`, `rice_risotto` | 2026-12-17 | RESEARCHED |
 | rice_indica | *Oryza sativa indica* | rice-indica.md | `rice`, `rice_japonica`, `rice_aus`, `rice_hybrid`, `rice_aromatic` | 2026-12-17 | RESEARCHED |
 | rice_japonica | *Oryza sativa japonica* | rice-japonica.md | `rice`, `rice_indica`, `rice_tropical_japonica`, `rice_sake`, `rice_risotto`, `rice_glutinous` | 2026-12-17 | RESEARCHED |
-| rice_glutinous | *Oryza sativa var. glutinosa* |  | `rice` |  | OUT-OF-DATE |
+| rice_glutinous | *Oryza sativa var. glutinosa* | rice-glutinous.md | `rice`, `rice_japonica`, `rice_indica`, `rice_upland`, `rice_aromatic`, `rice_glutinous_black` | 2026-12-17 | RESEARCHED |
 | rice_upland | *Oryza sativa* |  | `rice` |  | OUT-OF-DATE |
 | rice_african | *Oryza glaberrima* |  | `rice` |  | OUT-OF-DATE |
 | rice_wild | *Zizania spp.* |  | `rice` |  | OUT-OF-DATE |
@@ -26,6 +26,7 @@ No sanitized cereal crop files exist yet in this repository's `cereal/` subdirec
 | rice_tropical_japonica | *Oryza sativa* subsp. *japonica* (tropical group) |  | `rice`, `rice_japonica` |  | PROPOSED |
 | rice_sake | *Oryza sativa* (sake-brewing cultivars) |  | `rice`, `rice_japonica` |  | PROPOSED |
 | rice_risotto | *Oryza sativa* (Arborio/Carnaroli types; subspecies unconfirmed) |  | `rice`, `rice_japonica` |  | PROPOSED |
+| rice_glutinous_black | *Oryza sativa* (black/pigmented glutinous types) |  | `rice`, `rice_glutinous`, `rice_pigmented` |  | PROPOSED |
 | rice_pigmented | *Oryza sativa* (red/black bran) |  | `rice` |  | PROPOSED |
 | maize | *Zea mays* |  |  |  | OUT-OF-DATE |
 | maize_dent | *Zea mays indentata* |  | `maize` |  | OUT-OF-DATE |

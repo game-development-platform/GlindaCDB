@@ -180,6 +180,9 @@ plain name with the cropID, doc and Finding.
     ~2.3 t/ha, and the field-area ratio of A-line multiplication to seed production to commercial
     crop is ~1:50:6,000, so a seed system sets the crop's cost and yield premium (~6.7 against
     ~5.2 t/ha in China).
+  - `rice_glutinous` (`rice-glutinous.md`, Finding 5): a **recessive product trait** needs isolation — non-waxy
+    pollen is dominant, so an outcross shows as an off-type; outcrossing fell from ~1.1% at 2 m to ~0.02% at 600 m in
+    Japanese trials, and happened only when heading dates differed by 11 days or less (none at 13+).
 - **Seen in (imported):** *Beta vulgaris* rows (sugar beet, table beet, swiss chard; isolation about
   3 km); *Brassica oleracea* rows; all *B. rapa* rows (turnip, bok choy, napa cabbage, mizuna, komatsuna,
   choy sum, rapini) cross with each other; *B. juncea* mustards (CMS hybrids dominate); radish (its Ogura
@@ -276,5 +279,8 @@ plain name with the cropID, doc and Finding.
 - **What doesn't fit:** the cultivar-row gate check decides whether to split a row. Nothing records that
   two rows differ by one allele, so that seedlings segregate between them or a branch can sport from one
   row to the other.
+  - `rice_glutinous` (`rice-glutinous.md`, Naming and Finding 1): a row defined by one **null allele** (*Wx*)
+    that cuts across the subspecies rows (japonica, tropical japonica and indica all carry waxy forms), so the
+    row is a trait class, not a lineage.
 - **Seen in (imported):** nectarine (peach with a recessive allele; peach branches sport to nectarine).
 - **Possible home:** a note under "Cultivars" on the genetic link to the sibling row.
