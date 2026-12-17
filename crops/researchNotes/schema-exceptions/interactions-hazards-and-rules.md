@@ -191,6 +191,9 @@ plain name with the cropID, doc and Finding.
     lower in japonica than indica on average; continuous flooding raises it and aerobic or
     intermittent irrigation cuts it by 10-98% at a drought-risk cost, so the water regime sets the
     contaminant level; parboil-and-discard cooking removes up to ~83%.
+  - `rice_japonica` (`rice-japonica.md`, Finding 5): grain cadmium is lower in japonica than indica and
+    falls again from temperate to tropical japonica; knocking out the *OsNramp5* transporter keeps grain
+    under 0.05 mg/kg against 0.33-2.90 mg/kg in the wild type (snippet only; no limit sourced).
 - **Seen in (imported):** Chinese water chestnut, lotus root, water spinach, watercress (fluke cysts from
   the water; pigs and manure close the loop); water spinach (heavy metals); mustard greens and brown
   mustard (cadmium uptake); arrowroot (lead arsenate left in the soil from past spraying).
@@ -295,6 +298,9 @@ plain name with the cropID, doc and Finding.
   - `wheat_emmer` (`wheat-emmer.md`, Finding 4): **Farro della Garfagnana**, emmer with a protected
     geographical indication (PGI/IGP) for the Garfagnana area of Tuscany, run by a growers' consortium —
     a place-tied protected product (its yield cap is at Entry 64).
+  - `rice_japonica` (`rice-japonica.md`, Finding 6): Japanese sake grades carry a legal floor on polishing
+    — *ginjo* at least 40% and *daiginjo* at least 50% of the kernel removed — so a label sets how much of
+    the grain must be milled away (snippet only).
   - Imported: bergamot (protected origin; microclimate); arrowhead (a geographic indication, with intact
     sprouts as a grade).
 - **Possible home:** a "Protected origin" note under "Uses and processing".

@@ -46,6 +46,37 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### rice_japonica (2026-12-17)
+
+First research of `rice-japonica.md` (*Oryza sativa* subsp. *japonica*), a child of `rice.md`. Strong on
+the *Wx^b* amylose class, nitrogen and heat effects on eating quality, booting-stage chilling and
+deep-water protection, Japan's cultivar concentration and policy, grain cadmium and shattering, sake
+polishing and California medium grain; every source was read at search-snippet depth only, and
+yield by region, sake mass balance and current cold-tolerance figures were not reached.
+
+- [ ] **`rice_japonica--faostat-yield`** (Online): japonica paddy yield (t/ha) and area for Japan, Korea and
+  northeast China, to replace the single-country figures.
+  - **Where:** FAOSTAT "Crops and livestock products" (Rice, paddy, code 27); MAFF crop statistics.
+  - **Needed for:** the Yield bullet and Finding 4; shared with `rice_indica--faostat-yield`.
+- [ ] **`rice_japonica--sake-rice-agronomy`** (Open): paddy yield per hectare for sake cultivars, sake produced
+  per kg of polished rice, and the spoilage limits for soaked, steamed and koji rice.
+  - **Keywords:** Yamada Nishiki yield kg/10a; sake yield per kg rice; koji room time limit; steamed rice
+    cooling hold time.
+  - **Needs:** the sake chain in Finding 6 and Uses has no mass yield or deadline per step.
+- [ ] **`rice_japonica--cool-tolerance-cultivars`** (Open): current cool-tolerant cultivars (Hokkaido, Tohoku)
+  with booting-stage critical temperatures and the current deep-water recommendation.
+  - **Keywords:** Kirara397 Yumepirika cool tolerance booting; rice sterility critical temperature
+    cultivar rating; deep water irrigation depth 15-20 cm.
+  - **Needs:** Finding 3 relies on older cultivars ('Hayayuki', 'Norin 20').
+- [ ] **`rice_japonica--cadmium-limits`** (Open): Codex, EU, Chinese and Japanese cadmium limits for rice,
+  and measured grain Cd by subspecies from a single trial.
+  - **Keywords:** Codex cadmium rice 0.4 mg/kg; Japan rice cadmium standard; Norton cadmium arsenic panel.
+  - **Needs:** Finding 5 has relative ranking and a knock-out result, no regulatory limit.
+- [ ] **`rice_japonica--arborio-subspecies`** (Open): whether Arborio and Carnaroli are japonica, and Italian
+  area, yield and classes (Ente Risi).
+  - **Keywords:** Arborio japonica; Ente Risi varietà classificazione; Italian rice area by class.
+  - **Needs:** the proposed `rice_risotto` row's subspecies placement.
+
 ### rice_indica (2026-12-17)
 
 First research of `rice-indica.md` (*Oryza sativa* subsp. *indica*), a child of `rice.md`.

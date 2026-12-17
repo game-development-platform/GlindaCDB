@@ -25,7 +25,8 @@
         "rye",
         "barley",
         "rice",
-        "rice_indica"
+        "rice_indica",
+        "rice_japonica"
       ],
       "note": ""
     },
@@ -88,7 +89,8 @@
         "wheat_bread",
         "wheat_emmer",
         "rye",
-        "barley"
+        "barley",
+        "rice_japonica"
       ],
       "note": ""
     },

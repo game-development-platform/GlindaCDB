@@ -155,6 +155,9 @@ plain name with the cropID, doc and Finding.
     stage-specific — about −2.2 °C (10% kill) to −3.9 °C (90%) at full bloom but only ~−15 °C for 90%
     kill at the earliest swelling stage for a standard cherry, with sour-cherry bud-kill documented at
     two separate bloom stages.
+  - `rice_japonica` (`rice-japonica.md`, Finding 3): chilling sterility is set at **booting** only, with a
+    cultivar-set critical water temperature (15-17 °C 'Hayayuki', 17-19 °C 'Norin 20'), and the cover is
+    an operation: a **20 cm deep-water flood** during the cool spell protects the crop.
   - Imported: grapefruit (−2.2 °C for 6 hours or more); Korla pear (a table of thresholds by organ, and
     freeze wounds that lead to canker); lingonberry (hardiness depends on snow cover); blackcurrant (2 °C
     for two days at bloom cut yield about 60%, with no frost); passionfruit and date palm (rain at
@@ -169,6 +172,10 @@ plain name with the cropID, doc and Finding.
 - **Status:** OPEN (imported 2026-11-24).
 - **What doesn't fit:** "Frost as a quality event" is promoted, but other weather affects quality
   without frost or any yield loss.
+- **Seen in:**
+  - `rice_japonica` (`rice-japonica.md`, Finding 2): brown-rice grade depends on the share of chalky
+    grains, which rises with daily temperature above ~26 °C in the days 8-27 after heading, with no
+    yield loss needed; Koshihikari is more prone than Hitomebore, and shading the panicle reduces it.
 - **Seen in (imported):** blood orange (red colour needs cold nights); table beet (fast growth in warm
   weather gives pale rings); carrot (soil above 25 °C makes roots fibrous and pale); maca (freeze-thaw
   field drying forms its active compounds).
