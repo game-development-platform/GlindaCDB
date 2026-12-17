@@ -150,6 +150,8 @@ plain name with the cropID, doc and Finding.
   medlar (`medlar.md`, Finding 4): the hard seed coat means seed "will not usually germinate until it has
   gone through two winters," broken commercially by a brief sulphuric-acid soak. Both are *Crataegus* /
   *Mespilus* pomes whose double-dormancy seed pushes growers to grafting.
+  - `rice_african` (`rice-african.md`, Finding 3 and 7): unimproved landraces keep the wild progenitor's **pronounced
+    seed dormancy**, which fades a few months after maturity, so freshly harvested seed is not sown at once.
 - **Possible home:** a "Seed treatment" line under "Establishment".
 
 ## 22 — Seed unit or seed size that sets labour
@@ -284,3 +286,15 @@ plain name with the cropID, doc and Finding.
     row is a trait class, not a lineage.
 - **Seen in (imported):** nectarine (peach with a recessive allele; peach branches sport to nectarine).
 - **Possible home:** a note under "Cultivars" on the genetic link to the sibling row.
+
+## 75 — A reproductive barrier to a sibling species that sets how the crop is bred
+
+- **Status:** OPEN (first Glinda doc 2026-12-17).
+- **What doesn't fit:** "Pollination" and "Propagation" record how the crop itself reproduces. Nothing holds a
+  barrier to crossing with a related crop (gamete-killing loci, hybrid sterility) that decides whether and how its
+  traits can be moved into the related crop, and so what breeding products exist.
+- **Seen in:**
+  - `rice_african` (`rice-african.md`, Finding 9): the **S1 locus** (and about 12 other sterility loci) aborts gametes
+    in *O. glaberrima* × *O. sativa* hybrids, so the species is used only by **backcrossing to *sativa***; NERICA
+    (about 200,000 ha upland) is the result, and *sativa* lines carrying S1g act as bridge parents.
+- **Possible home:** a "Cross-compatibility" line under "Propagation" (barrier, mechanism, breeding route).

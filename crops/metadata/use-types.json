@@ -28,7 +28,8 @@
         "rice_indica",
         "rice_japonica",
         "rice_glutinous",
-        "rice_upland"
+        "rice_upland",
+        "rice_african"
       ],
       "note": ""
     },
@@ -229,7 +230,8 @@
         "rice",
         "rice_indica",
         "rice_glutinous",
-        "rice_upland"
+        "rice_upland",
+        "rice_african"
       ],
       "note": ""
     },

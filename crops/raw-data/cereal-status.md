@@ -18,7 +18,8 @@ No sanitized cereal crop files exist yet in this repository's `cereal/` subdirec
 | rice_japonica | *Oryza sativa japonica* | rice-japonica.md | `rice`, `rice_indica`, `rice_tropical_japonica`, `rice_sake`, `rice_risotto`, `rice_glutinous` | 2026-12-17 | RESEARCHED |
 | rice_glutinous | *Oryza sativa var. glutinosa* | rice-glutinous.md | `rice`, `rice_japonica`, `rice_indica`, `rice_upland`, `rice_aromatic`, `rice_glutinous_black` | 2026-12-17 | RESEARCHED |
 | rice_upland | *Oryza sativa* (rainfed upland culture) | rice-upland.md | `rice`, `rice_glutinous`, `rice_japonica`, `rice_african` | 2026-12-17 | RESEARCHED |
-| rice_african | *Oryza glaberrima* |  | `rice` |  | OUT-OF-DATE |
+| rice_african | *Oryza glaberrima* | rice-african.md | `rice`, `rice_upland`, `rice_japonica`, `rice_floating` | 2026-12-17 | RESEARCHED |
+| rice_floating | *Oryza sativa* and *O. glaberrima* (deepwater and floating culture) |  | `rice`, `rice_african`, `rice_indica` |  | PROPOSED |
 | rice_wild | *Zizania spp.* |  | `rice` |  | OUT-OF-DATE |
 | rice_aromatic | *Oryza sativa* (basmati/jasmine types) |  | `rice`, `rice_indica` |  | PROPOSED |
 | rice_aus | *Oryza sativa* (aus group) |  | `rice`, `rice_indica` |  | PROPOSED |

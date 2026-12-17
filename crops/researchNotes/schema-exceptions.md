@@ -116,6 +116,7 @@ section files under [`schema-exceptions/`](schema-exceptions/):
 | 72 | The plant's own structure damages its harvested product | OPEN | stand-harvest-and-labour |
 | 73 | A private trademark or single protected variety defines the marketable crop and dictates its production | OPEN | interactions-hazards-and-rules |
 | 74 | A harvested product that must stay alive to be usable | OPEN | postharvest-and-products |
+| 75 | A reproductive barrier to a sibling species that sets how the crop is bred | OPEN | reproduction-and-propagation |
 
 ## Reviewed during the 2026-11-24 import and judged already covered
 

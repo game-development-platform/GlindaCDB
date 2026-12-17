@@ -80,6 +80,8 @@ plain name with the cropID, doc and Finding.
 - **Seen in (imported):** Jerusalem artichoke (left tubers cut the next maize crop by 81% and sugar beet
   by 91%; 2-3 years of control); arrowhead (volunteers in rice, with herbicide-resistant strains);
   horseradish (left roots spread); tacca.
+  - `rice_african` (`rice-african.md`, Finding 2): displaced *O. glaberrima* lingers in most places **only as a
+    weed in fields of Asian rice**; no yield-loss figure sourced.
 - **Possible home:** a "Volunteer persistence" line under "Invasiveness / biosecurity" (effect on the
   next crop, years to clear).
 
@@ -295,6 +297,9 @@ plain name with the cropID, doc and Finding.
   - `rice_upland` (`rice-upland.md`, Religious block): swidden rice held **sacred** by Khmu, Lanten, Rmeet and Akha
     groups, with ritual specialists, sacrifice, gift exchange at sowing and harvest and annual village-path gates;
     no stated rule on the crop itself was found.
+  - `rice_african` (`rice-african.md`, Religious block): Jola (*Awasena*) hold African rice **sacred**, a gift of
+    Emitai, with the rule that the species must **always be planted**; Suriname Maroons use the unmilled grain in
+    baths, ancestor offerings, **sprinkled on newly cut fields before burning**, and cooked at funerals.
 - **Possible home:** a "Religious and cultural use" line under "Uses and processing", with any production
   rules noted under the bullet they affect.
 

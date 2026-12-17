@@ -236,6 +236,9 @@ plain name with the cropID, doc and Finding.
   - Imported: snake melon (hollow fruit rise from 9-17% to 44-64% in two days); salsify (wind blows the
     plumed seed away); American lotus (late pods drop seed into the water); radish (prime for only a few
     days, so it is sown every week or two).
+  - `rice_african` (`rice-african.md`, Finding 3): unimproved *O. glaberrima* **shatters** (easy grain shedding kept
+    from the wild progenitor), so grain is lost before harvest; two accessions (TOG 12303, TOG 9300) resist it and
+    the loss is a named reason farmers drop the crop.
 - **Possible home:** a "Deterioration on the plant" line under "Harvest stages / windows".
 
 ## 39 — Disorders in the field from water or nutrient swings, and rain cracking

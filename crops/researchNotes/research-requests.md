@@ -46,6 +46,44 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### rice_african (2026-12-17)
+
+First research of `rice-african.md` (*Oryza glaberrima*), a child of `rice.md`. Strong on origin, the stress and
+resistance traits, the S1 breeding barrier, grain quality and the Jola and Maroon ritual use; every source was read
+at search-snippet depth only, and there is no country area or yield series.
+
+- [ ] **`rice_african--teeken-2012`** (Online): the farmer-survey paper behind the reasons for abandoning the crop.
+  - **Where:** Teeken B., Nuijten E., Temudo M.P., Okry F., Mokuwa A., Struik P.C., Richards P. (2012) "Maintaining or
+    Abandoning African Rice: Lessons for Understanding Processes of Seed Innovation", *Human Ecology* 40(6):879-892,
+    doi 10.1007/s10745-012-9528-x.
+  - **Needed for:** Finding 2 and the milling conflict in Finding 10, now only a secondary account.
+- [ ] **`rice_african--carney-black-rice`** (Library): Carney J.A. (2001) *Black Rice: The African Origins of Rice
+  Cultivation in the Americas*, Harvard University Press.
+  - **Where:** the book, or a library copy.
+  - **Needed for:** Finding 11, now taken from later papers.
+- [ ] **`rice_african--davidson-2010`** (Library): Davidson J. (2010) "Cultivating knowledge: Cosmology and ritual in
+  Djola rice farming", *American Ethnologist* (Djola of Guinea-Bissau).
+  - **Where:** the journal, or a library copy; check the title against the citation.
+  - **Needed for:** the Jola ritual block, where no rule beyond "always plant it" was found.
+- [ ] **`rice_african--pinas-2025-black-rice`** (Online): the black-rice chapter of the 2025 Wageningen thesis.
+  - **Where:** repository.naturalis.nl, "Pinas 2025 More than a grain".
+  - **Needed for:** Maroon planting rules and funeral use, none yet sourced.
+- [ ] **`rice_african--linares-2002`** (Online): Linares O.F. (2002) "African rice (*Oryza glaberrima*): History and
+  future potential", *PNAS* 99:16360-16365, read in full.
+  - **Where:** PMC138616.
+  - **Needed for:** Findings 1 and 2 and the 20% share.
+- [ ] **`rice_african--area-yield-by-country`** (Open): current area, yield and output of *O. glaberrima* by country.
+  - **Keywords:** African rice glaberrima area hectares Guinea Sierra Leone Senegal; AfricaRice glaberrima statistics.
+  - **Needs:** Findings 2 and 3 have no country series and one unsourced share.
+- [ ] **`rice_african--milling-and-processing-yield`** (Open): hulling, milling and parboiling yield for *glaberrima*,
+  and whether it is easy or hard to mill.
+  - **Keywords:** glaberrima milling recovery head rice; African rice parboiling yield; glaberrima hulling.
+  - **Needs:** Finding 10's conflict and the Uses chain, where only an accession-mean machining yield was found.
+- [ ] **`rice_african--weeds-labour-seeding`** (Open): weed-loss percentage against *sativa*, labour in person-days,
+  and seed rate and spacing for *glaberrima*.
+  - **Keywords:** glaberrima weed competition yield loss percent; African rice sowing rate; African rice labour.
+  - **Needs:** the Labor and Establishment bullets and Finding 4.
+
 ### rice_upland (2026-12-17)
 
 First research of `rice-upland.md` (*Oryza sativa*, rainfed upland culture), a child of `rice.md`. Strong on the
