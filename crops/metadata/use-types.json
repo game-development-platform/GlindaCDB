@@ -23,7 +23,8 @@
         "wheat_club",
         "triticale",
         "rye",
-        "barley"
+        "barley",
+        "rice"
       ],
       "note": ""
     },
@@ -123,7 +124,8 @@
         "wheat_club",
         "triticale",
         "rye",
-        "barley"
+        "barley",
+        "rice"
       ],
       "note": ""
     },
@@ -215,7 +217,8 @@
         "wheat_emmer",
         "wheat_spelt",
         "rye",
-        "barley"
+        "barley",
+        "rice"
       ],
       "note": ""
     },

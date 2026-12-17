@@ -114,6 +114,9 @@ plain name with the cropID, doc and Finding.
     a prized hardwood charcoal on a ~decade cycle, and habitat for the native bees that pollinate the
     orchard, while the orchard's early bloom feeds those same bees before other forage; regional yields
     there run roughly double other districts.
+  - `rice` (`rice.md`, Agronomic data "Soil biology"): rice-duck, rice-fish and azolla systems share the
+    paddy — azolla supplies nitrogen, ducks and fish control pests and weeds; one trial halved N
+    fertiliser with +12-20% yield, but results are inconsistent across sites.
 - **Seen in (imported):** maize and pigeon pea (widely intercropped); grass pea (sown into a standing rice
   crop, *utera*); konjac, arrowroot, elephant foot yam, tacca (under trees); coyo (shade tree in coffee);
   grape (religious rules on what may be sown in a vineyard, see entry 65).
@@ -181,6 +184,9 @@ plain name with the cropID, doc and Finding.
     more than bread wheat does, enough to be a food-safety concern; a single locus (*Cdu1* on 5B) controls
     ~80-90% of the variation via root-to-shoot transport, so low-cadmium cultivars are the main management
     route — a site-sourced contaminant, varietally managed, concentrated in the edible grain.
+  - `rice` (`rice.md`, Finding 6 and Hazards): inorganic arsenic taken up from the growing soil and water
+    concentrates in the bran, so Codex sets 0.2 mg/kg for polished and 0.35 mg/kg for husked rice (EU
+    0.15 / 0.25); the conditions that raise it were not sourced this pass.
 - **Seen in (imported):** Chinese water chestnut, lotus root, water spinach, watercress (fluke cysts from
   the water; pigs and manure close the loop); water spinach (heavy metals); mustard greens and brown
   mustard (cadmium uptake); arrowroot (lead arsenate left in the soil from past spraying).
@@ -257,6 +263,9 @@ plain name with the cropID, doc and Finding.
   - `yuzu` (`yuzu.md`, Finding 3): in the *yuzuyu* winter-solstice (*Tōji*) bath, whole yuzu fruits are
     floated in hot water (often in a cloth bag) for their aroma — a custom dating to at least the early
     18th century, believed to ward off colds and bad luck.
+  - `rice` (`rice.md`, Finding 7 and Religious block): Hindu *akshata* must be unbroken grain and is
+    offered in puja and life-cycle rites; rice is the central Shinto offering to the kami; and on Passover
+    rice is kitniyot — not chametz, but avoided by Ashkenazi custom and largely not by Sephardi.
   - Imported: citron (etrog, with rules on grafting and quality); fruit trees generally (no fruit in the
     first three years; no grafting between species, such as apple on quince); grape (rules on what may be
     sown in a vineyard); date palm (closed fronds for ritual use); horseradish (Passover bitter herb);

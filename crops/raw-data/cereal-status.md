@@ -13,13 +13,15 @@ No sanitized cereal crop files exist yet in this repository's `cereal/` subdirec
 | wheat_spelt | *Triticum spelta* | wheat-spelt.md | `wheat`, `wheat_bread`, `wheat_emmer`, `wheat_einkorn` | 2026-12-07 | RESEARCHED |
 | wheat_khorasan | *Triticum turanicum* | wheat-khorasan.md | `wheat`, `wheat_durum` | 2026-12-07 | RESEARCHED |
 | wheat_club | *Triticum compactum* | wheat-club.md | `wheat`, `wheat_bread`, `wheat_spelt` | 2026-12-08 | RESEARCHED |
-| rice | *Oryza sativa* |  |  |  | OUT-OF-DATE |
+| rice | *Oryza sativa* | rice.md | `rice_indica`, `rice_japonica`, `rice_glutinous`, `rice_upland`, `rice_african`, `rice_wild`, `rice_aromatic`, `rice_pigmented` | 2026-12-17 | RESEARCHED |
 | rice_indica | *Oryza sativa indica* |  | `rice` |  | OUT-OF-DATE |
 | rice_japonica | *Oryza sativa japonica* |  | `rice` |  | OUT-OF-DATE |
 | rice_glutinous | *Oryza sativa var. glutinosa* |  | `rice` |  | OUT-OF-DATE |
 | rice_upland | *Oryza sativa* |  | `rice` |  | OUT-OF-DATE |
 | rice_african | *Oryza glaberrima* |  | `rice` |  | OUT-OF-DATE |
 | rice_wild | *Zizania spp.* |  | `rice` |  | OUT-OF-DATE |
+| rice_aromatic | *Oryza sativa* (basmati/jasmine types) |  | `rice`, `rice_indica` |  | PROPOSED |
+| rice_pigmented | *Oryza sativa* (red/black bran) |  | `rice` |  | PROPOSED |
 | maize | *Zea mays* |  |  |  | OUT-OF-DATE |
 | maize_dent | *Zea mays indentata* |  | `maize` |  | OUT-OF-DATE |
 | maize_sweet | *Zea mays saccharata* |  | `maize` |  | OUT-OF-DATE |

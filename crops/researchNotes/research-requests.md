@@ -46,6 +46,37 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### rice (2026-12-17)
+
+First research of `rice.md` (*Oryza sativa*), the umbrella rice row. Strong on the
+milling chain, arsenic limits and ritual rules; thin on agronomy numbers, which the
+searches did not reach.
+
+- [ ] **`rice--faostat-yield`** (Online): paddy yield (t/ha) by country and world, and
+  area harvested.
+  - **Where:** FAOSTAT "Crops and livestock products" (Rice, paddy, code 27).
+  - **Needed for:** the Yield bullet and Finding 1 [1].
+- [ ] **`rice--fdc-composition`** (Online): the primary USDA FoodData Central records for
+  raw white, brown and parboiled rice.
+  - **Where:** USDA FoodData Central (fdc.nal.usda.gov).
+  - **Needed for:** the Composition bullet [9].
+- [ ] **`rice--irri-agronomy`** (Online): days to maturity, photoperiod, temperature and
+  salinity thresholds, and standing-water depths.
+  - **Where:** IRRI Rice Knowledge Bank (knowledgebank.irri.org).
+  - **Needed for:** Climate zones, Photoperiod, Soil, Weather response and Water regime.
+- [ ] **`rice--arsenic-conditions`** (Open): what raises or lowers grain inorganic arsenic
+  (flooding, soil, cultivar, processing).
+  - **Keywords:** rice grain inorganic arsenic flooding AWD cultivar rinsing parboiling.
+  - **Needs:** Finding 6 states the regulatory limits but not the conditions that drive
+    the level, which the downstream model needs as a quality effect of water regime.
+    No single document identified yet.
+- [ ] **`rice--parboil-yields`** (Open): mass yield and time limit for each parboiling,
+  hulling and polishing step, and typical milling yields across variety groups.
+  - **Keywords:** parboiling mass balance; rice milling recovery by variety; brown rice
+    to white rice yield 90% 70%.
+  - **Needs:** the Uses chain has one single-cultivar partition and no per-step yield
+    or deadline for parboiling.
+
 ### wheat_club (2026-11-28)
 
 First research of `wheat-club.md` (*Triticum compactum*), the hexaploid club
