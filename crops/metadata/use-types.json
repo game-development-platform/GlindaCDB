@@ -24,7 +24,8 @@
         "triticale",
         "rye",
         "barley",
-        "rice"
+        "rice",
+        "rice_indica"
       ],
       "note": ""
     },
@@ -125,7 +126,8 @@
         "triticale",
         "rye",
         "barley",
-        "rice"
+        "rice",
+        "rice_indica"
       ],
       "note": ""
     },
@@ -218,7 +220,8 @@
         "wheat_spelt",
         "rye",
         "barley",
-        "rice"
+        "rice",
+        "rice_indica"
       ],
       "note": ""
     },

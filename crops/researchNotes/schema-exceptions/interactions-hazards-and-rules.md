@@ -187,6 +187,10 @@ plain name with the cropID, doc and Finding.
   - `rice` (`rice.md`, Finding 6 and Hazards): inorganic arsenic taken up from the growing soil and water
     concentrates in the bran, so Codex sets 0.2 mg/kg for polished and 0.35 mg/kg for husked rice (EU
     0.15 / 0.25); the conditions that raise it were not sourced this pass.
+  - `rice_indica` (`rice-indica.md`, Finding 6): grain arsenic varies 3-34 fold by cultivar and is
+    lower in japonica than indica on average; continuous flooding raises it and aerobic or
+    intermittent irrigation cuts it by 10-98% at a drought-risk cost, so the water regime sets the
+    contaminant level; parboil-and-discard cooking removes up to ~83%.
 - **Seen in (imported):** Chinese water chestnut, lotus root, water spinach, watercress (fluke cysts from
   the water; pigs and manure close the loop); water spinach (heavy metals); mustard greens and brown
   mustard (cadmium uptake); arrowroot (lead arsenate left in the soil from past spraying).

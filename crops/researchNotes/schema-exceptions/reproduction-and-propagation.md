@@ -175,6 +175,11 @@ plain name with the cropID, doc and Finding.
     **cytoplasmic male sterility (Pampa cytoplasm)** with restorer genes and self-fertile inbred lines;
     seed stands need **strict isolation** and the crop **crosses with weedy/feral rye**. Rye is also the
     genome donor to the man-made crop **triticale** (`triticale.md`).
+  - `rice_indica` (`rice-indica.md`, Finding 5): **hybrid rice** is made by a three-line (CMS) or
+    two-line (photoperiod/temperature-sensitive genic male sterility) system; F1 seed yields only
+    ~2.3 t/ha, and the field-area ratio of A-line multiplication to seed production to commercial
+    crop is ~1:50:6,000, so a seed system sets the crop's cost and yield premium (~6.7 against
+    ~5.2 t/ha in China).
 - **Seen in (imported):** *Beta vulgaris* rows (sugar beet, table beet, swiss chard; isolation about
   3 km); *Brassica oleracea* rows; all *B. rapa* rows (turnip, bok choy, napa cabbage, mizuna, komatsuna,
   choy sum, rapini) cross with each other; *B. juncea* mustards (CMS hybrids dominate); radish (its Ogura

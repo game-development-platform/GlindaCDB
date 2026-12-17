@@ -46,6 +46,40 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### rice_indica (2026-12-17)
+
+First research of `rice-indica.md` (*Oryza sativa* subsp. *indica*), a child of `rice.md`.
+Strong on amylose and eating quality, parboiling share, hybrid-rice yield and seed system,
+grain arsenic by subspecies and water regime, and heat/chilling response; every source was
+read at search-snippet depth only, and indica-specific yield, step-level processing yields and
+IRRI agronomy limits were not reached.
+
+- [ ] **`rice_indica--irri-agronomy`** (Online): critical day length, temperature limits,
+  standing-water depth and typical duration classes for indica.
+  - **Where:** IRRI Rice Knowledge Bank (knowledgebank.irri.org).
+  - **Needed for:** Photoperiod sensitivity, Climate zones, Water regime and Finding 7.
+- [ ] **`rice_indica--faostat-yield`** (Online): paddy yield (t/ha) and area, to anchor
+  the hybrid and regional figures.
+  - **Where:** FAOSTAT "Crops and livestock products" (Rice, paddy, code 27).
+  - **Needed for:** the Yield bullet; shared with `rice--faostat-yield`.
+- [ ] **`rice_indica--norton-2012`** (Online): the full text of Norton et al. 2012, "Variation
+  in grain arsenic assessed in a diverse panel of rice (*Oryza sativa*) grown in multiple
+  sites", *New Phytologist* (PubMed 22142234), for subpopulation-level inorganic arsenic.
+  - **Where:** New Phytologist / Rothamsted repository.
+  - **Needed for:** Finding 6, in place of the snippet-depth subspecies ranking.
+- [ ] **`rice_indica--parboil-mass-balance`** (Open): mass yield and spoilage deadline for each
+  soak, steam, dry, hull and polish step of parboiled indica, with typical head-rice recovery.
+  - **Keywords:** parboiled rice mass balance; parboiled head rice yield %; soaked paddy
+    fermentation time limit; indica milling recovery by variety.
+  - **Needs:** the parboiled chain in Uses and processing has no per-step yield or deadline,
+    and the generic rough-rice figures are not indica-specific. Related to `rice--parboil-yields`.
+- [ ] **`rice_indica--amylose-grades`** (Open): amylose, gel-consistency and gelatinisation-
+  temperature class limits for indica market grades, and how they set cooked texture.
+  - **Keywords:** rice amylose classes waxy low intermediate high; gel consistency; alkali
+    spreading value indica grades.
+  - **Needs:** Finding 2 has Chinese-variety means and one certification range, not the grade
+    boundaries a downstream product model would use. Related to `rice--irri-agronomy`.
+
 ### rice (2026-12-17)
 
 First research of `rice.md` (*Oryza sativa*), the umbrella rice row. Strong on the
