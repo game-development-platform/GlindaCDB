@@ -253,5 +253,7 @@ plain name with the cropID, doc and Finding.
     'Conference' should stay above −1.1 MPa in Stage II; no yield loss up to a 15-20% ETc deficit, then
     slopes of 1.0-1.2 (revenue 1.3); Stage I deficit saves 6%, Stage II saves 33% but costs revenue,
     post-harvest is safest; a combined strategy cuts 600 mm to 400 mm.
+  - `rice_upland` (`rice-upland.md`, Finding 3): **rain-fed** with a water rule, not a schedule: 20 mm in any
+    5 days from sowing to about 15 days before harvest; stress at panicle initiation lengthens time to maturity.
 - **Possible home:** a "Deficit tolerance by stage" line under "Water use" (threshold, measure, safe and
   costly stages, water saved, yield and revenue slopes).

@@ -27,7 +27,8 @@
         "rice",
         "rice_indica",
         "rice_japonica",
-        "rice_glutinous"
+        "rice_glutinous",
+        "rice_upland"
       ],
       "note": ""
     },
@@ -227,7 +228,8 @@
         "barley",
         "rice",
         "rice_indica",
-        "rice_glutinous"
+        "rice_glutinous",
+        "rice_upland"
       ],
       "note": ""
     },

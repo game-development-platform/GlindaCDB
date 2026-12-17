@@ -94,6 +94,9 @@ plain name with the cropID, doc and Finding.
     only to be **terminated and ploughed in**, protecting soil, scavenging residual nitrogen, and
     suppressing the following crop's weeds through **benzoxazinoid (DIBOA/BOA) allelopathy** that can carry
     over to that crop (promoted from the imported "winter rye" plain name below).
+  - `rice_upland` (`rice-upland.md`, Finding 6): swidden rice on **fallowed forest or scrub**: fallow of 2-20 years
+    (mean 8.8 in one Lao village) with shorter fallow raising weeds and labour; a planted stylo fallow gave up to
+    0.6 t/ha more rice and 60% less weed biomass in one study, and none in another (northern Laos only).
 - **Seen in (imported):** maca (long fallow, historically 10-30 years); Andean potato (communal fallow,
   about 3 years cropped to 9 fallow); scorzonera (a non-host rotation cuts root-knot nematodes by 80%);
   konjac, celery; field pea and jicama (nitrogen left for the next crop; jicama fixes 175-199 kg N/ha but
@@ -117,6 +120,9 @@ plain name with the cropID, doc and Finding.
   - `rice` (`rice.md`, Agronomic data "Soil biology"): rice-duck, rice-fish and azolla systems share the
     paddy — azolla supplies nitrogen, ducks and fish control pests and weeds; one trial halved N
     fertiliser with +12-20% yield, but results are inconsistent across sites.
+  - `rice_upland` (`rice-upland.md`, Finding 8): Cerrado upland rice intercropped with forage grass to
+    **establish pasture**; rice yield falls about 11% (4.0 to 3.7 and 3.5 t/ha) while land equivalent ratio reaches
+    1.96, and green-manure intercrops cost 0-58% of rice yield by species.
 - **Seen in (imported):** maize and pigeon pea (widely intercropped); grass pea (sown into a standing rice
   crop, *utera*); konjac, arrowroot, elephant foot yam, tacca (under trees); coyo (shade tree in coffee);
   grape (religious rules on what may be sown in a vineyard, see entry 65).
@@ -197,6 +203,9 @@ plain name with the cropID, doc and Finding.
   - `rice_japonica` (`rice-japonica.md`, Finding 5): grain cadmium is lower in japonica than indica and
     falls again from temperate to tropical japonica; knocking out the *OsNramp5* transporter keeps grain
     under 0.05 mg/kg against 0.33-2.90 mg/kg in the wild type (snippet only; no limit sourced).
+  - `rice_upland` (`rice-upland.md`, Finding 9): non-flooded growth **lowers arsenic and raises cadmium** in grain
+    (62% less arsenic in one aerobic study), so the water regime trades one contaminant for the other; not
+    compared upland against paddy directly.
 - **Seen in (imported):** Chinese water chestnut, lotus root, water spinach, watercress (fluke cysts from
   the water; pigs and manure close the loop); water spinach (heavy metals); mustard greens and brown
   mustard (cadmium uptake); arrowroot (lead arsenate left in the soil from past spraying).
@@ -283,6 +292,9 @@ plain name with the cropID, doc and Finding.
     Oaxaca); yam (no new yams eaten before the festival).
   - `rice_glutinous` (`rice-glutinous.md`, Religious block): Japanese **kagami mochi** offered to Shinto and Buddhist
     deities at New Year and broken and eaten on 11 January (*kagami biraki*); the offering is made from glutinous rice.
+  - `rice_upland` (`rice-upland.md`, Religious block): swidden rice held **sacred** by Khmu, Lanten, Rmeet and Akha
+    groups, with ritual specialists, sacrifice, gift exchange at sowing and harvest and annual village-path gates;
+    no stated rule on the crop itself was found.
 - **Possible home:** a "Religious and cultural use" line under "Uses and processing", with any production
   rules noted under the bullet they affect.
 

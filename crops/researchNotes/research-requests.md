@@ -46,6 +46,36 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### rice_upland (2026-12-17)
+
+First research of `rice-upland.md` (*Oryza sativa*, rainfed upland culture), a child of `rice.md`. Strong on the
+regional split, the 20 mm-in-5-days rule, drought roots, the phosphorus and blast trade-off, northern Laos swidden
+results, NERICA, the Cerrado intercrop trials and the arsenic and cadmium trade-off; every source was read at
+search-snippet depth only, and none of the swidden work is outside northern Laos.
+
+- [ ] **`rice_upland--area-yield-by-country`** (Online): current upland rice area, yield and output by country.
+  - **Where:** AfricaRice and IRRI statistics, CONAB (Brazil), Lao Ministry of Agriculture and Forestry; FAOSTAT
+    does not split rice ecologies; Saito et al. 2018 (*Plant Production Science*) read in full.
+  - **Needed for:** Findings 1 and 2, currently an 8% against 11% share with no country series.
+- [ ] **`rice_upland--weeding-labour-and-seeding-rate`** (Open): weeding labour in person-days per hectare for
+  upland and swidden rice, and a seeding rate that agrees with the dibbling spacing.
+  - **Keywords:** upland rice weeding person-days per hectare; swidden rice labour calendar; upland rice seed rate
+    kg/ha dibbling.
+  - **Needs:** the Labor bullet has no weeding figure, and the 50 kg/ha rate disagrees by about tenfold with the
+    30 x 12.5 cm, 7-seed spacing (Estimates).
+- [ ] **`rice_upland--water-deficit-by-stage`** (Open): seasonal water use and the mm deficit that cuts yield at
+  panicle initiation, flowering and grain filling, for rainfed upland types.
+  - **Keywords:** upland rice drought stage yield loss percent; panicle initiation water stress rainfed rice mm.
+  - **Needs:** Finding 3 has only a 20 mm per 5 days rule from extension handbooks.
+- [ ] **`rice_upland--phosphorus-and-blast`** (Online): reconcile "phosphate raises blast" with "P and K
+  deficiency raises disease" and give rates.
+  - **Where:** PMC9790844 and the PhilRice disease guide, read in full.
+  - **Needs:** Finding 5 states both with no resolution.
+- [ ] **`rice_upland--swidden-ritual-rules`** (Open): whether swidden rice rites carry rules (sowing date, tabu,
+  weeding bans), and Karen and Hmong practice.
+  - **Keywords:** swidden rice ritual calendar tabu Karen Hmong Akha sowing ceremony rules.
+  - **Needs:** the Religious block names rites but no rule a game could apply.
+
 ### rice_glutinous (2026-12-17)
 
 First research of `rice-glutinous.md` (*Oryza sativa* var. *glutinosa*), a child of `rice.md`. Strong on the
