@@ -46,6 +46,23 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### rice_aus (2026-12-18)
+
+First research of `rice-aus.md`, promoted from PROPOSED after the distinctiveness check passed. Every source was read at search-snippet depth only.
+
+- [ ] **`rice_aus--civan-2015-origin`** (Online): Civáň, Craig, Cox and Kelly 2015, "Three geographically separate domestications of Asian rice," *Nature Plants* 1:15164, and Choi et al. 2017, "Evolutionary history and origin of aus rice" (*Molecular Biology and Evolution*; check exact citation).
+  - **Where:** nature.com and academic.oup.com (script access blocked); PMC copies if present.
+  - **Needed for:** Finding 1 (origin, wild sister population, the conflict between the two claims).
+- [ ] **`rice_aus--bbs-aus-series`** (Open): Bangladesh aus area, production and yield by year, paddy versus dehusked basis.
+  - **Keywords:** BBS Yearbook of Agricultural Statistics aus area production yield; BRRI Annual Report aus.
+  - **Needs:** reconcile the 1.81, 2.51 and 3.15 t/ha averages and the 0.97 and 1.14 Mha areas (Finding 3, Estimates).
+- [ ] **`rice_aus--grain-quality-milling`** (Open): amylose, grain dimensions, cooking quality, milling and head-rice yield of aus landraces and BRRI aus-season varieties; traditional aus products.
+  - **Keywords:** aus rice amylose gel consistency BRRI; aus landrace milling recovery; muri chira aus.
+  - **Needs:** Composition, Uses and processing yield fractions, none sourced.
+- [ ] **`rice_aus--photoperiod-labour-water`** (Open): aus photoperiod response, labour hours for broadcast or dry-seeded aus, irrigation depth.
+  - **Keywords:** aus rice photoperiod insensitive BRRI; aus labour requirement direct seeded Bangladesh.
+  - **Needs:** three Agronomic data lines marked Not sourced.
+
 ### rice_aromatic (2026-12-18)
 
 First research of `rice-aromatic.md`, promoted from PROPOSED after the distinctiveness check passed. Most basmati, GI, residue and storage

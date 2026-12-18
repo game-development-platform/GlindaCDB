@@ -302,3 +302,14 @@ plain name with the cropID, doc and Finding.
     in *O. glaberrima* × *O. sativa* hybrids, so the species is used only by **backcrossing to *sativa***; NERICA
     (about 200,000 ha upland) is the result, and *sativa* lines carrying S1g act as bridge parents.
 - **Possible home:** a "Cross-compatibility" line under "Propagation" (barrier, mechanism, breeding route).
+
+## 82 — Crop kept mainly as a donor of stress traits for breeding
+
+- **Status:** OPEN (logged 2026-12-18).
+- **What doesn't fit:** "Cultivars" and "Uses and processing" have no place for a group whose main value is a gene or QTL that other crops
+  or varieties lack (the donor role), recorded with the trait, locus, named donor and where the trait is missing.
+- **Seen in:**
+  - `rice_aus` (`rice-aus.md`, Finding 4): *Pup1*/*PSTOL1* (low phosphorus) from Kasalath, heat-at-flowering tolerance in N22,
+    *SUB1A* submergence tolerance from an aus-type donor; *Pup1* is largely absent from irrigated varieties.
+- **Possible home:** a "Breeding value" line: trait, locus, donor cultivar, where the trait is missing.
+

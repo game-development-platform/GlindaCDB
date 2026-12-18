@@ -331,3 +331,15 @@ plain name with the cropID, doc and Finding.
   - `rice_wild_water_bamboo_double_season` (`rice-wild-water-bamboo-double-season.md`, Findings 1, 2, 4 and 7): two calendars under one ecotype (spring planting with an autumn and a summer cut;
     24 November planting with one May-June cut and a late rice); the summer cut is about twice the autumn cut (1,325-1,368 + 2,704-2,719 kg/mu).
 - **Possible home:** an "Ecotype / harvest-count" line beside "Harvest pattern" (ecotype, harvests per cycle, season, rotation partner).
+
+## 81 — One name for both a season and a genetic group
+
+- **Status:** OPEN (logged 2026-12-18).
+- **What doesn't fit:** the template has one name per crop and no line for a name that also labels a growing season. "Aus" is a
+  genetic group **and** the pre-monsoon season in Bangladesh; boro rice of the dry season can be genetically aus, and varieties sold
+  for the aus season are not all aus-group. Season statistics (area, yield) therefore cannot be assigned to the genetic row.
+- **Seen in:**
+  - `rice_aus` (`rice-aus.md`, Naming and scope, Findings 2 and 3): season areas and yields (1.81-3.15 t/ha) are reported for the
+    aus **season**, while the doc covers the aus **group**; a 500-landrace study found group II holds some boro-ecotype rice.
+- **Possible home:** a "Name scope" line stating whether a name means a lineage, a season, a use or a mix, and which figures follow which.
+

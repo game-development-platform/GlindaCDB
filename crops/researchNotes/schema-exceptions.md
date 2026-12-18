@@ -122,6 +122,8 @@ section files under [`schema-exceptions/`](schema-exceptions/):
 | 78 | Timing and survival set by an external flood pulse, not by the grower | OPEN | phenology-and-weather |
 | 79 | Plant body that changes form in response to the environment | OPEN | phenology-and-weather |
 | 80 | Two ecotypes of one crop that differ in number of harvests per planting and in season | OPEN | stand-harvest-and-labour |
+| 81 | One name for both a season and a genetic group | OPEN | stand-harvest-and-labour |
+| 82 | Crop kept mainly as a donor of stress traits for breeding | OPEN | reproduction-and-propagation |
 
 ## Reviewed during the 2026-11-24 import and judged already covered
 
