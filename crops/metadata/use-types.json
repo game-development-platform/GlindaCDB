@@ -175,7 +175,8 @@
       "description": "Medicinal or dietary-supplement use.",
       "status": "accepted",
       "seenIn": [
-        "barley"
+        "barley",
+        "rice_pigmented"
       ],
       "note": ""
     },
@@ -252,7 +253,8 @@
         "rice_wild_water_bamboo_single_season",
         "rice_wild_water_bamboo_double_season",
         "rice_aromatic",
-        "rice_glutinous_black"
+        "rice_glutinous_black",
+        "rice_pigmented"
       ],
       "note": ""
     },
@@ -267,7 +269,8 @@
         "mamoncillo",
         "champedak",
         "bush_cherry",
-        "rice_glutinous_black"
+        "rice_glutinous_black",
+        "rice_pigmented"
       ],
       "note": "Surfaced by research; no accepted use-type covers a dye/colorant end use (industrial_material is about paper/adhesives/films/gums). Awaiting review (see GitHub issue for the vocabulary backfill)."
     },

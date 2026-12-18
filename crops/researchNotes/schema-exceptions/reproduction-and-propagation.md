@@ -310,6 +310,7 @@ plain name with the cropID, doc and Finding.
   - `rice_african` (`rice-african.md`, Finding 9): the **S1 locus** (and about 12 other sterility loci) aborts gametes
     in *O. glaberrima* × *O. sativa* hybrids, so the species is used only by **backcrossing to *sativa***; NERICA
     (about 200,000 ha upland) is the result, and *sativa* lines carrying S1g act as bridge parents.
+  - `rice_pigmented` (`rice-pigmented.md`, Finding 1): red pericarp needs functional *Rc* plus *Rd* (brown with *Rc* alone, white with loss-of-function *rc*); black pericarp is a separate *Kala4* system.
 - **Possible home:** a "Cross-compatibility" line under "Propagation" (barrier, mechanism, breeding route).
 
 ## 82 — Crop kept mainly as a donor of stress traits for breeding
@@ -333,3 +334,12 @@ plain name with the cropID, doc and Finding.
   - `rice_hybrid` (`rice-hybrid.md`, Findings 2 and 6): F1 seed crop about 2.3 t/ha (0.95-2.95 t/ha in trials), about 100-500 man-days/ha, area ratio
     about 1:50:6,000 (A-line multiplication : seed production : commercial), seed germination below 70% within 6-12 months.
 - **Possible home:** a "Seed crop" block: parents, yield, labour, calendar, hazards, area ratio to the commercial crop, and the seed's shelf life.
+
+
+## 87 — Product trait is the ancestral wild-type state, and the commodity crop is the loss-of-function mutant
+
+- **Status:** OPEN (first Glinda doc 2026-12-18).
+- **What doesn't fit:** The schema treats the commodity form of a crop as the default and a trait row as a variant of it. For pigmented rice the commodity (white) is the derived **loss-of-function allele** (a 14-bp deletion in *Rc*), the coloured form is the wild-type state, and the same functional allele is what makes the crop's weedy relative red. A trait row therefore cannot be modelled as "parent plus a gene"; the relation runs the other way, and a hybrid or cross between the two returns the wild type (dominant *Rc*).
+- **Seen in:**
+  - `rice_pigmented` (`rice-pigmented.md`, Findings 1 and 4): white rice is the *rc* mutant, red is dominant, and weedy red rice and Camargue red rice both carry functional *Rc*.
+- **Possible home:** a "Genetic basis of the trait" line under Pollination, stating which allele is ancestral and whether the trait is dominant over the commodity form.

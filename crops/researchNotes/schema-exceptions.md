@@ -128,6 +128,7 @@ section files under [`schema-exceptions/`](schema-exceptions/):
 | 84 | A sterility or control system that weather can switch back | OPEN | phenology-and-weather |
 | 85 | A cultivar kept in production by a price premium that offsets a large yield penalty | OPEN | stand-harvest-and-labour |
 | 86 | A processing step that destroys the trait that defines the product | OPEN | postharvest-and-products |
+| 87 | Product trait is the ancestral wild-type state; the commodity crop is the loss-of-function mutant | OPEN | reproduction-and-propagation |
 
 ## Reviewed during the 2026-11-24 import and judged already covered
 

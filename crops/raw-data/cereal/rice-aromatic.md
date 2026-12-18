@@ -38,7 +38,7 @@ what is specific to the aromatic class.**
   group between aus and japonica [1][2][8]. `rice_indica` already notes that "aromatic" is a market neighbour, not a child.
 - **Relatives considered:**
   - **`rice_aus`** (proposed): the nearest genetic relative of the aromatic group [1]; not covered.
-  - **`rice_glutinous_black`, `rice_pigmented`** (proposed): different trait axes.
+  - **`rice_glutinous_black`, `rice_pigmented`** (researched): different trait axes.
   - **Bengal small-grain aromatics** (Gobindobhog, Tulaipanji, Kalonunia): each holds an Indian GI [17]. They are treated here
     as **cultivars** of the class (a third aromatic style, small-grained and short, used for offerings), not as separate rows.
     This is a judgment call: if the user wants them split from basmati and jasmine, `rice_aromatic_small_grain` is the candidate.

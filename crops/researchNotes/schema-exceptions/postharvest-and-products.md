@@ -343,5 +343,6 @@ plain name with the cropID, doc and Finding.
   - `rice_glutinous_black` (`rice-glutinous-black.md`, Findings 2 and 3): the anthocyanin pigment sits in the bran, so
     polishing removes it (loss not significant at about 2% degree of milling, 57-90% at 4-7%, about 100% at 9%); cooking
     cuts cyanidin-3-glucoside by 65-80% by method; and the 4-8 h soak that glutinous rice needs is itself a loss route.
+  - `rice_pigmented` (`rice-pigmented.md`, Findings 2, 3 and 10): the red or black bran carries the pigment, so polishing removes the defining trait; Bhutan sells it semi-milled and Venere whole-grain. Bran-on rice keeps less well and cooks about 35-40 min. Parboiled Matta shows the reverse: a processing step (parboiling) supplies the colour. No red-bran milling curve sourced.
 - **Possible home:** a "Trait retention by step" note under "Uses and processing", giving the retained fraction of the
   defining trait after each step.

@@ -39,7 +39,7 @@ the seed-purity finding and the *Wx* genetics). **This doc covers only what the 
   F6 lines had waxy pigmented potential, which is consistent with the two being independent, but **no direct
   segregation test was found** [17]. The row is therefore an **intersection class**, like `rice_glutinous` itself, not
   a lineage.
-- **`rice_pigmented` (proposed, not researched) is the broader row** (red and black bran, waxy or not). Non-glutinous
+- **`rice_pigmented` (researched, see `rice-pigmented.md`) is the broader row** (red and black bran, waxy or not). Non-glutinous
   black rice ("forbidden rice", Riceberry of Thailand, Italian Venere and Artemide types) belongs there, not here.
   Where a figure below comes from a non-glutinous black rice it is marked as such, because the waxy trait changes how
   the grain cooks and how the pigment behaves (Finding 3). **Red** bran (proanthocyanidin) is a different pigment
@@ -248,7 +248,7 @@ rice, and a game or reader must not equate colour with the crop.
 - **Area and production** of black glutinous rice by country; the 62%-of-world claim is one weak source [16].
 - **Origin of Luem Pua** (Tak or Phetchabun) [9]; and the *Kala4* against *Pp*/*Pb* naming [2][17].
 - **Whether the waxy trait protects pigment** (Finding 3 glutinous versus non-glutinous) and by what mechanism.
-- **Decisions needed:** none; the `rice_pigmented` row is the natural neighbour and still needs its own gate run.
+- **Decisions needed:** none; the `rice_pigmented` row is the natural neighbour and has now passed its own gate (`rice-pigmented.md`). Its heat result (25.0-27.4 °C optimum, snippet-read) answers Finding 4's open heat question, and it flags a conflict with the 62% China share in Finding 6 (a 2025 review gives about 39%).
 - **Source conflicts:** yield figures (Finding 5); Luem Pua origin [9]; *Kala4* against *Pp*/*Pb* [2][17]; all unresolved.
 
 ## Estimates and derivations

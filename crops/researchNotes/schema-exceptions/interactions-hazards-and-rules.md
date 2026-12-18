@@ -109,6 +109,7 @@ plain name with the cropID, doc and Finding.
   radish (deep-rooted "tillage" types used to break compacted subsoil); vetch, cowpea, field pea, faba
   bean, lupin, oats, buckwheat, sorghum-sudangrass, sunn hemp, annual ryegrass (cover crops
   or green manures).
+  - `rice_pigmented` (`rice-pigmented.md`, Finding 4): the red pericarp that defines the crop also marks weedy red rice, with yield losses of 16-88% by country in white-rice crops; a deliberately grown pigmented crop is itself a contaminant of nearby white rice (Camargue red rice arose from a white x weedy red cross).
 - **Possible home:** a "Rotation" bullet: fallow or interval needed, effect on the next crop, cover-crop
   use.
 
@@ -328,6 +329,7 @@ plain name with the cropID, doc and Finding.
     **by dye or ash, not by the grain** (Zhuang *wumi fan* at Sanyuesan and Qingming; Tay Lunar New Year cake), so a
     ritual use can attach to the colour and not to the crop; Indonesian *tape ketan hitam* at ceremonies uses the real
     pigmented grain; rules not sourced.
+  - `rice_pigmented` (`rice-pigmented.md`, Uses): Shinto shrine red rice (customary), Meitei Chak-hao kheer at weddings and harvest (customary), Sri Lankan Pachchaperumal named for the Buddha's colour. Rules not sourced for any.
 - **Possible home:** a "Religious and cultural use" line under "Uses and processing", with any production
   rules noted under the bullet they affect.
 
@@ -365,6 +367,7 @@ plain name with the cropID, doc and Finding.
   - `rice_aromatic` (`rice-aromatic.md`, Finding 5): basmati (Indian GI since 2016 for seven states; EU PGI applications by India and Pakistan, disputed)
     and **Khao Hom Mali Thung Kula Rong-Hai** (EU PGI, light-sensitive paddy rice of 'KDML105' and 'RD15'), plus Bengal GIs for Gobindobhog,
     Tulaipanji and Kalonunia; Thung Kula Rong-Hai's poor, sandy, mildly saline soil is praised for aroma.
+  - `rice_pigmented` (`rice-pigmented.md`, Finding 5): Chak-hao (GI No. 602), Palakkadan Matta, Njavara, Sang Yod (Phatthalung) and the Camargue IGP; the Bhutan GI is being sought. GI inclusion of red rice in the Camargue IGP not confirmed.
 - **Possible home:** a "Protected origin" note under "Uses and processing".
 
 ## 71 — A crop blended into another crop's product as a quality or processing additive

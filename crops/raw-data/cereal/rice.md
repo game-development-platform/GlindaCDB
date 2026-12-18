@@ -30,8 +30,7 @@ table are cross-linked, not repeated, and each keeps its own row:
 - **Newly proposed rows:** `rice_aromatic` (basmati/jasmine-type aromatic rices, a
   market class with its own trade rules; **now researched**, distinctiveness check
   passed 2026-12-18, see `rice-aromatic.md`) and `rice_pigmented` (red and black bran
-  rices; named from general knowledge and **not researched** this pass, flagged so it
-  is not overlooked). `rice_hybrid` (F1 hybrid seed; **now researched**, gate passed 2026-12-18, see `rice-hybrid.md`).
+  rices; **now researched**, gate passed 2026-12-18, see `rice-pigmented.md`). `rice_hybrid` (F1 hybrid seed; **now researched**, gate passed 2026-12-18, see `rice-hybrid.md`).
 
 ## Research findings
 
@@ -223,7 +222,7 @@ Religious block.
   chased.
 - **Eucharistic status** of rice not sourced.
 - **Domestication origin** (single versus multiple) remains disputed [2].
-- **Proposed row** `rice_pigmented` needs a decision (`rice_aromatic` is researched).
+- **Proposed rows** `rice_weedy`, `rice_njavara` and `rice_highland_cold` (from `rice-pigmented.md`) need a decision.
 
 ## Estimates and derivations
 

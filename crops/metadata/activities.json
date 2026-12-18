@@ -237,7 +237,8 @@
       "status": "accepted",
       "seenIn": [
         "rice_wild",
-        "rice_glutinous_black"
+        "rice_glutinous_black",
+        "rice_pigmented"
       ],
       "note": ""
     },
@@ -852,7 +853,8 @@
         "rice_sake",
         "rice_risotto",
         "rice_bomba",
-        "rice_glutinous_black"
+        "rice_glutinous_black",
+        "rice_pigmented"
       ],
       "note": "Surfaced by barley research (pot and pearl barley). No accepted id covers abrasive pearling/polishing of a whole kernel: dehull_grain pops the loose glumes off hulled wheats to free the kernel, mill_dry grinds to flour/meal, and trim_grade sorts/grades - none abrades hull+bran off a whole grain to whiten/round it. Will also apply to polished rice. Awaiting review."
     },
@@ -864,7 +866,8 @@
       "status": "proposed",
       "seenIn": [
         "rice",
-        "rice_indica"
+        "rice_indica",
+        "rice_pigmented"
       ],
       "note": "Surfaced by rice research (also seen in rice_indica, where parboiling covers a large share of South Asian rice). Parboiling is a three-stage hydrothermal treatment (soak at ~40-80 C, steam ~10-50 min, dry to 12-14%) done on the unmilled grain. No accepted id covers it: dry_produce only removes moisture, cook_preserve and detoxify_produce are different goals, and polish_grain/dehull_grain act afterwards. Awaiting review."
     },
@@ -945,7 +948,8 @@
       "description": "Walk the seed crop and remove off-type, volunteer and pollen-shedding plants before they cross or contaminate the seed lot.",
       "status": "proposed",
       "seenIn": [
-        "rice_hybrid"
+        "rice_hybrid",
+        "rice_pigmented"
       ],
       "note": "Seed-certification inspection covers volunteers, outcrosses and pollen shedders (rice-hybrid.md, Finding 2). Closest accepted id is inspect_crop (rejected: inspection records, it does not remove plants) and weed_plot (rejected: removes other species). Labour and timing not sourced."
     },
@@ -978,7 +982,8 @@
       "description": "Extract a natural pigment (e.g. anthocyanin from black-rice bran) from a plant tissue with a solvent or ultrasound, for use as a colourant or supplement.",
       "status": "proposed",
       "seenIn": [
-        "rice_glutinous_black"
+        "rice_glutinous_black",
+        "rice_pigmented"
       ],
       "note": "Black-rice bran is extracted for its anthocyanin (rice-glutinous-black.md, Uses). No accepted id covers a pigment extraction; closest rejected: extract_starch (starch, not pigment), extract_saponin (saponin), press_juice (no solvent step). Pairs with the proposed use-type dye_colorant."
     }

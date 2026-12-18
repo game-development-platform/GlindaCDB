@@ -2620,6 +2620,41 @@ no usable text through the page fetcher; the trial preprint was read from its PD
   - **Keywords:** black glutinous rice production area tonnes Thailand Yunnan Vietnam nep cam; ketan hitam varieties release.
   - **Needs:** Finding 6 (the 62% claim is one weak source) and the Cultivars line.
 
+### rice_pigmented (2026-12-18)
+
+- [ ] **`rice_pigmented--weedy-rice-legal-status`** (Online): whether weedy (red) rice is a listed noxious weed or quarantine
+  pest in Italy, the EU, Malaysia and the US, and the seed-lot tolerance.
+  - **Keywords:** weedy rice noxious weed list Italy EU seed certification tolerance red rice; Malaysia padi angin regulation.
+  - **Needs:** Finding 4 and the invasiveness line (no listing found).
+- [ ] **`rice_pigmented--red-bran-milling-curve`** (Library): pigment (proanthocyanidin) and mass retained by degree of milling for
+  red bran, hulling and semi-milling yields, head-rice fraction.
+  - **Keywords:** red rice proanthocyanidin degree of milling retention; red rice milling yield head rice; Bhutan red rice semi-milled.
+  - **Needs:** Finding 2, Estimate E7 and the Chains (the curve read is for black rice).
+- [ ] **`rice_pigmented--njavara-colour-yield`** (Online): Njavara kernel pericarp colour, yield per ha, and the rice per Navarakizhi treatment.
+  - **Keywords:** Njavara rice pericarp colour red; Njavara yield kg per hectare; Navarakizhi rice quantity.
+  - **Needs:** Finding 9 and whether `rice_njavara` belongs in this row.
+- [ ] **`rice_pigmented--bhutan-elevation-cultivars`** (Library): elevation range, cultivars and yields of Bhutan red rice, from the National Biodiversity Centre or the Department of Agriculture.
+  - **Keywords:** Bhutan red rice Bajo Maap Yusi Ray elevation yield; Bhutan rice cultivation altitude limit 2600 m.
+  - **Needs:** Finding 5 and E8 (four conflicting elevations) and `rice_highland_cold`.
+- [ ] **`rice_pigmented--area-and-production`** (Online): area, production and price of red and black rice by country, and a reconciliation with the 62% China claim.
+  - **Keywords:** black rice production by country 2023 tonnes; red rice area Sri Lanka Thailand Bhutan; FAOSTAT pigmented rice.
+  - **Needs:** Finding 11 and E2 (39% against 62%).
+- [ ] **`rice_pigmented--bran-on-storage`** (Library): rancidity and shelf life of whole-grain red, purple and black rice by storage temperature and humidity.
+  - **Keywords:** pigmented rice storage lipase free fatty acid shelf life; red bran lower rancidity than purple.
+  - **Needs:** Finding 3 and the Storage line (one snippet-level source).
+- [ ] **`rice_pigmented--arsenic-cadmium`** (Library): inorganic arsenic and cadmium in pigmented rice against white and brown, by cultivar.
+  - **Keywords:** pigmented rice inorganic arsenic cadmium black red rice bran.
+  - **Needs:** Hazards (single-sample, secondary findings only).
+- [ ] **`rice_pigmented--camargue-red-rice-igp`** (Online): whether red rice is inside the Riz de Camargue IGP, its area and yield, and its origin.
+  - **Keywords:** riz rouge de Camargue IGP cahier des charges surface rendement.
+  - **Needs:** Finding 5 and E4 (the figures are for all Camargue rice).
+- [ ] **`rice_pigmented--japan-red-rice-rites`** (Open): the shrine red-rice rites in Japan (which shrines, who plants, what is offered), including the Tsushima rite.
+  - **Keywords:** kodaimai akamai shrine offering rite Tsushima Tsutsu; 赤米 神事.
+  - **Needs:** the Religious block (rites named but not read).
+- [ ] **`rice_pigmented--pericarp-genotype-table`** (Library): which landraces carry *Rc*, *Rd* or *Kala4*, and F1 dominance for black pericarp.
+  - **Keywords:** Rc Rd Kala4 genotype pigmented rice cultivars F1 dominance black pericarp.
+  - **Needs:** Finding 1 and the Pollination line.
+
 ### Backlog from docs already committed
 
 - [ ] **`lychee--isenberg-2016`** (Online): Isenberg, Carter, Hayes and others,
