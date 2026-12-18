@@ -167,6 +167,9 @@ plain name with the cropID, doc and Finding.
   - `rice_wild` (`rice-wild.md`, Finding 7): wild-rice water depth is stage-specific (submerged, floating-leaf, aerial):
     **under 10 cm or over 110 cm** and fast level changes cut production, deep water **drowns or uproots** early plants,
     and K2 declines sooner in deep water than M1 or Johnson, so the threshold also varies by cultivar.
+  - `rice_floating` (`rice-floating.md`, Finding 2): deepwater rice is defined by **over 50 cm for a month or more**;
+    elongation is expressed at 90-100 cm in tank tests and falls slightly at 110-120 cm; seedling age (3-4 weeks) sets
+    the response; flood tolerance by cultivar runs 1.5-3.5 m (Habiganj Aman I-VIII).
 - **Possible home:** let "Weather response" hold a list of rules, each with stage, organ, threshold,
   duration and effect.
 
@@ -263,3 +266,28 @@ plain name with the cropID, doc and Finding.
     5 days from sowing to about 15 days before harvest; stress at panicle initiation lengthens time to maturity.
 - **Possible home:** a "Deficit tolerance by stage" line under "Water use" (threshold, measure, safe and
   costly stages, water saved, yield and revenue slopes).
+
+## 78 — Timing and survival set by an external flood pulse, not by the grower
+
+- **Status:** OPEN (logged 2026-12-17).
+- **What doesn't fit:** "Water regime" takes a depth or an irrigation need, and "Weather response" takes thresholds.
+  Neither records a crop **sown dry ahead of a flood it cannot control**, whose later growth, flowering and
+  harvest follow the **onset, rate of rise, peak and recession** of the water, with failure when the rise is too
+  fast or the flood too short.
+- **Seen in:**
+  - `rice_floating` (`rice-floating.md`, Findings 3, 4 and 6): broadcast on dry soil in March-May, the flood
+    triggers elongation, strong photoperiod sensitivity ties flowering to recession, and a sudden rise lodges the crop;
+    the Niger flood peak varies by year and upstream dams may cut it.
+- **Possible home:** a "Flood-pulse dependence" line beside "Water regime" (sowing against flood onset, safe
+  rate of rise, depth range, recession-linked harvest).
+
+## 79 — Plant body that changes form in response to the environment
+
+- **Status:** OPEN (logged 2026-12-17).
+- **What doesn't fit:** nothing records a trait where the **size or shape of the plant changes** by a
+  hormone-triggered response to its surroundings, and the change decides whether the crop survives.
+- **Seen in:**
+  - `rice_floating` (`rice-floating.md`, Finding 1): submergence builds ethylene, which switches on *SNORKEL1* and
+    *SNORKEL2* and drives gibberellin-led internode elongation; stems reach several metres; non-deepwater rice
+    stays short (and is submergence-tolerant instead, the opposite strategy).
+- **Possible home:** a "Plastic growth responses" line (trigger, response, size of change, cost).

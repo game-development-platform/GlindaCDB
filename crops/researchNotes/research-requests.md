@@ -46,6 +46,52 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### rice_floating (2026-12-17)
+
+First research of `rice-floating.md` (deepwater and floating rice culture), all sources read at search-snippet depth.
+Weak on yield, cultivar timing, harvest method, fish and the Thai and Niger calendars.
+
+- [ ] **`rice_floating--kende-1998`** (Library): Kende, van der Knaap and Cho, "Deepwater rice: a model plant to study
+  stem elongation," *Plant Physiology* 118(4): 1105-1110 (1998).
+  - **Where:** the journal, via a library or institutional access.
+  - **Needed for:** the elongation rate in cm per day and the internode mechanism (Finding 1).
+- [ ] **`rice_floating--dwivedi-irri`** (Online): Dwivedi and co-workers, the IRRI submergence-tank study on elongation
+  by water depth and seedling age (core.ac.uk record).
+  - **Where:** core.ac.uk full text (file not read past the snippet).
+  - **Needed for:** exact year, authors and depth-by-age results (Finding 2).
+- [ ] **`rice_floating--bhuiyan-2004`** (Library): Bhuiyan and colleagues, IRRI work on the flood-prone rice ecosystem
+  and deepwater area.
+  - **Where:** IRRI publications or a library.
+  - **Needed for:** a deepwater-only global area (Finding 5, Open questions).
+- [ ] **`rice_floating--bangladesh-survey-1988`** (Library): "Deepwater rice in selected districts of Bangladesh"
+  (1988), AGRIS record 6471d3a02a40512c710e745e.
+  - **Where:** a national agricultural library.
+  - **Needed for:** the full yield, cultivar and practice tables (Findings 5, 7).
+- [ ] **`rice_floating--jircas-landraces`** (Online): JIRCAS technical report tars11 (pp. 101-108) on Bangladeshi
+  deepwater landraces.
+  - **Where:** jircas.go.jp (PDF).
+  - **Needed for:** per-cultivar vegetative and photoperiod phase days (Finding 4).
+- [ ] **`rice_floating--molle-2021`** (Online): Molle and others, *Southeast Asian Studies* 10(1): 141-168 (2021), Chao
+  Phraya floodplain intensification.
+  - **Where:** jstage.jst.go.jp.
+  - **Needed for:** the Thai area, calendar and variety detail (Finding 7).
+- [ ] **`rice_floating--harvest-boat`** (Open): how floating rice is harvested from deep water, and the labour for it.
+  - **Keywords:** deepwater rice harvest boat canoe sickle labour days Bangladesh Thailand Niger.
+  - **Needs:** harvest method, person-days per hectare, and threshing and drying after a boat harvest.
+- [ ] **`rice_floating--seeding-rate`** (Open): broadcast seeding rate (kg/ha) and the dry-sowing calendar by country.
+  - **Keywords:** deepwater rice seed rate kg/ha broadcast dry seeding date Thailand Niger.
+  - **Needs:** a rate and sowing date range for Findings 3 and Agronomic data.
+- [ ] **`rice_floating--fish-and-aus`** (Open): fish yield and the aus companion crop in deepwater rice fields.
+  - **Keywords:** deepwater rice fish capture yield kg/ha floodplain aus mixed sowing.
+  - **Needs:** fish yield and what the aus companion adds (Finding 8).
+- [ ] **`rice_floating--mekong-yield`** (Online): the Rufford and IUCN project reports on floating rice in the Mekong
+  Delta.
+  - **Where:** media.rufford.org project reports; iucn.org news.
+  - **Needed for:** a t/ha yield and cultivar name for Long An and An Giang (Findings 5, 9).
+- [ ] **`rice_floating--ritual`** (Open): any ritual or festival use of deepwater or floating rice.
+  - **Keywords:** floating rice ritual Mekong Khmer Bangladesh harvest festival deepwater.
+  - **Needs:** tradition-by-tradition rules, if any.
+
 ### rice_wild (2026-12-17)
 
 First research of `rice-wild.md` (*Zizania* spp., mainly *Z. palustris*), a row under `rice.md` by common name only.

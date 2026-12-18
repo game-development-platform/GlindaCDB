@@ -119,6 +119,8 @@ section files under [`schema-exceptions/`](schema-exceptions/):
 | 75 | A reproductive barrier to a sibling species that sets how the crop is bred | OPEN | reproduction-and-propagation |
 | 76 | A product that exists only because the plant carries a fungal infection | OPEN | postharvest-and-products |
 | 77 | The same crop supplied from wild stands and from fields under different rules | OPEN | stand-harvest-and-labour |
+| 78 | Timing and survival set by an external flood pulse, not by the grower | OPEN | phenology-and-weather |
+| 79 | Plant body that changes form in response to the environment | OPEN | phenology-and-weather |
 
 ## Reviewed during the 2026-11-24 import and judged already covered
 

@@ -142,6 +142,9 @@ plain name with the cropID, doc and Finding.
     rows protect neighbouring fields; its nectar harms managed bees); lotus root (paddy runoff of
     nitrogen, phosphorus and organic load; heavy-metal uptake used for clean-up); American lotus (can
     take over a pond and harm fishing and boating).
+  - `rice_floating` (`rice-floating.md`, Finding 7): the habitat is shrinking, not the crop's harm: dams, dykes and
+    irrigation cut Bangladeshi deepwater area from 2.09 to 0.85 million ha and Thai area from 0.81 to 0.16 million ha
+    (1977-1998), putting thousands of landraces at risk.
 - **Possible home:** an "Environmental effects" line (services and harms).
 
 ## 60 — Crop that supports another farm enterprise
@@ -151,6 +154,8 @@ plain name with the cropID, doc and Finding.
   forage or hosts for another enterprise.
 - **Seen in (imported):** red and white clover (beekeepers place hives for clover honey); Indian jujube
   (host for lac insects; pruning is timed to inoculation).
+  - `rice_floating` (`rice-floating.md`, Finding 8): floating rice fields give fish and other aquatic species
+    breeding habitat in the flood season; aus rice is mixed in at sowing. Yields not sourced.
 - **Possible home:** a note under "Uses and processing".
 
 ## 61 — Hazards outside the toxin, allergen and ergot classes

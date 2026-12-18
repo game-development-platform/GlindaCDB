@@ -27,9 +27,9 @@ milling chain and the Asian-rice material live there and are not repeated.
   mentioned and **not proposed** as a row.
 - **Newly proposed row:** **`rice_floating`** (deepwater and floating rice culture, a water-regime row like
   `rice_upland`). African floating rice on the inland Niger delta is its best-documented case here (Finding 8),
-  but floating rice is also an Asian system, so it would cut across `rice_african` and `rice_indica`. Not
-  researched this pass; flagged so it is not overlooked.
-- **Cross-links:** `rice`, `rice_upland` (NERICA), `rice_japonica`, `rice_floating` (proposed).
+  but floating rice is also an Asian system, so it would cut across `rice_african` and `rice_indica`. Since
+  researched in `rice-floating.md` (2026-12-17).
+- **Cross-links:** `rice`, `rice_upland` (NERICA), `rice_japonica`, `rice_floating` (`rice-floating.md`).
 
 ## Research findings
 
