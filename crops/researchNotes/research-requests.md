@@ -155,6 +155,57 @@ production series and no per-step processing yield.
   - **Where:** the "Those Who Watch Over the Wild Rice" guidebook (Minnesota) and tribal natural-resource office publications.
   - **Needed for:** the Religious block rules.
 
+### rice_wild_water_bamboo (2026-12-17)
+
+First research of `rice-wild-water-bamboo.md` (*Zizania latifolia*, jiaobai), promoted from PROPOSED after the distinctiveness
+check passed. Strong on the plant-fungus complex, the two ecotypes and photoperiod gating, the postharvest deadline and the
+water-depth rules; every source was read at search-snippet depth only, and there is no per-100 g gall composition, no
+national yield series and no trimming yield.
+
+- [ ] **`rice_wild_water_bamboo--gall-composition`** (Open): fresh-gall composition per 100 g (moisture, protein, fibre, sugar,
+  vitamins, minerals), by cultivar and season.
+  - **Keywords:** jiaobai composition per 100 g; Zizania latifolia swollen culm moisture fibre protein; Chinese food composition table jiaobai.
+  - **Needs:** the Composition bullet, where only prose was found.
+- [ ] **`rice_wild_water_bamboo--foods-2023-galls`** (Online): *Foods* 13(1):30 (2023) paper on galls by cultivar and growing season.
+  - **Where:** mdpi.com/2304-8158/13/1/30.
+  - **Needed for:** composition, cultivar groups (spring and autumn) and the Cultivars bullet.
+- [ ] **`rice_wild_water_bamboo--wu-2023-review`** (Online): Wu et al. (2023) review of *Z. latifolia* phytochemistry and nutrition,
+  *Critical Reviews in Food Science and Nutrition*, doi 10.1080/10408398.2023.2186125.
+  - **Where:** tandfonline.com.
+  - **Needed for:** composition tables and medicinal claims.
+- [ ] **`rice_wild_water_bamboo--xie-2023-zizania-review`** (Online): Xie et al. (2023), *Frontiers in Plant Science*,
+  doi 10.3389/fpls.2023.1183739 (also requested under `rice_wild`).
+  - **Where:** frontiersin.org.
+  - **Needed for:** Findings 1, 2 and 7 at full-text depth.
+- [ ] **`rice_wild_water_bamboo--ecotypes-2019`** (Online): *Frontiers in Plant Science* 2019 (doi 10.3389/fpls.2019.01406), the ecotype paper.
+  - **Where:** frontiersin.org.
+  - **Needed for:** single- versus double-season differences and the second-harvest timing conflict.
+- [ ] **`rice_wild_water_bamboo--precooling-2024`** (Online): *Plants* 13(20):2856 (2024) and the pre-cooling study (DOAJ 8afba240).
+  - **Where:** mdpi.com/2223-7747/13/20/2856.
+  - **Needed for:** Finding 5 and the Storage bullet at full-text depth.
+- [ ] **`rice_wild_water_bamboo--taiwan-moa-harvest`** (Online): Taiwan Council of Agriculture jiaobai pages (black heart and harvest timing).
+  - **Where:** moa.gov.tw (ws.php?id=2447 and id=17870).
+  - **Needed for:** Finding 1 and the harvest deadline.
+- [ ] **`rice_wild_water_bamboo--yield-area-china`** (Library): Chinese agronomy literature on jiaobai yield per hectare by ecotype,
+  planting density and national or provincial area and production.
+  - **Where:** CNKI and provincial agricultural yearbooks; Zhejiang Agricultural Sciences 2024 issue 10, items 008 and 009 in full.
+  - **Needed for:** Finding 4 and the Yield bullet.
+- [ ] **`rice_wild_water_bamboo--stock-and-degeneration`** (Library): Chinese work on infected seedling stock and nursery practice,
+  including the paper on second-nursery seedlings of double-season jiaobai.
+  - **Where:** CNKI (search the title in the citation record).
+  - **Needed for:** the Propagation bullet and fungal or clonal degeneration.
+- [ ] **`rice_wild_water_bamboo--trimming-yield-labour`** (Open): trimmed-gall yield per cut shoot, harvest and trimming labour per mu.
+  - **Keywords:** jiaobai trimming yield sheath removal percent; jiaobai harvest labour days per mu.
+  - **Needs:** the Uses chain yield fraction and the Labor bullet.
+- [ ] **`rice_wild_water_bamboo--contaminants-residue`** (Open): heavy metals in pond-grown aquatic vegetables, and fungicide residue
+  rules for fenaminosulf on jiaobai.
+  - **Keywords:** jiaobai cadmium lead aquatic vegetable; fenaminosulf residue limit; Zizania latifolia fungicide withdrawal.
+  - **Needs:** the Hazards bullets.
+- [ ] **`rice_wild_water_bamboo--makomo-ritual`** (Library): Japanese folklore and shrine sources on makomo (Obon mats and horse figures,
+  Izumo and Komo shrine uses, the Akita river-floating custom).
+  - **Where:** Japanese folklore dictionaries and shrine publications.
+  - **Needed for:** the Religious block, now one commercial source.
+
 ### rice_african (2026-12-17)
 
 First research of `rice-african.md` (*Oryza glaberrima*), a child of `rice.md`. Strong on origin, the stress and

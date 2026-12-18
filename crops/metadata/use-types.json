@@ -30,7 +30,8 @@
         "rice_glutinous",
         "rice_upland",
         "rice_african",
-        "rice_wild"
+        "rice_wild",
+        "rice_wild_water_bamboo"
       ],
       "note": ""
     },
@@ -179,7 +180,8 @@
         "wheat_durum",
         "wheat_durum_spring",
         "rye",
-        "barley"
+        "barley",
+        "rice_wild_water_bamboo"
       ],
       "note": ""
     },
@@ -233,7 +235,8 @@
         "rice_glutinous",
         "rice_upland",
         "rice_african",
-        "rice_wild"
+        "rice_wild",
+        "rice_wild_water_bamboo"
       ],
       "note": ""
     },

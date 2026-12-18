@@ -311,5 +311,7 @@ plain name with the cropID, doc and Finding.
     by the smut *Ustilago esculenta*; uninfected male plants flower and give no gall, the **mycelium type** gives the
     white gall and the **teliospore type** a dark spore-filled one, and the gall is cut before sporulation (about
     120-170 days after planting, weak).
+  - `rice_wild_water_bamboo` (`rice-wild-water-bamboo.md`, Finding 1): the same gall in full; the fungus is carried in the perennial
+    rhizome, stock must carry it, thick-walled spores make "black heart" and end market value, and a fungicide can advance the gall.
 - **Possible home:** a "Required symbiont or infection" line under "Soil biology", with the infection type, how stock is
   kept infected, and the harvest deadline.

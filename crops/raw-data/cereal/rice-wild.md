@@ -24,17 +24,17 @@ wild-rice chain (knock, dry, parch, hull, winnow) is its own [8].
   (Finding 4). They share a genus and a name but almost nothing in the harvest, chain or ecology. Everything not
   marked "*latifolia*" below is *palustris*.
 - **Why not split now.** The skill says to flag, not gatekeep. **`rice_wild_water_bamboo`** (*Z. latifolia*, the
-  jiaobai gall vegetable) is proposed as its own row, and **`rice_wild_texas`** (*Z. texana*, an endangered
+  jiaobai gall vegetable) passed the distinctiveness check and is now its own researched row (`rice-wild-water-bamboo.md`), and **`rice_wild_texas`** (*Z. texana*, an endangered
   perennial) is **not proposed**: no cultivation or harvest use was found, so it is named and left out.
   **`rice_wild_southern`** (*Z. aquatica*) likewise has no food use found in this pass; it is noted, not proposed.
-  This doc covers *Z. palustris* in full and *Z. latifolia* at the depth a single-pass finding allows.
+  This doc covers *Z. palustris* in full; *Z. latifolia* is covered at pointer depth here and in full in `rice-wild-water-bamboo.md`.
 - **Wild-managed or farmed?** Both. Natural lake stands (a tribal and state-regulated harvest) and cultivated paddies
   supply the same grain; one extension source puts **60-90%** of the total supply from cultivated fields [5]. Because
   most of the supply is farmed, the doc is written as a crop. The lake-harvest rules are recorded here (Hazards and
   Uses) and **no separate wild-managed note is opened**. If the wild-managed template (issue #2) later wants the lake
   harvest on its own, this doc's Findings 1, 3 and 7 are the material.
 - **Cross-links:** `rice` (umbrella), `rice_african` and `rice_upland` (for the *Oryza* contrast),
-  `rice_wild_water_bamboo` (proposed).
+  `rice_wild_water_bamboo` (researched, `rice-wild-water-bamboo.md`).
 
 ## Research findings
 

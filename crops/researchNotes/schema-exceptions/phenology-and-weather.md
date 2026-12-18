@@ -170,6 +170,8 @@ plain name with the cropID, doc and Finding.
   - `rice_floating` (`rice-floating.md`, Finding 2): deepwater rice is defined by **over 50 cm for a month or more**;
     elongation is expressed at 90-100 cm in tank tests and falls slightly at 110-120 cm; seedling age (3-4 weeks) sets
     the response; flood tolerance by cultivar runs 1.5-3.5 m (Habiganj Aman I-VIII).
+  - `rice_wild_water_bamboo` (`rice-wild-water-bamboo.md`, Finding 6): jiaobai paddy depth is staged (3-5 cm early tillering,
+    10-15 cm late tillering, 15-20 cm while the gall forms), and growth falls above about 50 cm.
 - **Possible home:** let "Weather response" hold a list of rules, each with stage, organ, threshold,
   duration and effect.
 

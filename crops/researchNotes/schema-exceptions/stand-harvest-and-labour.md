@@ -316,3 +316,14 @@ plain name with the cropID, doc and Finding.
     paddies (about 1,000 lb/acre with nonshattering cultivars) both supply wild rice, and one source puts 60-90% of supply
     from cultivated fields, with Canada largely lake-harvested.
 - **Possible home:** a "Supply systems" line under "Harvest pattern" (each system, its yield, its rules and its share).
+
+## 80 — Two ecotypes of one crop that differ in number of harvests per planting and in season
+
+- **Status:** OPEN (logged 2026-12-17).
+- **What doesn't fit:** "Harvest pattern" takes one pattern per crop. Here one species has a **single-season** type (one
+  autumn harvest, strict short-day, taller, lower yield) and a **double-season** type (autumn and spring-or-summer harvests,
+  light-insensitive), and the second harvest lets one planting share a field with a following rice crop.
+- **Seen in:**
+  - `rice_wild_water_bamboo` (`rice-wild-water-bamboo.md`, Findings 2 and 3): jiaobai ecotypes; a Tongxiang trial planted
+    double-season stock in November, cut in May-June and followed it with late rice planted in July.
+- **Possible home:** an "Ecotype / harvest-count" line beside "Harvest pattern" (ecotype, harvests per cycle, season, rotation partner).
