@@ -23,7 +23,7 @@ No sanitized cereal crop files exist yet in this repository's `cereal/` subdirec
 | rice_wild | *Zizania palustris* (grain); *Zizania* spp. | rice-wild.md | `rice`, `rice_african`, `rice_upland`, `rice_wild_water_bamboo` | 2026-12-17 | RESEARCHED |
 | rice_wild_water_bamboo | *Zizania latifolia* (jiaobai, gall vegetable) | rice-wild-water-bamboo.md | `rice_wild`, `rice`, `rice_wild_water_bamboo_single_season`, `rice_wild_water_bamboo_double_season` | 2026-12-17 | RESEARCHED |
 | rice_wild_water_bamboo_single_season | *Zizania latifolia* (single-season, strict short-day ecotype) | rice-wild-water-bamboo-single-season.md | `rice_wild_water_bamboo`, `rice_wild_water_bamboo_double_season` | 2026-12-18 | RESEARCHED |
-| rice_wild_water_bamboo_double_season | *Zizania latifolia* (double-season, light-insensitive ecotype, rice rotation) |  | `rice_wild_water_bamboo`, `rice_wild_water_bamboo_single_season` |  | PROPOSED |
+| rice_wild_water_bamboo_double_season | *Zizania latifolia* (double-season, light-insensitive ecotype, rice rotation) | rice-wild-water-bamboo-double-season.md | `rice_wild_water_bamboo`, `rice_wild_water_bamboo_single_season` | 2026-12-18 | RESEARCHED |
 | rice_aromatic | *Oryza sativa* (basmati/jasmine types) |  | `rice`, `rice_indica` |  | PROPOSED |
 | rice_aus | *Oryza sativa* (aus group) |  | `rice`, `rice_indica` |  | PROPOSED |
 | rice_hybrid | *Oryza sativa* (F1 hybrid rice) |  | `rice`, `rice_indica` |  | PROPOSED |

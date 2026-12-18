@@ -225,6 +225,30 @@ stay under `rice_wild_water_bamboo`.
   - **Keywords:** single-season double-season jiaobai yield comparison same site; 单季 双季 茭白 产量 比较.
   - **Needs:** Finding 2's like-for-like yield comparison, which now mixes cultivars and provinces.
 
+### rice_wild_water_bamboo_double_season (2026-12-18)
+
+First research of `rice-wild-water-bamboo-double-season.md`, promoted from PROPOSED after the distinctiveness check passed. Species-level gaps
+stay under `rice_wild_water_bamboo`; the same-site ecotype yield trial is filed under `rice_wild_water_bamboo_single_season`.
+
+- [ ] **`rice_wild_water_bamboo_double_season--zhejiao7-yujiao4`** (Online): the two cultivar papers behind the autumn and summer yields, gall temperature and per-gall weights.
+  - **Where:** aminer.org records 5c755d74f56def9798a9730e ('Zhejiao 7' breeding) and 604b440b6f90b7f6caf8e851 ('Yujiao 4' characteristics and cultivation points); full text via CNKI.
+  - **Needed for:** Yield, Cultivars, Weather response, and whether the per-mu yields are shelled or net (the trimming-yield figure).
+- [ ] **`rice_wild_water_bamboo_double_season--tongxiang-jiao-rice`** (Online): *Zhejiang Agricultural Sciences* 2024, 65(10), item 009, "Jiao-rice two crops a year, first trial".
+  - **Where:** zjnykx.cn or CNKI (record 010zjnykx202410009).
+  - **Needed for:** whether an autumn crop is taken in the rotation, planting density, and the three cultivars' yields.
+- [ ] **`rice_wild_water_bamboo_double_season--second-nursery`** (Online): *Yangtze Vegetables* 2020, "Second-round seed-nursery technique for gall-carrying seedlings of double-season jiaobai".
+  - **Where:** CNKI or aminer.org record 604b46836f90b7f6ca0dcd40.
+  - **Needed for:** Propagation, stock degeneration rates and the nursery steps.
+- [ ] **`rice_wild_water_bamboo_double_season--longjiao2-selection`** (Library): the selection record and cultivation notes for 'Longjiao 2'.
+  - **Where:** Chinese horticultural journals (CNKI); check the title against the citation.
+  - **Needed for:** the Cultivars bullet for the most widely grown line.
+- [ ] **`rice_wild_water_bamboo_double_season--overwintering-autumn-cut`** (Open): frost loss of clumps, cut-back date, winter cover, and what a heavy autumn cut costs the summer crop.
+  - **Keywords:** 双季茭白 越冬 冻害 割茬 秋茭 夏茭 产量 影响; double-season jiaobai overwintering clump autumn cut summer yield.
+  - **Needs:** the Harvest stages trade-off and the Weather response (frost) bullet, now only protection measures at snippet depth.
+- [ ] **`rice_wild_water_bamboo_double_season--regional-yield-series`** (Open): provincial area, output and average yield of double-season jiaobai, to set against the cultivar records.
+  - **Keywords:** 双季茭白 面积 产量 统计 黄岩 桐乡 缙云; Huangyan double-season jiaobai area output.
+  - **Needs:** Finding 3's gap between a regional floor of about 1,500 kg per mu and cultivar records of about 4,000 kg per mu.
+
 ### rice_african (2026-12-17)
 
 First research of `rice-african.md` (*Oryza glaberrima*), a child of `rice.md`. Strong on origin, the stress and

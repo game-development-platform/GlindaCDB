@@ -328,4 +328,6 @@ plain name with the cropID, doc and Finding.
     double-season stock in November, cut in May-June and followed it with late rice planted in July.
   - `rice_wild_water_bamboo_single_season` (`rice-wild-water-bamboo-single-season.md`, Findings 1-3): the single-season side in full; one autumn cut,
     1,600 kg/mu against a double-season year of about 4,030-4,090 kg/mu.
+  - `rice_wild_water_bamboo_double_season` (`rice-wild-water-bamboo-double-season.md`, Findings 1, 2, 4 and 7): two calendars under one ecotype (spring planting with an autumn and a summer cut;
+    24 November planting with one May-June cut and a late rice); the summer cut is about twice the autumn cut (1,325-1,368 + 2,704-2,719 kg/mu).
 - **Possible home:** an "Ecotype / harvest-count" line beside "Harvest pattern" (ecotype, harvests per cycle, season, rotation partner).

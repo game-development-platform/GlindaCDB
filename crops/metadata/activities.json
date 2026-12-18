@@ -60,7 +60,8 @@
       "status": "accepted",
       "seenIn": [
         "rice_wild_water_bamboo",
-        "rice_wild_water_bamboo_single_season"
+        "rice_wild_water_bamboo_single_season",
+        "rice_wild_water_bamboo_double_season"
       ],
       "note": ""
     },
@@ -184,7 +185,8 @@
         "wheat_durum",
         "wheat_durum_spring",
         "rice_wild_water_bamboo",
-        "rice_wild_water_bamboo_single_season"
+        "rice_wild_water_bamboo_single_season",
+        "rice_wild_water_bamboo_double_season"
       ],
       "note": ""
     },
@@ -279,7 +281,8 @@
         "barley",
         "rice_wild",
         "rice_wild_water_bamboo",
-        "rice_wild_water_bamboo_single_season"
+        "rice_wild_water_bamboo_single_season",
+        "rice_wild_water_bamboo_double_season"
       ],
       "note": ""
     },
@@ -380,7 +383,8 @@
         "rye",
         "barley",
         "rice_wild_water_bamboo",
-        "rice_wild_water_bamboo_single_season"
+        "rice_wild_water_bamboo_single_season",
+        "rice_wild_water_bamboo_double_season"
       ],
       "note": ""
     },

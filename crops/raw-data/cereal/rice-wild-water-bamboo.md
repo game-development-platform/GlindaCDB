@@ -36,12 +36,29 @@ It is listed under the **`rice`** umbrella and beside `rice_wild` only because o
   (Finding 1). The crop is therefore a pairing of two organisms, and "variety" means a plant line **plus** its fungal
   strain [1][2].
 - **Two ecotypes, one species.** A **single-season** ecotype (one autumn harvest) and a **double-season** ecotype (an
-  autumn and a spring-or-summer harvest) are described [2]. They are **proposed as their own rows**,
-  **`rice_wild_water_bamboo_single_season`** and **`rice_wild_water_bamboo_double_season`**, both `PROPOSED`. They are the
+  autumn and a spring-or-summer harvest) are described [2]. They are **their own rows**,
+  **`rice_wild_water_bamboo_single_season`** and **`rice_wild_water_bamboo_double_season`**, both now researched. They are the
   same species, organ and use, but differ in range (the double-season group is tied to the Yangtze basin), farming system
   (the double-season crop overwinters as a rhizome and fits a rice rotation), harvest (one autumn window against autumn plus
   spring or summer) and photoperiod (strict short-day against light-insensitive) [2][5]. The single-season gate check **passed** on 2026-12-18 and the row is now researched in
-  `rice-wild-water-bamboo-single-season.md`; the double-season gate check is still pending. This doc covers both at species depth.
+  `rice-wild-water-bamboo-single-season.md`.
+- **Double-season distinctiveness check (gate): PASSED (2026-12-18).** Compared with `rice_wild_water_bamboo_single_season`
+  and the species parent:
+  - **Taxonomy:** same species and same fungal partner; the weakest criterion, and it does not separate the rows alone. The
+    double-season type is thought to have been bred from a single-season one [2].
+  - **Range:** endemic to the Yangtze basin, narrower than the single-season type [2].
+  - **Farming system:** overwinters as a rhizome stock, is kept going by a second nursery of "gall-carrying" seedlings, and
+    fits a rice rotation (cut in May-June, late rice planted in July) [5]. Stock re-selection matters because the fungal load
+    makes the crop's type drift more often than most clonal crops (a 2020 Zhejiang paper, abstract depth).
+  - **Harvest:** two windows a year (autumn, then late spring or summer) against one [2][5]. Cultivar records give about
+    1,325-1,368 kg per mu in autumn and about 2,704-2,719 kg per mu in the following spring, so the second cut is the larger one
+    and the year is about 2.5 times the single-season crop (see the single-season doc, Finding 2) [5].
+  - **Photoperiod:** the gall is light-insensitive, against strict short-day in the single-season type; the 'Zhejiao 7' record gives a
+    gall-forming temperature of about 18-28 °C, so temperature, not day length, probably sets the calendar (inference; the weight of
+    the two factors is unresolved for the species) [2][3].
+  - **Use:** identical (vegetable gall). The gate passes on range, farming system, harvest, photoperiod and yield, with a weak
+    taxonomic basis. Evidence is Chinese extension and breeding records read at abstract depth. The row was then researched in full in
+    `rice-wild-water-bamboo-double-season.md` (same date). This doc covers both at species depth.
 - **Relatives considered and not covered:**
   - `rice_wild` (*Z. palustris*): the grain species, its own row.
   - *Z. aquatica* and *Z. texana*: no food use found; named in `rice-wild.md`, not proposed.
@@ -49,7 +66,7 @@ It is listed under the **`rice`** umbrella and beside `rice_wild` only because o
     second, historical product of the same species; see Finding 7. Not a separate row.
   - **Water-bamboo leaves for mats and fodder:** a use of this crop, not a separate row.
 - **Cross-links:** `rice_wild` (grain sibling, same genus), `rice` (umbrella), `rice_wild_water_bamboo_single_season` (researched) and
-  `rice_wild_water_bamboo_double_season` (proposed).
+  `rice_wild_water_bamboo_double_season` (researched).
 
 ## Research findings
 
@@ -216,7 +233,7 @@ fungicide helps a fungus-dependent crop is not settled in the sources read.
 - **Stock and clonal degeneration**, infection type and how nurseries keep the fungus in stock. Request filed.
 - **Trimming yield fraction** (gall per shoot, trimmed output) and labour. Request filed.
 - **Temperature versus day length** as the controlling factor (Finding 2): the source calls it unresolved.
-- **Ecotype rows:** `rice_wild_water_bamboo_single_season` and `_double_season` are `PROPOSED`; the single-season gate passed (2026-12-18); the double-season gate and a same-site yield comparison are pending.
+- **Ecotype rows:** `rice_wild_water_bamboo_single_season` and `_double_season` are researched (both gates passed 2026-12-18); a same-site yield comparison is pending.
 - **Contaminants and fungicide residue** in the crop.
 - **Identified, not yet read:** the 2023 *Foods* paper on galls by cultivar and season (13(1):30); the 2023 *Critical Reviews in
   Food Science and Nutrition* review of *Z. latifolia*; Xie et al. 2023 *Front. Plant Sci.* (review); the 2019 *Front. Plant

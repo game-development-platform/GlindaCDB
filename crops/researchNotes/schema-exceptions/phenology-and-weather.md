@@ -172,6 +172,8 @@ plain name with the cropID, doc and Finding.
     the response; flood tolerance by cultivar runs 1.5-3.5 m (Habiganj Aman I-VIII).
   - `rice_wild_water_bamboo` (`rice-wild-water-bamboo.md`, Finding 6): jiaobai paddy depth is staged (3-5 cm early tillering,
     10-15 cm late tillering, 15-20 cm while the gall forms), and growth falls above about 50 cm.
+  - `rice_wild_water_bamboo_double_season` (`rice-wild-water-bamboo-double-season.md`, Finding 6): the depth sequence differs by crop in one year, deep-shallow-deep-shallow
+    for the autumn crop and shallow-shallow-deep-shallow for the summer crop.
 - **Possible home:** let "Weather response" hold a list of rules, each with stage, organ, threshold,
   duration and effect.
 
