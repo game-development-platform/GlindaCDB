@@ -31,7 +31,8 @@
         "rice_upland",
         "rice_african",
         "rice_wild",
-        "rice_wild_water_bamboo"
+        "rice_wild_water_bamboo",
+        "rice_wild_water_bamboo_single_season"
       ],
       "note": ""
     },
@@ -181,7 +182,8 @@
         "wheat_durum_spring",
         "rye",
         "barley",
-        "rice_wild_water_bamboo"
+        "rice_wild_water_bamboo",
+        "rice_wild_water_bamboo_single_season"
       ],
       "note": ""
     },
@@ -236,7 +238,8 @@
         "rice_upland",
         "rice_african",
         "rice_wild",
-        "rice_wild_water_bamboo"
+        "rice_wild_water_bamboo",
+        "rice_wild_water_bamboo_single_season"
       ],
       "note": ""
     },

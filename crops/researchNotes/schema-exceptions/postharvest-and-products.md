@@ -313,5 +313,6 @@ plain name with the cropID, doc and Finding.
     120-170 days after planting, weak).
   - `rice_wild_water_bamboo` (`rice-wild-water-bamboo.md`, Finding 1): the same gall in full; the fungus is carried in the perennial
     rhizome, stock must carry it, thick-walled spores make "black heart" and end market value, and a fungicide can advance the gall.
+  - `rice_wild_water_bamboo_single_season` (`rice-wild-water-bamboo-single-season.md`, Hazards): inherits the gall and its black-heart deadline; the autumn window is the only cut.
 - **Possible home:** a "Required symbiont or infection" line under "Soil biology", with the infection type, how stock is
   kept infected, and the harvest deadline.

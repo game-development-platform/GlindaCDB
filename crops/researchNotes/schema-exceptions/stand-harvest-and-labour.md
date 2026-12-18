@@ -326,4 +326,6 @@ plain name with the cropID, doc and Finding.
 - **Seen in:**
   - `rice_wild_water_bamboo` (`rice-wild-water-bamboo.md`, Findings 2 and 3): jiaobai ecotypes; a Tongxiang trial planted
     double-season stock in November, cut in May-June and followed it with late rice planted in July.
+  - `rice_wild_water_bamboo_single_season` (`rice-wild-water-bamboo-single-season.md`, Findings 1-3): the single-season side in full; one autumn cut,
+    1,600 kg/mu against a double-season year of about 4,030-4,090 kg/mu.
 - **Possible home:** an "Ecotype / harvest-count" line beside "Harvest pattern" (ecotype, harvests per cycle, season, rotation partner).

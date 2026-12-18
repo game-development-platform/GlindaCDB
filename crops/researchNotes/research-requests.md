@@ -206,6 +206,25 @@ national yield series and no trimming yield.
   - **Where:** Japanese folklore dictionaries and shrine publications.
   - **Needed for:** the Religious block, now one commercial source.
 
+### rice_wild_water_bamboo_single_season (2026-12-18)
+
+First research of `rice-wild-water-bamboo-single-season.md`, promoted from PROPOSED after the distinctiveness check passed. Species-level gaps
+stay under `rice_wild_water_bamboo`.
+
+- [ ] **`rice_wild_water_bamboo_single_season--ecotype-refs`** (Library): Ke (2008) and Guo et al. (2007), the ecotype references cited by the 2019
+  *Frontiers in Plant Science* paper (doi 10.3389/fpls.2019.01406).
+  - **Where:** the reference list of that paper (frontiersin.org); full citations to be taken from it.
+  - **Needed for:** height, rhizome count, range and yield differences between the two ecotypes.
+- [ ] **`rice_wild_water_bamboo_single_season--zhenong7-yuyao`** (Online): Yuyao single-season comparison, *Zhejiang Agricultural Sciences* 2024, issue 10, item 008.
+  - **Where:** zjnykx.cn or CNKI (record 010zjnykx202410008).
+  - **Needed for:** absolute yields and dates for the Cultivars and Yield bullets.
+- [ ] **`rice_wild_water_bamboo_single_season--ny-t-2723`** (Library): NY/T 2723, *Jiaobai production technical rules* (China agricultural industry standard).
+  - **Where:** Chinese standards libraries.
+  - **Needed for:** plain-paddy spacing, fertilizer and water for the single-season crop.
+- [ ] **`rice_wild_water_bamboo_single_season--same-site-trial`** (Open): same-site yield trial of single- and double-season jiaobai.
+  - **Keywords:** single-season double-season jiaobai yield comparison same site; 单季 双季 茭白 产量 比较.
+  - **Needs:** Finding 2's like-for-like yield comparison, which now mixes cultivars and provinces.
+
 ### rice_african (2026-12-17)
 
 First research of `rice-african.md` (*Oryza glaberrima*), a child of `rice.md`. Strong on origin, the stress and

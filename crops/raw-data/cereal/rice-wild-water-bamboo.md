@@ -40,15 +40,15 @@ It is listed under the **`rice`** umbrella and beside `rice_wild` only because o
   **`rice_wild_water_bamboo_single_season`** and **`rice_wild_water_bamboo_double_season`**, both `PROPOSED`. They are the
   same species, organ and use, but differ in range (the double-season group is tied to the Yangtze basin), farming system
   (the double-season crop overwinters as a rhizome and fits a rice rotation), harvest (one autumn window against autumn plus
-  spring or summer) and photoperiod (strict short-day against light-insensitive) [2][5]. The gate check is left for their
-  promotion, and the evidence so far is thin. This doc covers both at species depth.
+  spring or summer) and photoperiod (strict short-day against light-insensitive) [2][5]. The single-season gate check **passed** on 2026-12-18 and the row is now researched in
+  `rice-wild-water-bamboo-single-season.md`; the double-season gate check is still pending. This doc covers both at species depth.
 - **Relatives considered and not covered:**
   - `rice_wild` (*Z. palustris*): the grain species, its own row.
   - *Z. aquatica* and *Z. texana*: no food use found; named in `rice-wild.md`, not proposed.
   - **Ancient *Zizania* grain** (the *gumi* of Chinese history): uninfected plants can flower and seed, so grain is a
     second, historical product of the same species; see Finding 7. Not a separate row.
   - **Water-bamboo leaves for mats and fodder:** a use of this crop, not a separate row.
-- **Cross-links:** `rice_wild` (grain sibling, same genus), `rice` (umbrella), `rice_wild_water_bamboo_single_season` and
+- **Cross-links:** `rice_wild` (grain sibling, same genus), `rice` (umbrella), `rice_wild_water_bamboo_single_season` (researched) and
   `rice_wild_water_bamboo_double_season` (proposed).
 
 ## Research findings
@@ -216,7 +216,7 @@ fungicide helps a fungus-dependent crop is not settled in the sources read.
 - **Stock and clonal degeneration**, infection type and how nurseries keep the fungus in stock. Request filed.
 - **Trimming yield fraction** (gall per shoot, trimmed output) and labour. Request filed.
 - **Temperature versus day length** as the controlling factor (Finding 2): the source calls it unresolved.
-- **Ecotype rows:** `rice_wild_water_bamboo_single_season` and `_double_season` are `PROPOSED`; their gate check and a cleaner sourcing of the two ecotypes' differences are pending.
+- **Ecotype rows:** `rice_wild_water_bamboo_single_season` and `_double_season` are `PROPOSED`; the single-season gate passed (2026-12-18); the double-season gate and a same-site yield comparison are pending.
 - **Contaminants and fungicide residue** in the crop.
 - **Identified, not yet read:** the 2023 *Foods* paper on galls by cultivar and season (13(1):30); the 2023 *Critical Reviews in
   Food Science and Nutrition* review of *Z. latifolia*; Xie et al. 2023 *Front. Plant Sci.* (review); the 2019 *Front. Plant

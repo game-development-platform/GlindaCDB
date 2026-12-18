@@ -59,7 +59,8 @@
       "description": "Plant vegetative propagules: sets, tubers, cuttings, crowns or rooted plants.",
       "status": "accepted",
       "seenIn": [
-        "rice_wild_water_bamboo"
+        "rice_wild_water_bamboo",
+        "rice_wild_water_bamboo_single_season"
       ],
       "note": ""
     },
@@ -182,7 +183,8 @@
         "wheat_bread",
         "wheat_durum",
         "wheat_durum_spring",
-        "rice_wild_water_bamboo"
+        "rice_wild_water_bamboo",
+        "rice_wild_water_bamboo_single_season"
       ],
       "note": ""
     },
@@ -276,7 +278,8 @@
         "rye",
         "barley",
         "rice_wild",
-        "rice_wild_water_bamboo"
+        "rice_wild_water_bamboo",
+        "rice_wild_water_bamboo_single_season"
       ],
       "note": ""
     },
@@ -376,7 +379,8 @@
         "triticale",
         "rye",
         "barley",
-        "rice_wild_water_bamboo"
+        "rice_wild_water_bamboo",
+        "rice_wild_water_bamboo_single_season"
       ],
       "note": ""
     },
