@@ -2517,6 +2517,71 @@ yield, amylose, subgroup placement, ageing and the mass balance were not reached
   - **Keywords:** resa alla lavorazione riso risone Carnaroli; Italian rice mill by-products bran broken.
   - **Needs:** Finding 5 and the Chain have only an EU benchmark.
 
+### rice_bomba (2026-12-18)
+
+First research of `rice-bomba.md` (Spanish pearled white-core paella rice), promoted from `PROPOSED` after the distinctiveness
+gate passed. Strong on the blast and yield penalty (a 2019-2020 Ebro Delta trial preprint and the 2024 national farm-network
+report), the Calasparra dossier and the Valencia DO table. The Calasparra dossier is an old scanned registration document, the
+tables of the 2023 *Agronomy* paper were images, and two pages (the EU-rules news item and the Research Square page) gave
+no usable text through the page fetcher; the trial preprint was read from its PDF.
+
+- [ ] **`rice_bomba--serrat-2024-supplement`** (Online): Serrat, Manikan, Palma-Guillen, Perez-Mendez, Nadal and Nogues, "Rice
+  cultivars and non-synthetic phytosanitaries screening for rice blast control in Ebro Delta", Research Square preprint
+  (2024), DOI 10.21203/rs.3.rs-4862110/v1, supplementary tables 1-4 (blast incidence, severity and failed panicles by
+  cultivar and treatment), or the peer-reviewed version if one exists.
+  - **Where:** https://www.researchsquare.com/article/rs-4862110/v1 (the article page shows only a title to scripts; the PDF
+    was readable but its supplementary material is not in it).
+  - **Needed for:** Finding 3 and Hazards (per-treatment values; cultivar heights and heading dates if tabulated).
+- [ ] **`rice_bomba--serrat-2023-tables`** (Online): Serrat, Moysset, Ferreres and Nogues, "Dissecting Rice Pearl Character, an
+  Important Added Value in High-Quality Temperate Mediterranean Japonica Cultivars", *Agronomy* 13(1):151 (2023).
+  - **Where:** https://www.mdpi.com/2073-4395/13/1/151/pdf (the tables and figures are images in the HTML page).
+  - **Needed for:** verified grain dimensions, pearl percentages, the amylose values of Figure 4 and the storage-protein
+    table (Findings 1 and 2; those numbers are currently unverified).
+- [ ] **`rice_bomba--eu-fungicide-rules`** (Online): the news item "Spain's paella rice could 'disappear', say farmers angry at EU
+  rules" and the underlying EU decision on the rice fungicide named in it.
+  - **Where:** the marketscreener.com copy (page returned no text) or the original wire-service story; the EU pesticide
+    database for the active-substance decision.
+  - **Needed for:** Hazards (blast control) and the legal-limit line; the doc currently has only a 2022 secondary quote.
+- [ ] **`rice_bomba--calasparra-specification`** (Online): the current Calasparra DO specification or EU single document
+  (Bomba and Balilla x Sollana, with area, yield limit, seed rules and the grain values).
+  - **Where:** the Calasparra Consejo Regulador website and the EU geographical-indications register (eAmbrosia).
+  - **Needed for:** Findings 5 and 6; the dossier read is an old scanned registration document, and the 49% milling figure
+    has not been re-checked.
+- [ ] **`rice_bomba--valencia-and-delta-specifications`** (Online): the specifications and quality tables of the Arroz de Valencia
+  and Arroz del Delta del Ebro DOs.
+  - **Where:** the two Consejos Reguladores and the eAmbrosia register.
+  - **Needed for:** the Bomba milling and grain table (read only through a directory page) and the Delta's Bomba rules.
+- [ ] **`rice_bomba--carreres-1986-pineiro-2000`** (Library): Carreres and co-authors (1986) and Pineiro and co-authors (2000) on
+  the blast susceptibility of Spanish rice cultivars, as cited by the 2024 trial.
+  - **Where:** full citations are in the reference list of the 2024 preprint; Spanish agricultural-research periodicals.
+  - **Needed for:** whether the Bomba blast ranking is a long-standing result and by how much.
+- [ ] **`rice_bomba--franquet-origin`** (Library): Franquet i Bernis (2004), the Catalan work cited by the Spanish encyclopedia for
+  Bomba's Indian origin; and rice-station (Sueca) records on Bomba selection.
+  - **Where:** the Catalan rice-growing monograph cited in the Spanish Wikipedia article "Arroz bomba"; Estacion Arrocera de Sueca
+    bulletins.
+  - **Needed for:** Finding 7 (origin; the 1913 and 1929 dates are unverified blog claims).
+- [ ] **`rice_bomba--plant-traits`** (Open): height, lodging score, tillering and days to heading and maturity of Bomba against
+  Montsianell, J. Sendra and Guara.
+  - **Keywords:** arroz Bomba altura planta encamado macollamiento espigado dias; Montsianell J. Sendra ensayo varietal Delta
+    del Ebro; IRTA Amposta cultivar trial.
+  - **Needs:** the Days-to-bearing, Weather response and Hazards (lodging) lines, now resting on a lifestyle article.
+- [ ] **`rice_bomba--area-and-yield-series`** (Open): planted area of Bomba by district (Albufera, Ebro Delta, Calasparra, Pals) and
+  yield by season.
+  - **Keywords:** superficie arroz Bomba hectareas campana; rendimiento arroz Bomba Albufera kg/ha; Camara Arrossera del Montsia.
+  - **Needs:** Findings 4 and 6; the only yield figures are one model farm, one trial and one monitoring sample.
+- [ ] **`rice_bomba--amylose-and-absorption`** (Open): Bomba amylose and measured water-to-rice ratio, on one method.
+  - **Keywords:** Bomba rice amylose content apparent; arroz Bomba absorcion agua relacion cocción; Spanish rice varieties
+    physicochemical.
+  - **Needs:** Finding 2; 24.9% against "about a third" for amylose, and a ratio that is attached to another variety.
+- [ ] **`rice_bomba--milling-mass-balance`** (Open): husk, bran, broken-grain and head-rice fractions from paddy for Bomba, and the
+  spoilage limits for paddy, milled and cooked rice.
+  - **Keywords:** rendimiento molinero arroz Bomba enteros partidos; Bomba rice milling yield head rice.
+  - **Needs:** Finding 5 and the Chain; two totals (72.1% and 49%) disagree.
+- [ ] **`rice_bomba--seed-system`** (Open): how Bomba seed is multiplied and certified, given that it is a free-licence traditional
+  cultivar, and whether it is true to type.
+  - **Keywords:** semilla arroz Bomba certificada pureza varietal; cooperativa productores semillas arroz.
+  - **Needs:** Propagation and Finding 7.
+
 ### Backlog from docs already committed
 
 - [ ] **`lychee--isenberg-2016`** (Online): Isenberg, Carter, Hayes and others,

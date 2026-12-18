@@ -345,3 +345,15 @@ plain name with the cropID, doc and Finding.
     aus **season**, while the doc covers the aus **group**; a 500-landrace study found group II holds some boro-ecotype rice.
 - **Possible home:** a "Name scope" line stating whether a name means a lineage, a season, a use or a mix, and which figures follow which.
 
+## 85 — A cultivar kept in production by a price premium that offsets a large yield penalty
+
+- **Status:** OPEN (logged 2026-12-18).
+- **What doesn't fit:** the template has a "Yield" line and a "Cultivars" line but no place to say that a cultivar's low yield is
+  deliberately accepted because its product sells at a multiple of the standard price, or to compare gross income per hectare. The
+  premium, not the agronomy, is what keeps the cultivar in the field; when the premium or the protected name goes, the cultivar goes.
+- **Seen in:**
+  - `rice_bomba` (`rice-bomba.md`, Finding 4 and Estimates): about 3 t/ha against about 7.5 t/ha for other Spanish japonica, sold at about
+    1,790 EUR/t against about 610 EUR/t (2.9 times the price), giving about 5,370 against about 4,575 EUR/ha gross at similar production
+    cost; a consumer-press source says growers nearly abandoned it when cooperatives paid by weight.
+- **Possible home:** a "Yield against price" note under "Yield" (yield ratio, price ratio and gross income per hectare against the
+  standard cultivar of the same crop).

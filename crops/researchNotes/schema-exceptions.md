@@ -126,6 +126,7 @@ section files under [`schema-exceptions/`](schema-exceptions/):
 | 82 | Crop kept mainly as a donor of stress traits for breeding | OPEN | reproduction-and-propagation |
 | 83 | A companion seed-production crop with its own yield, labour and hazards | OPEN | reproduction-and-propagation |
 | 84 | A sterility or control system that weather can switch back | OPEN | phenology-and-weather |
+| 85 | A cultivar kept in production by a price premium that offsets a large yield penalty | OPEN | stand-harvest-and-labour |
 
 ## Reviewed during the 2026-11-24 import and judged already covered
 

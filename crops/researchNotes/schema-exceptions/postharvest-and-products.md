@@ -227,6 +227,9 @@ plain name with the cropID, doc and Finding.
   - `rice_risotto` (`rice-risotto.md`, Finding 1): the class is set by a **white-belly** opacity on one lateral
     face of the kernel (against the white **core** of Spanish pearled and sake rice), tied to creaminess and to
     breakage in milling (snippet only).
+  - `rice_bomba` (`rice-bomba.md`, Finding 1): a **small white core** (about 19.5% of grain area, the smallest of the pearled cultivars
+    tested, against 44.3% for white-belly Carnaroli) in a hard round grain sets the cooking class (long cooking, large length gain, high
+    absorption) and brings a milling-breakage cost (partly verified; the table was an image).
   - `wheat` (`wheat.md`, Finding 4): the end-use class is set by **structural** grain traits, not the
     composition figure — **grain hardness** and **gluten (gliadin+glutenin) strength**, not protein
     percentage alone, decide whether a wheat becomes bread flour (hard, strong gluten), pasta semolina

@@ -828,7 +828,8 @@
       "description": "Terminate a cover/green-manure crop and work it into the soil for fertility, structure and weed suppression.",
       "status": "proposed",
       "seenIn": [
-        "rye"
+        "rye",
+        "rice_bomba"
       ],
       "note": "Surfaced by rye research (rye is the leading cover crop / green manure, often grown only to be ploughed in). No accepted id covers terminating-and-incorporating a standing crop grown in place: apply_amendment applies external fertiliser/manure/lime, till_soil prepares a seedbed, and burn_field burns residue. Awaiting review."
     },
@@ -846,7 +847,8 @@
         "rice_glutinous",
         "rice_aromatic",
         "rice_sake",
-        "rice_risotto"
+        "rice_risotto",
+        "rice_bomba"
       ],
       "note": "Surfaced by barley research (pot and pearl barley). No accepted id covers abrasive pearling/polishing of a whole kernel: dehull_grain pops the loose glumes off hulled wheats to free the kernel, mill_dry grinds to flour/meal, and trim_grade sorts/grades - none abrades hull+bran off a whole grain to whiten/round it. Will also apply to polished rice. Awaiting review."
     },
@@ -952,6 +954,17 @@
         "rice_tropical_japonica"
       ],
       "note": "Texas and Louisiana long-grain rice is ratooned: 75-90 lb N/acre (Louisiana) or about 99 kg N/ha (Texas) right after the main harvest, only if the main crop is cut before about 15 August (rice-tropical-japonica.md, Finding 3). Closest accepted ids are harvest_crop (rejected: it ends the planting) and apply_amendment (rejected: omits the stubble and re-flood timing). Labour and timing not sourced."
+    },
+    {
+      "id": "manage_paddy_water",
+      "name": "Manage paddy standing water",
+      "group": "care",
+      "description": "Flood a paddy and hold a set depth of standing water through the stages of the crop, then drain it before harvest.",
+      "status": "proposed",
+      "seenIn": [
+        "rice_bomba"
+      ],
+      "note": "Calasparra rice is flooded after the legume green manure is turned in, held at about 7-8 cm until emergence, kept flooded through the cycle and drained 8-10 days before harvest (rice-bomba.md, Finding 6). Closest accepted id is water_plot (rejected: it applies irrigation water to a plot, with no standing-depth or drain-down step). Applies to every paddy rice row; none of the earlier rice docs proposed it. Depth and timing for other districts not sourced."
     }
   ]
 }

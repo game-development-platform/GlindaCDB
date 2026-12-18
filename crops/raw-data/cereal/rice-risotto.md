@@ -45,7 +45,8 @@ are in `rice-japonica.md`. **This doc covers only what is specific to the risott
   *cooked like* risotto rice but are **not** this class [5].
 - **Newly proposed rows (not researched this pass):**
   - **`rice_bomba`** (Spanish paddy-paella rice; white-core pearled japonica; Calasparra and Valencia): a
-    plausible separate row with its own place and grain structure [5]. Proposed.
+    separate row with its own place and grain structure [5]. **Proposed here, then promoted and researched 2026-12-18**
+    (gate passed): see `rice-bomba.md`.
   - **`rice_risotto_aged`** is **not** proposed: ageing is a postharvest step on the same rice (Finding 6).
   - Carnaroli against Arborio is a cultivar difference noted in the Cultivars line, not a row.
 - **Cross-links:** `rice`, `rice_japonica`, `rice_sake` (the other japonica cultivar class with a structural opaque

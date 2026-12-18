@@ -69,6 +69,9 @@ plain name with the cropID, doc and Finding.
   - Imported: grape (Pierce's disease makes European grapes uneconomic in the US Southeast, where
     muscadine is resistant);
     taro (leaf blight destroyed Samoa's crop in 1993; recovery by breeding).
+  - `rice_bomba` (`rice-bomba.md`, Finding 3): a **cultivar-level** case: Bomba is the most blast-susceptible of six Ebro Delta
+    cultivars (52-74% failed panicles untreated; 0.5-4.8 t/ha against 6-10 t/ha), only a synthetic fungicide protected it, and press
+    reports link the Valencian crop's survival to the few fungicides approved (a preprint; the EU-rules news item was not readable).
 - **Possible home:** a "Disease limits on range" note under "Climate zones" or "Weather response".
 
 ## 56 — Crop that persists as a weed of the next crop
@@ -349,6 +352,10 @@ plain name with the cropID, doc and Finding.
     price premium (30% or more) for top-grade rice; a district grade ("Special A") was not found (snippet only).
   - `rice_risotto` (`rice-risotto.md`, Finding 7): the Delta del Po PGI lists Arborio, Carnaroli and Baldo groups
     and their newer cultivars; the Baraggia PDO is tied to a named Piedmont plain (snippet only).
+  - `rice_bomba` (`rice-bomba.md`, Finding 6): one cultivar sits under three Spanish protected names with different farming systems:
+    the **Calasparra DO** (1,036.89 ha of terraced river paddy at 341-500 m, hand-broadcast, a two-year rotation, first declared a
+    rice reserve by decree in 1908), the **Valencia DO** (Albufera, aerial and centrifugal seeding) and the Ebro Delta DO; the DO limits the
+    name to the variety.
   - Imported: bergamot (protected origin; microclimate); arrowhead (a geographic indication, with intact
     sprouts as a grade).
   - `rice_aromatic` (`rice-aromatic.md`, Finding 5): basmati (Indian GI since 2016 for seven states; EU PGI applications by India and Pakistan, disputed)
