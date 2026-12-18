@@ -15,7 +15,7 @@ No sanitized cereal crop files exist yet in this repository's `cereal/` subdirec
 | wheat_club | *Triticum compactum* | wheat-club.md | `wheat`, `wheat_bread`, `wheat_spelt` | 2026-12-08 | RESEARCHED |
 | rice | *Oryza sativa* | rice.md | `rice_indica`, `rice_japonica`, `rice_glutinous`, `rice_upland`, `rice_african`, `rice_wild`, `rice_aromatic`, `rice_pigmented`, `rice_aus`, `rice_hybrid`, `rice_tropical_japonica`, `rice_sake`, `rice_risotto` | 2026-12-17 | RESEARCHED |
 | rice_indica | *Oryza sativa indica* | rice-indica.md | `rice`, `rice_japonica`, `rice_aus`, `rice_hybrid`, `rice_aromatic` | 2026-12-17 | RESEARCHED |
-| rice_japonica | *Oryza sativa japonica* | rice-japonica.md | `rice`, `rice_indica`, `rice_tropical_japonica`, `rice_sake`, `rice_risotto`, `rice_glutinous` | 2026-12-17 | RESEARCHED |
+| rice_japonica | *Oryza sativa japonica* | rice-japonica.md | `rice`, `rice_indica`, `rice_tropical_japonica`, `rice_sake`, `rice_risotto`, `rice_glutinous`, `rice_aromatic` | 2026-12-17 | RESEARCHED |
 | rice_glutinous | *Oryza sativa var. glutinosa* | rice-glutinous.md | `rice`, `rice_japonica`, `rice_indica`, `rice_upland`, `rice_aromatic`, `rice_glutinous_black` | 2026-12-17 | RESEARCHED |
 | rice_upland | *Oryza sativa* (rainfed upland culture) | rice-upland.md | `rice`, `rice_glutinous`, `rice_japonica`, `rice_african` | 2026-12-17 | RESEARCHED |
 | rice_african | *Oryza glaberrima* | rice-african.md | `rice`, `rice_upland`, `rice_japonica`, `rice_floating` | 2026-12-17 | RESEARCHED |
@@ -24,7 +24,7 @@ No sanitized cereal crop files exist yet in this repository's `cereal/` subdirec
 | rice_wild_water_bamboo | *Zizania latifolia* (jiaobai, gall vegetable) | rice-wild-water-bamboo.md | `rice_wild`, `rice`, `rice_wild_water_bamboo_single_season`, `rice_wild_water_bamboo_double_season` | 2026-12-17 | RESEARCHED |
 | rice_wild_water_bamboo_single_season | *Zizania latifolia* (single-season, strict short-day ecotype) | rice-wild-water-bamboo-single-season.md | `rice_wild_water_bamboo`, `rice_wild_water_bamboo_double_season` | 2026-12-18 | RESEARCHED |
 | rice_wild_water_bamboo_double_season | *Zizania latifolia* (double-season, light-insensitive ecotype, rice rotation) | rice-wild-water-bamboo-double-season.md | `rice_wild_water_bamboo`, `rice_wild_water_bamboo_single_season` | 2026-12-18 | RESEARCHED |
-| rice_aromatic | *Oryza sativa* (basmati/jasmine types) |  | `rice`, `rice_indica` |  | PROPOSED |
+| rice_aromatic | *Oryza sativa* (aromatic group: basmati/jasmine types) | rice-aromatic.md | `rice`, `rice_indica`, `rice_japonica`, `rice_glutinous`, `rice_aus` | 2026-12-18 | RESEARCHED |
 | rice_aus | *Oryza sativa* (aus group) |  | `rice`, `rice_indica` |  | PROPOSED |
 | rice_hybrid | *Oryza sativa* (F1 hybrid rice) |  | `rice`, `rice_indica` |  | PROPOSED |
 | rice_tropical_japonica | *Oryza sativa* subsp. *japonica* (tropical group) |  | `rice`, `rice_japonica` |  | PROPOSED |

@@ -31,7 +31,7 @@ what is specific to indica**, and cites the shared material there.
   - **`rice_hybrid`** — F1 hybrid rice (indica-indica and indica-japonica), a seed class
     with its own seed-production chain, price and yield (Finding 5). It is not a subspecies,
     so it is proposed rather than folded in.
-- **`rice_aromatic` (already proposed, lists `rice_indica` as related):** a genome-wide
+- **`rice_aromatic` (now researched in `rice-aromatic.md`; gate passed 2026-12-18):** a genome-wide
   study of over 1,000 accessions traces the aromatic group to hybridisation between local
   wild rice and domesticated **japonica** on the Indian subcontinent, with aus the earlier
   crop there; one encyclopaedia classifies it inside japonica [4]. So aromatic rice is **not
@@ -255,8 +255,8 @@ Hybrids are grouped as early (110-120 days), mid-early (121-130) and medium (131
   qualitative rankings and one two-cultivar pair were found (Finding 6).
 - **Hybrid-rice share and seed economics** outside China, and what fraction of hybrid rice is
   indica-indica. Not sourced.
-- **Decisions needed:** the proposed `rice_aus` and `rice_hybrid` rows, and how `rice_aromatic` is
-  related to indica (Naming and scope).
+- **Decisions needed:** the proposed `rice_aus` and `rice_hybrid` rows (`rice_aromatic` is researched; its
+  relation to indica is discussed in Naming and scope and in `rice-aromatic.md`).
 - **Source conflict:** hull share, 29% (`rice.md`, one cultivar) against ~20% (generic extension
   figure), unresolved.
 

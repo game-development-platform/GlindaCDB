@@ -46,6 +46,39 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### rice_aromatic (2026-12-18)
+
+First research of `rice-aromatic.md`, promoted from PROPOSED after the distinctiveness check passed. Most basmati, GI, residue and storage
+items were read at search-snippet depth only; the requests below are the ones that would settle the weakest lines.
+
+- [ ] **`rice_aromatic--mahajan-2015-basmati-photoperiod`** (Online): Mahajan et al. 2015, "Comparison of photoperiod sensitive and photoperiod insensitive basmati cultivars", *Crop & Pasture Science* 66(8):793-.
+  - **Where:** doi 10.1071/CP14297 (publishing.csiro.au / connectsci.au); the publisher page returned 404 and a redirect to automated access.
+  - **Needed for:** Yield, Finding 3 (planting-date effect on water productivity, head-rice recovery, cooked kernel length, amylose) and the cultivar yields.
+- [ ] **`rice_aromatic--hom-mali-thung-kula-spec`** (Online): the product specification of the EU PGI "Khao Hom Mali Thung Kula Rong-Hai" and Implementing Regulation (EU) 2013/120.
+  - **Where:** eur-lex.europa.eu/eli/reg_impl/2013/120/oj (returned an empty response to scripts); UK-republished specification at assets.publishing.service.gov.uk (PDF not text-extractable here).
+  - **Needed for:** Finding 5 (provinces: three or five), harvest moisture, milling and ageing rules, grain dimensions, amylose, maximum yield.
+- [ ] **`rice_aromatic--vanavichit-2018-tables`** (Online): Vanavichit et al. 2018, *Rice* 11:20, Table 4 and the rest of the paper (PDF).
+  - **Where:** doi 10.1186/s12284-018-0212-7 (PDF version; the page read was truncated and the table headings were garbled).
+  - **Needed for:** a reliable 'KDML105' yield, duration and amylose, and a planting calendar.
+- [ ] **`rice_aromatic--basmati-review-2018`** (Online): the 2018 *Rice* review of basmati breeding, doi 10.1186/s12284-018-0213-6.
+  - **Where:** thericejournal.springeropen.com (full text).
+  - **Needed for:** Finding 3 and Cultivars (opened only at snippet depth).
+- [ ] **`rice_aromatic--ageing-basmati`** (Open): commercial ageing period for basmati, elongation gain by months, 2AP loss by temperature and moisture, and the storage deadline.
+  - **Keywords:** basmati ageing storage months kernel elongation 2-acetyl-1-pyrroline loss; aged basmati trade grade.
+  - **Needs:** Finding 4's trade-off and the ageing step's yield and spoilage deadline, now only a four-month study and a three-month 2AP figure.
+- [ ] **`rice_aromatic--milling-yield-aromatic`** (Open): paddy to brown to white and head-rice fractions for basmati and jasmine, including breakage on aged grain.
+  - **Keywords:** basmati milling yield head rice recovery paddy brown rice; Hom Mali milling yield.
+  - **Needs:** the processing-chain yield fractions; only 'KDML105' head rice 58-60% was found.
+- [ ] **`rice_aromatic--seed-isolation-purity`** (Open): isolation distance, outcrossing rate and rouging standards for aromatic rice seed.
+  - **Keywords:** basmati seed certification isolation distance outcrossing rate rice; aromatic rice genetic purity.
+  - **Needs:** Pollination and the seed-production line.
+- [ ] **`rice_aromatic--basmati-gi-status-eu`** (Open): current outcome of the India and Pakistan EU basmati PGI applications after March 2026, and the current EU tricyclazole limit.
+  - **Keywords:** basmati PGI European Commission decision; tricyclazole MRL rice EU 2026.
+  - **Needs:** Findings 5 and 6, both dated.
+- [ ] **`rice_aromatic--basmati-area-disease`** (Open): basmati area, regional calendar, disease profile (blast, bakanae, bacterial leaf blight) and lodging for Basmati 370 and Taraori.
+  - **Keywords:** basmati area hectares India Pakistan; Basmati 370 Taraori bakanae lodging yield.
+  - **Needs:** Agronomic data and Hazards; none found for traditional basmati.
+
 ### rice_floating (2026-12-17)
 
 First research of `rice-floating.md` (deepwater and floating rice culture), all sources read at search-snippet depth.

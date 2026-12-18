@@ -216,6 +216,8 @@ plain name with the cropID, doc and Finding.
 - **Seen in (imported):** Chinese water chestnut, lotus root, water spinach, watercress (fluke cysts from
   the water; pigs and manure close the loop); water spinach (heavy metals); mustard greens and brown
   mustard (cadmium uptake); arrowroot (lead arsenate left in the soil from past spraying).
+  - `rice_aromatic` (`rice-aromatic.md`, Finding 7): white basmati from California, India and Pakistan had about half the inorganic arsenic of most
+    other rice in one 2014 US survey (brown basmati about a third less); the explanation offered was soil, not the cultivar.
 - **Possible home:** a "Site contamination" line under "Hazards" or "Soil".
 
 ## 63 — Growing or storage conditions that raise a toxin
@@ -271,6 +273,10 @@ plain name with the cropID, doc and Finding.
     15 August-30 September, 9 a.m.-3 p.m., hand-held wooden flails of at most 30 in and 1 lb, boats of at most 18 ft or
     36 in wide, no mechanical harvest, no unripe (green) harvest, licensed, tribal members exempt, fine up to $1,000;
     plus the **10 mg/L sulfate water standard** and the EPPO and US FWS listings of *Z. latifolia*.
+  - `rice_aromatic` (`rice-aromatic.md`, Findings 5, 6 and 8): a **residue limit** (EU tricyclazole cut from 1.0 to 0.01 mg/kg, against 3 mg/kg in
+    Codex and India) that reshaped basmati trade; a **name-use law** (basmati GI for seven Indian states, disputed with Pakistan at the EU);
+    and a **legal planting calendar** (Punjab's 2009 Subsoil Water Act bars nursery sowing and transplanting before notified dates, 5 July for
+    basmati in a 2014 notice). A dated sowing rule is a new shape of limit, alongside the harvest-season law in `rice_wild`.
 - **Possible home:** a "Legal limits" line, separate from biosecurity and IP.
 
 ## 65 — Religious and cultural rules and uses
@@ -312,6 +318,8 @@ plain name with the cropID, doc and Finding.
   - `rice_wild` (`rice-wild.md`, Religious block): Anishinaabe hold *manoomin* **sacred**, the "food that grows on water"
     of the westward prophecy, with a ceremonial meal on the first harvest day, rice dancing, return to the same bed each
     year and reciprocal re-seeding of beds; specific rules not sourced.
+  - `rice_aromatic` (`rice-aromatic.md`, Religious block): the Bengal aromatic Gobindobhog is named for the offering (*bhog*) prepared for a family deity
+    in Kolkata, a customary offering rice; rules not sourced (snippet depth).
 - **Possible home:** a "Religious and cultural use" line under "Uses and processing", with any production
   rules noted under the bullet they affect.
 
@@ -337,6 +345,9 @@ plain name with the cropID, doc and Finding.
     the grain must be milled away (snippet only).
   - Imported: bergamot (protected origin; microclimate); arrowhead (a geographic indication, with intact
     sprouts as a grade).
+  - `rice_aromatic` (`rice-aromatic.md`, Finding 5): basmati (Indian GI since 2016 for seven states; EU PGI applications by India and Pakistan, disputed)
+    and **Khao Hom Mali Thung Kula Rong-Hai** (EU PGI, light-sensitive paddy rice of 'KDML105' and 'RD15'), plus Bengal GIs for Gobindobhog,
+    Tulaipanji and Kalonunia; Thung Kula Rong-Hai's poor, sandy, mildly saline soil is praised for aroma.
 - **Possible home:** a "Protected origin" note under "Uses and processing".
 
 ## 71 — A crop blended into another crop's product as a quality or processing additive

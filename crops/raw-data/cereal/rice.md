@@ -28,9 +28,10 @@ table are cross-linked, not repeated, and each keeps its own row:
   the crop, yet behaves as a weed; it is treated under Invasiveness and Finding 5,
   not given a crop row [6].
 - **Newly proposed rows:** `rice_aromatic` (basmati/jasmine-type aromatic rices, a
-  market class with its own trade rules) and `rice_pigmented` (red and black bran
-  rices). Both are named from general knowledge and were **not researched** this
-  pass; they are flagged so they are not overlooked.
+  market class with its own trade rules; **now researched**, distinctiveness check
+  passed 2026-12-18, see `rice-aromatic.md`) and `rice_pigmented` (red and black bran
+  rices; named from general knowledge and **not researched** this pass, flagged so it
+  is not overlooked).
 
 ## Research findings
 
@@ -222,7 +223,7 @@ Religious block.
   chased.
 - **Eucharistic status** of rice not sourced.
 - **Domestication origin** (single versus multiple) remains disputed [2].
-- **Proposed rows** `rice_aromatic` and `rice_pigmented` need a decision.
+- **Proposed row** `rice_pigmented` needs a decision (`rice_aromatic` is researched).
 
 ## Estimates and derivations
 

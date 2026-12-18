@@ -48,7 +48,8 @@
         "triticale",
         "rye",
         "barley",
-        "rice_wild"
+        "rice_wild",
+        "rice_aromatic"
       ],
       "note": ""
     },
@@ -71,7 +72,9 @@
       "group": "planting",
       "description": "Move raised seedlings to their growing position.",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "rice_aromatic"
+      ],
       "note": ""
     },
     {
@@ -186,7 +189,8 @@
         "wheat_durum_spring",
         "rice_wild_water_bamboo",
         "rice_wild_water_bamboo_single_season",
-        "rice_wild_water_bamboo_double_season"
+        "rice_wild_water_bamboo_double_season",
+        "rice_aromatic"
       ],
       "note": ""
     },
@@ -196,7 +200,9 @@
       "group": "weeding",
       "description": "Remove weeds from the plot.",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "rice_aromatic"
+      ],
       "note": ""
     },
     {
@@ -282,7 +288,8 @@
         "rice_wild",
         "rice_wild_water_bamboo",
         "rice_wild_water_bamboo_single_season",
-        "rice_wild_water_bamboo_double_season"
+        "rice_wild_water_bamboo_double_season",
+        "rice_aromatic"
       ],
       "note": ""
     },
@@ -359,7 +366,8 @@
         "triticale",
         "rye",
         "barley",
-        "rice_wild"
+        "rice_wild",
+        "rice_aromatic"
       ],
       "note": ""
     },
@@ -384,7 +392,8 @@
         "barley",
         "rice_wild_water_bamboo",
         "rice_wild_water_bamboo_single_season",
-        "rice_wild_water_bamboo_double_season"
+        "rice_wild_water_bamboo_double_season",
+        "rice_aromatic"
       ],
       "note": ""
     },
@@ -406,7 +415,8 @@
         "wheat_club",
         "triticale",
         "rye",
-        "barley"
+        "barley",
+        "rice_aromatic"
       ],
       "note": ""
     },
@@ -614,7 +624,8 @@
         "triticale",
         "rye",
         "barley",
-        "rice_glutinous"
+        "rice_glutinous",
+        "rice_aromatic"
       ],
       "note": ""
     },
@@ -775,7 +786,8 @@
         "rice",
         "rice_indica",
         "rice_japonica",
-        "rice_wild"
+        "rice_wild",
+        "rice_aromatic"
       ],
       "note": "Surfaced by einkorn research. The hulled wheats (einkorn, emmer, spelt) and other hulled grains (hulled barley, rice, oats) need a dehulling step after threshing and before milling. No accepted id covers it: thresh_grain separates grain from the ear/head/pod, winnow_grain separates grain from chaff by air, and crack_shells is for nut shells - none removes the glumes clasping a cereal kernel. Awaiting review."
     },
@@ -829,7 +841,8 @@
         "rice",
         "rice_indica",
         "rice_japonica",
-        "rice_glutinous"
+        "rice_glutinous",
+        "rice_aromatic"
       ],
       "note": "Surfaced by barley research (pot and pearl barley). No accepted id covers abrasive pearling/polishing of a whole kernel: dehull_grain pops the loose glumes off hulled wheats to free the kernel, mill_dry grinds to flour/meal, and trim_grade sorts/grades - none abrades hull+bran off a whole grain to whiten/round it. Will also apply to polished rice. Awaiting review."
     },
@@ -888,6 +901,17 @@
         "rice_wild"
       ],
       "note": "Surfaced by rice_wild research (wild rice parching, Finding 9). Closest accepted ids rejected: roast_produce is for coffee, nuts, chicory and cacao and is a flavour step on dry material; dry_produce only removes moisture to a storable level; parboil_grain (proposed) is a soak-steam-redry step on paddy rice. Parching of green wild rice does drying, hull loosening and flavour in one step, on grain that is still wet. If unsure, treat as a variant of roast_produce. Awaiting review."
+    },
+    {
+      "id": "age_grain",
+      "name": "Age grain",
+      "group": "post_harvest",
+      "description": "Hold dried grain for months so that its cooking quality changes (for example, basmati elongating more) before sale.",
+      "status": "proposed",
+      "seenIn": [
+        "rice_aromatic"
+      ],
+      "note": "Deliberate ageing is a value-adding step whose point is the change itself, and which also loses aroma (rice-aromatic.md, Finding 4). Closest accepted id is store_produce (holding produce under controlled conditions), rejected because it treats storage as preserving quality; dry_produce and cure_produce do not fit either. Period and yield not sourced."
     }
   ]
 }

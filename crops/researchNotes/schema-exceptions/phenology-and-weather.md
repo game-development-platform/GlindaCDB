@@ -192,6 +192,8 @@ plain name with the cropID, doc and Finding.
 - **Seen in (imported):** blood orange (red colour needs cold nights); table beet (fast growth in warm
   weather gives pale rings); carrot (soil above 25 °C makes roots fibrous and pale); maca (freeze-thaw
   field drying forms its active compounds).
+  - `rice_aromatic` (`rice-aromatic.md`, Finding 2): cooler grain-filling temperature raises grain 2-acetyl-1-pyrroline (aroma) while
+    transcripts of the fragrance gene fall; shading and mild drought also raise it; Indian guidance is about 25/21 °C day/night at maturity.
 - **Possible home:** widen the frost-quality angle to "weather-driven quality", with the trigger and the
   quality trait it changes.
 

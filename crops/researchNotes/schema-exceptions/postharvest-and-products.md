@@ -101,6 +101,8 @@ plain name with the cropID, doc and Finding.
   - `rice_glutinous` (`rice-glutinous.md`, Finding 2 and Storage): cooked glutinous rice and pounded mochi **harden
     as they cool and age**, at a rate set by amylopectin chain length; fresh mochi keeps only days (3-5 d fresh,
     months frozen; blog-grade figures).
+  - `rice_aromatic` (`rice-aromatic.md`, Finding 4): grain aroma (2AP) falls in store, fast in the first five weeks and by about 40-50% in three months at
+    30 °C, while cold storage (4 °C) preserves it.
 - **Possible home:** a "Change in store" line under "Storage" (what changes, rate, threshold, reversible
   or not).
 
@@ -110,6 +112,8 @@ plain name with the cropID, doc and Finding.
 - **What doesn't fit:** "Storage" assumes quality only declines.
 - **Seen in (imported):** dried mandarin peel, *chenpi* (value rises with years of ageing); lemon
   (curing improves keeping and quality); persimmon tannin, *kakishibu* (aged 1-3 years).
+  - `rice_aromatic` (`rice-aromatic.md`, Finding 4): **aged basmati** elongates more on cooking and is the trade grade; the same months of
+    storage lower aroma, so ageing raises one quality and lowers another; the commercial ageing period was not sourced.
 - **Possible home:** a note under "Storage" or the processing chain (ageing period and value change).
 
 ## 44 — Very long keeping without cold storage
