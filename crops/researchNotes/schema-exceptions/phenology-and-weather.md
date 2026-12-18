@@ -194,6 +194,8 @@ plain name with the cropID, doc and Finding.
   field drying forms its active compounds).
   - `rice_aromatic` (`rice-aromatic.md`, Finding 2): cooler grain-filling temperature raises grain 2-acetyl-1-pyrroline (aroma) while
     transcripts of the fragrance gene fall; shading and mild drought also raise it; Indian guidance is about 25/21 °C day/night at maturity.
+  - `rice_sake` (`rice-sake.md`, Finding 5): heat at grain filling lowers inspection grade and head-rice yield of Yamada Nishiki, so Hyogo
+    publishes a planting-date map and advises delaying heading (about a week later transplanting); the grade sets a brewer's price (snippet only).
 - **Possible home:** widen the frost-quality angle to "weather-driven quality", with the trigger and the
   quality trait it changes.
 

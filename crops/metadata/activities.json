@@ -575,7 +575,8 @@
         "rye",
         "barley",
         "rice_japonica",
-        "rice_glutinous"
+        "rice_glutinous",
+        "rice_sake"
       ],
       "note": ""
     },
@@ -843,7 +844,8 @@
         "rice_indica",
         "rice_japonica",
         "rice_glutinous",
-        "rice_aromatic"
+        "rice_aromatic",
+        "rice_sake"
       ],
       "note": "Surfaced by barley research (pot and pearl barley). No accepted id covers abrasive pearling/polishing of a whole kernel: dehull_grain pops the loose glumes off hulled wheats to free the kernel, mill_dry grinds to flour/meal, and trim_grade sorts/grades - none abrades hull+bran off a whole grain to whiten/round it. Will also apply to polished rice. Awaiting review."
     },
@@ -866,7 +868,8 @@
       "description": "Grow koji mould (Aspergillus oryzae) on steamed grain for about 36-45 hours in a warm humid room, to supply the enzymes that saccharify starch in a later fermentation.",
       "status": "proposed",
       "seenIn": [
-        "rice_japonica"
+        "rice_japonica",
+        "rice_sake"
       ],
       "note": "Surfaced by rice_japonica research (sake brewing). No accepted id covers it: ferment_alcohol turns sugars into alcohol (koji is the earlier saccharifying culture that makes the sugars from starch), malt_grain is the barley-germination route to the same enzymes, and cook_preserve and pickle_preserve are different goals. Also relevant to miso, soy sauce and mirin if those are researched. Awaiting review."
     },
@@ -877,7 +880,8 @@
       "description": "Soak milled grain for hours, then steam it (not boil) to a cohesive, translucent cooked state, usually before shaping or eating.",
       "status": "proposed",
       "seenIn": [
-        "rice_glutinous"
+        "rice_glutinous",
+        "rice_sake"
       ],
       "note": "Surfaced by rice_glutinous research (sticky rice: 4-8 h soak, then ~30-50 min steam in a basket; also the first step of mochi and of sake rice). No accepted id covers it: cook_preserve is a preservation goal, parboil_grain acts on unmilled paddy and then dries it, and make_couscous/make_bulgur are different products. Awaiting review."
     },

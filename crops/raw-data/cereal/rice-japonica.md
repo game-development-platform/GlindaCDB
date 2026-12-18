@@ -34,7 +34,8 @@ subspecies is in `rice-indica.md`. **This doc covers only what is specific to ja
     `rice-tropical-japonica.md`. The two groups differ in more than cadmium: the tropical group is the southern US long-grain crop and the upland type.
   - **`rice_sake`** — brewing rice (*shuzo kotekimai*, e.g. Yamada Nishiki): a cultivar class with large
     kernels, a heavy polishing ratio, its own grade law and a fermented-beverage chain (Finding 6). Only
-    about 1% of Japan's rice is sake rice [7].
+    about 1% of Japan's rice is sake rice [7]. **Promoted and researched 2026-12-18** (gate passed): see
+    `rice-sake.md`.
   - **`rice_risotto`** — Italian risotto types (Arborio, Carnaroli). Italian trade classes them as
     long-grain "A" risotto types [9]; **whether they sit inside japonica was not confirmed here**, so this
     is a flag, not a claim.
@@ -229,7 +230,7 @@ paddy against a national figure of unstated basis), so the gap is indicative onl
 - **Seed dormancy and pre-harvest sprouting** in japonica were not found.
 - **Cadmium limits for rice** (Codex, EU, China, Japan) and how they apply by subspecies. Not sourced.
 - **Photoperiod, duration, salinity and pH** for japonica were not sourced.
-- **Decisions needed:** the proposed `rice_sake` and `rice_risotto` rows (`rice_tropical_japonica` is now researched).
+- **Decisions needed:** the proposed `rice_risotto` row (`rice_tropical_japonica` and `rice_sake` are now researched).
 - **Source conflicts:** japonica's world share (8.8% area / 14.2% output [3] against ~10% of trade in
   `rice-indica.md`), and cooking-water ratio (1:1.1-1.2 against 5:4) [16]; both unresolved.
 

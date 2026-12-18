@@ -344,6 +344,9 @@ plain name with the cropID, doc and Finding.
   - `rice_japonica` (`rice-japonica.md`, Finding 6): Japanese sake grades carry a legal floor on polishing
     — *ginjo* at least 40% and *daiginjo* at least 50% of the kernel removed — so a label sets how much of
     the grain must be milled away (snippet only).
+  - `rice_sake` (`rice-sake.md`, Findings 4 and 5): brewing brown rice is inspected and graded as its own class;
+    Hyogo is the home district of Yamada Nishiki and Omachi is about 95% Okayama-grown, with a brewer-reported
+    price premium (30% or more) for top-grade rice; a district grade ("Special A") was not found (snippet only).
   - Imported: bergamot (protected origin; microclimate); arrowhead (a geographic indication, with intact
     sprouts as a grade).
   - `rice_aromatic` (`rice-aromatic.md`, Finding 5): basmati (Indian GI since 2016 for seven states; EU PGI applications by India and Pakistan, disputed)

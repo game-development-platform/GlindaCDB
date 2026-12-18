@@ -2457,6 +2457,36 @@ hybrids.
   grapefruit furanocoumarin drug-interaction.
   - **Needed for:** the Hazards note, currently inferred from the parent [2].
 
+### rice_sake (2026-12-18)
+
+First research of `rice-sake.md` (sake-brewing rice, *shuzo kotekimai*), promoted from `PROPOSED` after the
+distinctiveness gate passed. Strong on the white-core and low-protein grain type, lodging, the cultivar shares
+and Omachi, price and heat effects in Hyogo, and the Arkansas crop; every source was read at search-snippet depth
+only, and yield by region, planted area, the grading rules and the sake mass balance were not reached.
+
+- [ ] **`rice_sake--maff-brewing-rice-statistics`** (Online): planted area (ha), paddy yield (kg/10 a) and
+  inspected tonnage by cultivar and prefecture for brewing rice, on one basis with total rice used for sake.
+  - **Where:** MAFF "sake-brewing rice demand survey" pages and inspection results (maff.go.jp, brewing brown rice
+    class); Hyogo Prefecture and JA Zen-Noh Hyogo Yamada Nishiki statistics.
+  - **Needed for:** the Yield bullet, Finding 4 and the 29.6 kt against 180-250 kt conflict.
+- [ ] **`rice_sake--inspection-grade-rules`** (Open): the legal grade criteria for brewing brown rice, the
+  "specified rice" designation of cultivars, and any Hyogo district grading.
+  - **Keywords:** 醸造用玄米 品位区分; 酒造好適米 特定米穀 指定; 特A地区 山田錦 兵庫県.
+  - **Needs:** Finding 6 and Finding 5 say the class is graded but give no criteria.
+- [ ] **`rice_sake--sake-mass-balance`** (Open): sake litres per 100 kg of polished rice by grade, sake lees mass
+  per 100 kg, polishing by-product mass and uses, and the spoilage limits for soaked, steamed and koji rice.
+  - **Keywords:** 酒粕歩合 白米 100kg 清酒 収量; 精米副産物 米ぬか 酒造; 蒸米 放冷 時間 麹室.
+  - **Needs:** Finding 6 has one informal and one patent-style figure on different bases, and no deadlines.
+    Supersedes the sake part of `rice_japonica--sake-rice-agronomy`.
+- [ ] **`rice_sake--nitrogen-and-white-core`** (Open): the field recipe for low grain protein (nitrogen rate and
+  timing) and how heat at filling changes the white-core rate in Yamada Nishiki.
+  - **Keywords:** 山田錦 施肥 タンパク質含量 心白発現率 高温; sake rice grain protein nitrogen topdressing.
+  - **Needs:** Findings 1 and 2 state the traits but not the field levers.
+- [ ] **`rice_sake--cultivar-pedigrees`** (Library): pedigrees of Yamada Nishiki, Gohyakumangoku and Miyama Nishiki
+  and the share of sake rice with Omachi ancestry.
+  - **Where:** Japanese breeding-history monographs and the NARO plant genetic resources database (gene.affrc.go.jp).
+  - **Needs:** the 60% Omachi claim is one trade source.
+
 ### Backlog from docs already committed
 
 - [ ] **`lychee--isenberg-2016`** (Online): Isenberg, Carter, Hayes and others,
