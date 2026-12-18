@@ -2582,6 +2582,44 @@ no usable text through the page fetcher; the trial preprint was read from its PD
   - **Keywords:** semilla arroz Bomba certificada pureza varietal; cooperativa productores semillas arroz.
   - **Needs:** Propagation and Finding 7.
 
+### rice_glutinous_black (2026-12-18)
+
+- [ ] **`rice_glutinous_black--thai-black-glutinous-trial`** (Online): the multi-year, multi-site trial of 25 black and 2 white
+  glutinous genotypes in eight Thai farmers' fields (2011-2012), published in a Turkish journal (dergipark.org.tr, article file
+  158980), and the Thai agricultural paper at li01.tci-thaijo.org (article 251288).
+  - **Where:** the two journal sites named; both were seen only as search results.
+  - **Needed for:** Finding 5 and the Yield line (black against white glutinous yield, gamma-oryzanol).
+- [ ] **`rice_glutinous_black--oikawa-2015`** (Online): Oikawa, Maeda, Oguchi and others, "The birth of a black rice gene and its
+  local spread by introgression," *Plant Cell* 27(9):2401-2414 (2015), with its supplementary haplotype tables.
+  - **Where:** the *Plant Cell* page or its PMC copy.
+  - **Needed for:** Finding 1 (which groups carry *Kala4*, and the reported spread).
+- [ ] **`rice_glutinous_black--heat-and-pigment`** (Online): "Anthocyanin Accumulation in Black Kernel Mutant Rice and its
+  Contribution to ROS Detoxification in Response to High Temperature at the Filling Stage," *Antioxidants* 8(11):510 (2019),
+  PMC6912731.
+  - **Where:** https://pmc.ncbi.nlm.nih.gov/articles/PMC6912731/
+  - **Needed for:** Finding 4 (direction and size of the heat effect on pigment).
+- [ ] **`rice_glutinous_black--pericarp-dominance`** (Open): whether purple or black pericarp is dominant in F1 seed and how it
+  segregates with *Wx* (waxy).
+  - **Keywords:** purple pericarp inheritance Pp Pb dominant F1 F2 segregation waxy glutinous black rice; black glutinous rice
+    breeding F2 amylose anthocyanin.
+  - **Needs:** the Pollination line and the seed-purity hazard: which off-type shows when pollen from a white or non-waxy rice
+    reaches a black glutinous crop, and whether the two traits assort independently.
+- [ ] **`rice_glutinous_black--soak-steam-pigment-retention`** (Open): anthocyanin retained after the glutinous soak (water kept
+  or discarded) and the steam, for a black *glutinous* cultivar, and in cooked storage.
+  - **Keywords:** black glutinous rice soaking steaming anthocyanin retention; purple glutinous rice cooking anthocyanin loss
+    soak water.
+  - **Needs:** Finding 3 and the Chain; the figures read are for non-glutinous rice, and the soak step is compulsory for
+    glutinous rice.
+- [ ] **`rice_glutinous_black--processing-mass-balances`** (Open): cooked-to-raw ratio, porridge and tape yields, wine volume per
+  kg of black glutinous rice, bran fraction and anthocyanin extraction yield per kg of bran, and spoilage deadlines.
+  - **Keywords:** black glutinous rice wine yield litres per kg; tape ketan hitam yield; black rice bran anthocyanin extraction
+    yield per kg.
+  - **Needs:** the Chains (yield not sourced on each) and the 10% / 14% / 20% fractions, which have no stated basis.
+- [ ] **`rice_glutinous_black--area-and-production`** (Open): area, production and price of black glutinous rice by country
+  (Thailand, China, Indonesia, Vietnam, Laos), and whether black glutinous cultivars have a cultivar list.
+  - **Keywords:** black glutinous rice production area tonnes Thailand Yunnan Vietnam nep cam; ketan hitam varieties release.
+  - **Needs:** Finding 6 (the 62% claim is one weak source) and the Cultivars line.
+
 ### Backlog from docs already committed
 
 - [ ] **`lychee--isenberg-2016`** (Online): Isenberg, Carter, Hayes and others,

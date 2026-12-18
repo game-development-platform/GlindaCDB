@@ -127,6 +127,7 @@ section files under [`schema-exceptions/`](schema-exceptions/):
 | 83 | A companion seed-production crop with its own yield, labour and hazards | OPEN | reproduction-and-propagation |
 | 84 | A sterility or control system that weather can switch back | OPEN | phenology-and-weather |
 | 85 | A cultivar kept in production by a price premium that offsets a large yield penalty | OPEN | stand-harvest-and-labour |
+| 86 | A processing step that destroys the trait that defines the product | OPEN | postharvest-and-products |
 
 ## Reviewed during the 2026-11-24 import and judged already covered
 

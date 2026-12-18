@@ -32,13 +32,13 @@ specific to the glutinous (waxy) type.**
   translation early [1][2]; Olsen and Purugganan describe an **intron-1 splice-donor** mutation [3]. They are
   probably different alleles in different germplasm; not reconciled here.
 - **Not covered:** `rice_aromatic` (some aromatic rices are also waxy, e.g. Thai RD6, below; overlap flagged
-  in `rice-indica.md`), `rice_pigmented` (black glutinous rice is common; not researched here), `rice_sake`
+  in `rice-indica.md`), `rice_pigmented` (non-waxy red and black bran; black glutinous rice is `rice_glutinous_black`, `rice-glutinous-black.md`), `rice_sake`
   (some sake brewing uses glutinous rice for specific steps; not sourced) and **Job's tears** (*Coix*), which
   also has waxy forms (a different genus, not a rice row).
 - **Newly proposed rows (not researched this pass):**
   - **`rice_glutinous_black`** — pigmented waxy rice (e.g. Khao Niew Dam, a Thai black glutinous rice named
-    in a Chiang Mai highland-lowland study [5]); a market class of its own. Named from a single mention;
-    **no sourcing beyond the cultivar name.**
+    in a Chiang Mai highland-lowland study [5]); gate passed and researched 2026-12-18 in
+    `rice-glutinous-black.md` (whole-grain-only product, pigment lost in milling and cooking, own markets).
   - **`mochi`/`glutinous_rice_flour` as a commodity** is *not* a crop row; it is a product (see Uses).
 - **Cross-links:** `rice_japonica` (many Japanese and Chinese glutinous cultivars are japonica-type),
   `rice_indica`, `rice_upland` (glutinous rice is a major upland type in Laos and northern Thailand [6]),
@@ -228,7 +228,7 @@ glutinous class; the cultivar thresholds were **not sourced**.
 - **Share of the world's glutinous crop in each subspecies** and whether `rice_glutinous` should overlap them.
 - **Hardening-rate classes** and a standard test; the chain-length studies are cultivar-level [10].
 - **Thai Tenth Lunar Month and Chinese/Korean festival use** of glutinous rice not sourced.
-- **Decisions needed:** the proposed `rice_glutinous_black` row.
+- **Decisions needed:** none; `rice_glutinous_black` is researched (`rice-glutinous-black.md`).
 - **Source conflicts:** Laos's glutinous share (79%, ~85%, >90%) [6][12]; the two mutation descriptions [1][3];
   mochi shelf life (3-5 days against 7-10 days) [22]; all unresolved.
 

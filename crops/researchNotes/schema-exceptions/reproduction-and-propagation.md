@@ -192,6 +192,9 @@ plain name with the cropID, doc and Finding.
   - `rice_glutinous` (`rice-glutinous.md`, Finding 5): a **recessive product trait** needs isolation — non-waxy
     pollen is dominant, so an outcross shows as an off-type; outcrossing fell from ~1.1% at 2 m to ~0.02% at 600 m in
     Japanese trials, and happened only when heading dates differed by 11 days or less (none at 13+).
+  - `rice_glutinous_black` (`rice-glutinous-black.md`, Naming, Pollination and Hazards): the same isolation applies twice, to the waxy
+    trait and to the pigment, and a black grain in a white crop is a weedy-rice-type contaminant; which trait is dominant in F1
+    seed was not found.
 - **Seen in (imported):** *Beta vulgaris* rows (sugar beet, table beet, swiss chard; isolation about
   3 km); *Brassica oleracea* rows; all *B. rapa* rows (turnip, bok choy, napa cabbage, mizuna, komatsuna,
   choy sum, rapini) cross with each other; *B. juncea* mustards (CMS hybrids dominate); radish (its Ogura
@@ -291,6 +294,9 @@ plain name with the cropID, doc and Finding.
   - `rice_glutinous` (`rice-glutinous.md`, Naming and Finding 1): a row defined by one **null allele** (*Wx*)
     that cuts across the subspecies rows (japonica, tropical japonica and indica all carry waxy forms), so the
     row is a trait class, not a lineage.
+  - `rice_glutinous_black` (`rice-glutinous-black.md`, Naming and Finding 1): a row at the **intersection of two
+    independent genes** (pigmented pericarp, *Kala4*/*Pp*/*Pb*, and null *Wx*); the colour and the waxy trait can each
+    be lost by outcrossing, and no direct test of their joint segregation was found.
 - **Seen in (imported):** nectarine (peach with a recessive allele; peach branches sport to nectarine).
 - **Possible home:** a note under "Cultivars" on the genetic link to the sibling row.
 

@@ -331,3 +331,17 @@ plain name with the cropID, doc and Finding.
     second nursery and cultivars come from elite variants; a bad generation can lose the gall.
 - **Possible home:** a "Required symbiont or infection" line under "Soil biology", with the infection type, how stock is
   kept infected, and the harvest deadline.
+
+## 86 — A processing step that destroys the trait that defines the product
+
+- **Status:** OPEN (first Glinda doc 2026-12-18).
+- **What doesn't fit:** Entry 52 records a structural trait that sets what the product is for, and Entry 70 a step
+  bounded on both sides. Neither holds a case where the **ordinary processing for the parent crop removes the product's
+  defining trait**, so the crop must be taken through a restricted route (whole-grain only, a gentler cook, no discarded
+  soak water) and the trait has a measurable loss curve against each step.
+- **Seen in:**
+  - `rice_glutinous_black` (`rice-glutinous-black.md`, Findings 2 and 3): the anthocyanin pigment sits in the bran, so
+    polishing removes it (loss not significant at about 2% degree of milling, 57-90% at 4-7%, about 100% at 9%); cooking
+    cuts cyanidin-3-glucoside by 65-80% by method; and the 4-8 h soak that glutinous rice needs is itself a loss route.
+- **Possible home:** a "Trait retention by step" note under "Uses and processing", giving the retained fraction of the
+  defining trait after each step.

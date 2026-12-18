@@ -34,7 +34,8 @@
         "rice_wild_water_bamboo",
         "rice_wild_water_bamboo_single_season",
         "rice_wild_water_bamboo_double_season",
-        "rice_aromatic"
+        "rice_aromatic",
+        "rice_glutinous_black"
       ],
       "note": ""
     },
@@ -103,7 +104,8 @@
         "rice_glutinous",
         "rice_sake",
         "rice_risotto",
-        "rice_bomba"
+        "rice_bomba",
+        "rice_glutinous_black"
       ],
       "note": ""
     },
@@ -249,7 +251,8 @@
         "rice_wild_water_bamboo",
         "rice_wild_water_bamboo_single_season",
         "rice_wild_water_bamboo_double_season",
-        "rice_aromatic"
+        "rice_aromatic",
+        "rice_glutinous_black"
       ],
       "note": ""
     },
@@ -263,7 +266,8 @@
         "black_raspberry",
         "mamoncillo",
         "champedak",
-        "bush_cherry"
+        "bush_cherry",
+        "rice_glutinous_black"
       ],
       "note": "Surfaced by research; no accepted use-type covers a dye/colorant end use (industrial_material is about paper/adhesives/films/gums). Awaiting review (see GitHub issue for the vocabulary backfill)."
     },

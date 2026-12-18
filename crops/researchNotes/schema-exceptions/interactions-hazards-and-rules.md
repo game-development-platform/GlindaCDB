@@ -324,6 +324,10 @@ plain name with the cropID, doc and Finding.
     year and reciprocal re-seeding of beds; specific rules not sourced.
   - `rice_aromatic` (`rice-aromatic.md`, Religious block): the Bengal aromatic Gobindobhog is named for the offering (*bhog*) prepared for a family deity
     in Kolkata, a customary offering rice; rules not sourced (snippet depth).
+  - `rice_glutinous_black` (`rice-glutinous-black.md`, Finding 7 and Religious block): ritual foods that are black
+    **by dye or ash, not by the grain** (Zhuang *wumi fan* at Sanyuesan and Qingming; Tay Lunar New Year cake), so a
+    ritual use can attach to the colour and not to the crop; Indonesian *tape ketan hitam* at ceremonies uses the real
+    pigmented grain; rules not sourced.
 - **Possible home:** a "Religious and cultural use" line under "Uses and processing", with any production
   rules noted under the bullet they affect.
 
