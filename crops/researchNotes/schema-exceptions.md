@@ -124,6 +124,8 @@ section files under [`schema-exceptions/`](schema-exceptions/):
 | 80 | Two ecotypes of one crop that differ in number of harvests per planting and in season | OPEN | stand-harvest-and-labour |
 | 81 | One name for both a season and a genetic group | OPEN | stand-harvest-and-labour |
 | 82 | Crop kept mainly as a donor of stress traits for breeding | OPEN | reproduction-and-propagation |
+| 83 | A companion seed-production crop with its own yield, labour and hazards | OPEN | reproduction-and-propagation |
+| 84 | A sterility or control system that weather can switch back | OPEN | phenology-and-weather |
 
 ## Reviewed during the 2026-11-24 import and judged already covered
 

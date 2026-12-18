@@ -31,7 +31,7 @@ table are cross-linked, not repeated, and each keeps its own row:
   market class with its own trade rules; **now researched**, distinctiveness check
   passed 2026-12-18, see `rice-aromatic.md`) and `rice_pigmented` (red and black bran
   rices; named from general knowledge and **not researched** this pass, flagged so it
-  is not overlooked).
+  is not overlooked). `rice_hybrid` (F1 hybrid seed; **now researched**, gate passed 2026-12-18, see `rice-hybrid.md`).
 
 ## Research findings
 

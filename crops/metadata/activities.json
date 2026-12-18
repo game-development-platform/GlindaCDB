@@ -49,7 +49,8 @@
         "rye",
         "barley",
         "rice_wild",
-        "rice_aromatic"
+        "rice_aromatic",
+        "rice_hybrid"
       ],
       "note": ""
     },
@@ -912,6 +913,28 @@
         "rice_aromatic"
       ],
       "note": "Deliberate ageing is a value-adding step whose point is the change itself, and which also loses aroma (rice-aromatic.md, Finding 4). Closest accepted id is store_produce (holding produce under controlled conditions), rejected because it treats storage as preserving quality; dry_produce and cure_produce do not fit either. Period and yield not sourced."
+    },
+    {
+      "id": "spray_growth_regulator",
+      "name": "Spray growth regulator",
+      "group": "care",
+      "description": "Spray a plant hormone at a set stage and dose to change growth or flowering behaviour (for example gibberellic acid on a male-sterile rice parent).",
+      "status": "proposed",
+      "seenIn": [
+        "rice_hybrid"
+      ],
+      "note": "Gibberellic acid (about 250-300 g/ha, in splits from 5% heading) raises seed yield of the female parent in hybrid rice seed production (rice-hybrid.md, Finding 2). Closest accepted ids are induce_flowering (rejected: the aim is panicle exsertion and outcrossing, not triggering flowering) and apply_amendment (rejected: a soil amendment, not a foliar hormone)."
+    },
+    {
+      "id": "rogue_offtypes",
+      "name": "Rogue off-types",
+      "group": "seed",
+      "description": "Walk the seed crop and remove off-type, volunteer and pollen-shedding plants before they cross or contaminate the seed lot.",
+      "status": "proposed",
+      "seenIn": [
+        "rice_hybrid"
+      ],
+      "note": "Seed-certification inspection covers volunteers, outcrosses and pollen shedders (rice-hybrid.md, Finding 2). Closest accepted id is inspect_crop (rejected: inspection records, it does not remove plants) and weed_plot (rejected: removes other species). Labour and timing not sourced."
     }
   ]
 }

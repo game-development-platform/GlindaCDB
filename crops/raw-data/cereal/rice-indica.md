@@ -28,9 +28,8 @@ what is specific to indica**, and cites the shared material there.
   - **`rice_aus`** — the aus group (Glaszmann's group II), a genetically distinct
     cultivated group from the Indian subcontinent, treated as separate from indica in
     population genetics [4]. Not researched this pass.
-  - **`rice_hybrid`** — F1 hybrid rice (indica-indica and indica-japonica), a seed class
-    with its own seed-production chain, price and yield (Finding 5). It is not a subspecies,
-    so it is proposed rather than folded in.
+  - **`rice_hybrid`** (now researched in `rice-hybrid.md`; gate passed 2026-12-18) — F1 hybrid rice (indica-indica and indica-japonica), a seed class
+    with its own seed-production chain, price and yield (Finding 5). It is not a subspecies, so it passed on farming system, propagation, range and hazards, not taxonomy.
 - **`rice_aromatic` (now researched in `rice-aromatic.md`; gate passed 2026-12-18):** a genome-wide
   study of over 1,000 accessions traces the aromatic group to hybridisation between local
   wild rice and domesticated **japonica** on the Indian subcontinent, with aus the earlier

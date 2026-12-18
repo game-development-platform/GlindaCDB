@@ -46,6 +46,28 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### rice_hybrid (2026-12-18)
+
+First research of `rice-hybrid.md`, promoted from PROPOSED after the distinctiveness check passed. Every source was read at search-snippet depth only.
+
+- [ ] **`rice_hybrid--f2-yield-loss`** (Open): yield of grain saved from a hybrid rice crop and re-sown (F2) against the F1.
+  - **Keywords:** hybrid rice F2 yield reduction farmer saved seed; segregation yield penalty hybrid rice.
+  - **Needs:** the size of the loss that makes farmers re-buy seed each season (Finding 1), now unquantified.
+- [ ] **`rice_hybrid--china-area-series`** (Online): official hybrid rice area, share and yield by year for China, and for India, Bangladesh, Vietnam and the Philippines.
+  - **Where:** China Ministry of Agriculture and Rural Affairs statistical yearbooks; FAO W8595T and later FAO hybrid rice reports; national seed-association sites that block scripts.
+  - **Needed for:** reconciling 18.5 Mha (63%), 12.8 Mha (41.4%), 16.7 and over 17 Mha for China (Finding 4).
+- [ ] **`rice_hybrid--cytoplasm-and-disease`** (Open): share of China's A lines by sterile cytoplasm (WA, HL, BT), and disease and pest response of hybrids against inbreds.
+  - **Keywords:** CMS-WA share hybrid rice A lines registered; hybrid rice cytoplasm diversification bacterial blight blast.
+  - **Needs:** Finding 3(c) and the Hazards bullet on single-cytoplasm dependence.
+- [ ] **`rice_hybrid--milling-and-seed-processing`** (Open): head-rice and whole-milling recovery of hybrid paddy against matched inbreds; mass yield and loss of drying, cleaning and packing F1 seed; seed-crop duration.
+  - **Keywords:** hybrid rice head rice recovery matched inbred; hybrid seed processing recovery percent cleaning grading.
+  - **Needs:** Finding 7 and the Uses and processing chain (yield fractions currently not sourced).
+- [ ] **`rice_hybrid--super-hybrid-series`** (Library): Chinese national super hybrid rice programme yield reports (about 10.5 to 16.5 t/ha 2000-2017; the 23 t/ha plot).
+  - **Where:** a peer-reviewed review or the programme's published yield-trial records; identified as news-level only so far (Finding 5).
+- [ ] **`rice_hybrid--seed-price-and-labour`** (Open): hybrid seed price per kg against inbred and seed-crop labour on a consistent base, by country.
+  - **Keywords:** hybrid rice seed price per kg Bangladesh India inbred comparison; hybrid seed production man-days per hectare survey.
+  - **Needs:** the "over four times" price and the 100-500 man-days/ha range (Finding 2, Estimates).
+
 ### rice_aus (2026-12-18)
 
 First research of `rice-aus.md`, promoted from PROPOSED after the distinctiveness check passed. Every source was read at search-snippet depth only.

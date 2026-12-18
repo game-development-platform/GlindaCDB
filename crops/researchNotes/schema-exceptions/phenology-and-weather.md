@@ -297,3 +297,13 @@ plain name with the cropID, doc and Finding.
     *SNORKEL2* and drives gibberellin-led internode elongation; stems reach several metres; non-deepwater rice
     stays short (and is submergence-tolerant instead, the opposite strategy).
 - **Possible home:** a "Plastic growth responses" line (trigger, response, size of change, cost).
+
+## 84 — A sterility or control system that weather can switch back
+
+- **Status:** OPEN (logged 2026-12-18).
+- **What doesn't fit:** "Weather response" has room for damage to yield, not for a cultivated genetic switch (male sterility, sex expression) that
+  holds only inside a temperature or day-length window, so a cold or hot spell turns the controlled line into a contaminant and spoils the seed lot.
+- **Seen in:**
+  - `rice_hybrid` (`rice-hybrid.md`, Finding 3): thermo-sensitive genic male sterile lines revert to fertile in cool weather (critical temperature needs to
+    be below about 24 °C), driven by cumulative effective low temperature rather than the daily mean; heat of about 35 °C at flowering cut seed-crop yield 60-80% in severe events.
+- **Possible home:** a "Control-system window" line: the switch, its threshold, the shape of the trigger (mean, cumulative, stage) and the consequence.

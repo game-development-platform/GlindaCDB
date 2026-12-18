@@ -186,6 +186,9 @@ plain name with the cropID, doc and Finding.
     ~2.3 t/ha, and the field-area ratio of A-line multiplication to seed production to commercial
     crop is ~1:50:6,000, so a seed system sets the crop's cost and yield premium (~6.7 against
     ~5.2 t/ha in China).
+  - `rice_hybrid` (`rice-hybrid.md`, Findings 1 and 2): the commercial crop is F1 only (saved grain segregates; the yield loss was not sourced);
+    the seed crop needs staggered sowing of the two parents, **100 m** (certified) or **200 m** (foundation) isolation, a **GA3** spray (about 250-300 g/ha)
+    and a **2 R : 12-14 A** row ratio, giving 0.95-2.95 t/ha of seed.
   - `rice_glutinous` (`rice-glutinous.md`, Finding 5): a **recessive product trait** needs isolation — non-waxy
     pollen is dominant, so an outcross shows as an off-type; outcrossing fell from ~1.1% at 2 m to ~0.02% at 600 m in
     Japanese trials, and happened only when heading dates differed by 11 days or less (none at 13+).
@@ -313,3 +316,14 @@ plain name with the cropID, doc and Finding.
     *SUB1A* submergence tolerance from an aus-type donor; *Pup1* is largely absent from irrigated varieties.
 - **Possible home:** a "Breeding value" line: trait, locus, donor cultivar, where the trait is missing.
 
+
+## 83 — A companion seed-production crop with its own yield, labour and hazards
+
+- **Status:** OPEN (logged 2026-12-18).
+- **What doesn't fit:** the template describes one crop, one yield and one labour figure. A crop whose commercial planting depends on a separate
+  crop grown only for seed (different parents, calendar, yield, labour, hazards and storage) has two sets of figures, and the area ratio between the
+  two (seed crop to commercial crop) is itself a quantity the downstream model needs.
+- **Seen in:**
+  - `rice_hybrid` (`rice-hybrid.md`, Findings 2 and 6): F1 seed crop about 2.3 t/ha (0.95-2.95 t/ha in trials), about 100-500 man-days/ha, area ratio
+    about 1:50:6,000 (A-line multiplication : seed production : commercial), seed germination below 70% within 6-12 months.
+- **Possible home:** a "Seed crop" block: parents, yield, labour, calendar, hazards, area ratio to the commercial crop, and the seed's shelf life.
