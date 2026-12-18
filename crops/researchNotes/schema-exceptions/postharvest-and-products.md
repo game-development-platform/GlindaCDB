@@ -299,3 +299,17 @@ plain name with the cropID, doc and Finding.
 - **Possible home:** a "Must remain viable" flag under "Storage" / the processing chain (the germination
   requirement, its grade threshold, and the handling it forces), distinct from propagation-seed viability
   (Entry 20). Would also cover other malting grains and any crop whose processing use needs live tissue.
+
+## 76 — A product that exists only because the plant carries a fungal infection
+
+- **Status:** OPEN (first Glinda doc 2026-12-17).
+- **What doesn't fit:** "Soil biology" takes symbiont dependence and "Hazards" takes disease, but nothing holds a case
+  where the **harvested product is itself a disease structure**: no infection means no product, the infection type sets
+  quality (edible or spore-filled), and the harvest must be timed before the fungus sporulates.
+- **Seen in:**
+  - `rice_wild` (`rice-wild.md`, Finding 4): *Zizania latifolia* (jiaobai) forms its edible stem gall only when infected
+    by the smut *Ustilago esculenta*; uninfected male plants flower and give no gall, the **mycelium type** gives the
+    white gall and the **teliospore type** a dark spore-filled one, and the gall is cut before sporulation (about
+    120-170 days after planting, weak).
+- **Possible home:** a "Required symbiont or infection" line under "Soil biology", with the infection type, how stock is
+  kept infected, and the harvest deadline.

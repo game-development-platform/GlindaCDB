@@ -164,6 +164,9 @@ plain name with the cropID, doc and Finding.
     pollination; date palm seasons rated down by more than 50 mm in a harvest month); seed lotus (rain or
     wind at the morning bee visits); maypop (top dies back each winter); mandarin, feijoa, raspberry,
     blackberry (different thresholds for tree, flower, fruit, cane and bud).
+  - `rice_wild` (`rice-wild.md`, Finding 7): wild-rice water depth is stage-specific (submerged, floating-leaf, aerial):
+    **under 10 cm or over 110 cm** and fast level changes cut production, deep water **drowns or uproots** early plants,
+    and K2 declines sooner in deep water than M1 or Johnson, so the threshold also varies by cultivar.
 - **Possible home:** let "Weather response" hold a list of rules, each with stage, organ, threshold,
   duration and effect.
 
@@ -198,6 +201,9 @@ plain name with the cropID, doc and Finding.
   0.6-2.1 m); Chinese water chestnut (turbid water shades emerging shoots); chuin (sown as the river
   falls and lifted before the next flood); cranberry (winter, late and harvest floods); strawberry and
   blueberry (sprinkling for frost protection).
+  - `rice_wild` (`rice-wild.md`, Finding 6): the water's **sulfate** (Minnesota 10 mg/L standard for wild-rice waters,
+    reduced to toxic sulfide in the sediment; extinction in mesocosms at 250 mg/L or more) and its **depth and level
+    stability** set whether a stand exists at all.
 - **Possible home:** extend "Water regime" with water temperature, flow, depth schedule, flood calendar,
   and non-evapotranspiration water uses.
 

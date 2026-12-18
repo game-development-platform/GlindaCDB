@@ -129,10 +129,12 @@ plain name with the cropID, doc and Finding.
 - **Status:** OPEN (imported 2026-11-24).
 - **What doesn't fit:** no bullet holds seed viability or storage class. Some seed dies when dried or
   within days; some lasts centuries.
-- **Seen in (imported):** wild rice, avocado, mangosteen, breadfruit (recalcitrant; must stay moist);
+- **Seen in (imported):** avocado, mangosteen, breadfruit (recalcitrant; must stay moist);
   lychee (viable 4-5 days); parsnip (one-year seed life); lotus (seed viable for centuries); edible canna
   (very hard, long-lived seed, claim hedged); chuin (pods smoked over the hearth or sealed with camphor and
   ash; pods picked by the lunar calendar against a seed beetle).
+  - `rice_wild` (`rice-wild.md`, Finding 5): *Z. palustris* seed is **desiccation-sensitive** (50% viability at 20% seed
+    water content; keep at 20-50%) and is stored **submerged at about 3 °C**; confirms the imported wild rice entry.
 - **Possible home:** a "Seed storage" line (orthodox, intermediate or recalcitrant; viability; farm
   storage practice).
 
@@ -152,6 +154,8 @@ plain name with the cropID, doc and Finding.
   *Mespilus* pomes whose double-dormancy seed pushes growers to grafting.
   - `rice_african` (`rice-african.md`, Finding 3 and 7): unimproved landraces keep the wild progenitor's **pronounced
     seed dormancy**, which fades a few months after maturity, so freshly harvested seed is not sown at once.
+  - `rice_wild` (`rice-wild.md`, Finding 5): intermediate to deep physiological dormancy; **at least 7 weeks** of cold
+    wet storage (germination 20% at 4 weeks, 76% at 7), natural 95% by 17 weeks, acid scarification little help.
 - **Possible home:** a "Seed treatment" line under "Establishment".
 
 ## 22 — Seed unit or seed size that sets labour

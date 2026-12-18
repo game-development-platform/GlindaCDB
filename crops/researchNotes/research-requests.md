@@ -46,6 +46,69 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### rice_wild (2026-12-17)
+
+First research of `rice-wild.md` (*Zizania* spp., mainly *Z. palustris*), a row under `rice.md` by common name only.
+Strong on the lake and paddy harvest, shatter and asynchronous ripening, seed dormancy, the sulfate limit, the Minnesota
+harvest law and the *Z. latifolia* gall. Every source was read at search-snippet depth only; there is no current
+production series and no per-step processing yield.
+
+- [ ] **`rice_wild--processing-yield`** (Open): mass fractions for knocking, drying, parching, hulling and winnowing, and the
+  spoilage deadline of green rice.
+  - **Keywords:** wild rice processing yield green rice finished rice percent; wild rice parching hulling recovery; green
+    wild rice storage time.
+  - **Needs:** the Uses chain and Finding 9, where only a "shrinks by half" anecdote was found.
+- [ ] **`rice_wild--umn-harvest-and-disease`** (Online): the University of Minnesota wild rice breeding and genetics pages
+  (harvesting techniques, diseases, nutritional profile).
+  - **Where:** wildricebreedingandgenetics.umn.edu (harvesting, diseases and nutrition PDFs).
+  - **Needed for:** Findings 8 and 9, the composition bullet and the labour bullet.
+- [ ] **`rice_wild--mn-extension-1982`** (Online): the Minnesota extension bulletin on wild rice (legislative library item
+  820772) in full.
+  - **Where:** lrl.mn.gov/docs/pre2003/other/820772.pdf.
+  - **Needed for:** the 50, 150-200 and 1,000 lb/acre yields in Finding 2.
+- [ ] **`rice_wild--sask-wild-rice`** (Online): the Saskatchewan Ministry of Agriculture wild rice guide in full.
+  - **Where:** saskatchewan.ca, wild rice specialty crop page.
+  - **Needed for:** the multi-pass harvest figures (Finding 3) and the 560 lb/acre record.
+- [ ] **`rice_wild--xie-2023-zizania-review`** (Online): Xie et al. (2023) review of *Zizania*, *Frontiers in Plant Science*,
+  doi 10.3389/fpls.2023.1183739.
+  - **Where:** frontiersin.org.
+  - **Needed for:** domestication, shattering genetics and *Z. latifolia* yield (Findings 1, 4).
+- [ ] **`rice_wild--mcgilp-2020-seed-storage`** (Online): McGilp et al. (2020) on storage conditions for cultivated northern
+  wild rice seed, *Seed Science Research*.
+  - **Where:** cambridge.org (Seed Science Research).
+  - **Needed for:** the 7-week and 20% to 76% figures in Finding 5, now from an abstract.
+- [ ] **`rice_wild--pastor-2017-sulfate`** (Online): Pastor et al. (2017), sulfate and sulfide on the life cycle of *Z.
+  palustris*, *Ecological Applications*.
+  - **Where:** eqb.state.mn.us copy of the paper.
+  - **Needed for:** the 250 mg/L result and the conflict with the Saskatchewan 105-575 mg/L growth (Finding 6).
+- [ ] **`rice_wild--ziibiwing-ricing`** (Online): the Saginaw Chippewa Ziibiwing Center "Ricing" document.
+  - **Where:** scit-nsn.gov/ziibiwing, "Ricing" PDF.
+  - **Needed for:** the Anishinaabe ritual block, where no rule beyond the prophecy and ceremonial meal was found.
+- [ ] **`rice_wild--fws-erss-manchurian-wildrice-2025`** (Online): US FWS ecological risk screening summary for Manchurian
+  wild rice (April 2025), and the EPPO Alert List article.
+  - **Where:** fws.gov and gd.eppo.int (article 7456).
+  - **Needed for:** Finding 10 and the Invasiveness bullet, read at snippet depth only.
+- [ ] **`rice_wild--area-yield-production`** (Open): current area, paddy yield and production of cultivated and lake wild rice
+  by region.
+  - **Keywords:** wild rice production pounds Minnesota California Saskatchewan NASS; cultivated wild rice yield lb/acre.
+  - **Needs:** Findings 1 and 2 and the Yield bullet, all from 1980s-1990s figures.
+- [ ] **`rice_wild--contaminants-ergot`** (Open): ergot (*Claviceps zizaniae*) and heavy-metal or arsenic content in harvested
+  wild rice grain.
+  - **Keywords:** wild rice ergot grain contamination; wild rice cadmium arsenic mercury; Zizania palustris sediment uptake.
+  - **Needs:** the Hazards bullets, where neither was found.
+- [ ] **`rice_wild--paddy-agronomy`** (Open): pollination, photoperiod, seed rate, spacing, pH, salinity and labour for
+  paddy wild rice.
+  - **Keywords:** wild rice paddy seeding rate; Zizania palustris photoperiod; wild rice paddy labour hours.
+  - **Needs:** the Pollination, Photoperiod, Establishment, Soil and Labor bullets.
+- [ ] **`rice_wild--jiaobai-yield-and-harvest`** (Library): Chinese agronomy literature on *jiaobai* (*Z. latifolia*) yield per
+  hectare, single- and double-crop systems, and harvest timing.
+  - **Where:** Chinese agricultural journals and databases (CNKI); check the title against the citation.
+  - **Needed for:** Finding 4, where only a harvest window fragment and one area figure were found.
+- [ ] **`rice_wild--anishinaabe-harvest-rules`** (Library): Anishinaabe ricing protocols (offerings, who may harvest, tool and
+  ceremony rules).
+  - **Where:** the "Those Who Watch Over the Wild Rice" guidebook (Minnesota) and tribal natural-resource office publications.
+  - **Needed for:** the Religious block rules.
+
 ### rice_african (2026-12-17)
 
 First research of `rice-african.md` (*Oryza glaberrima*), a child of `rice.md`. Strong on origin, the stress and

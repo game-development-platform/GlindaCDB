@@ -117,6 +117,8 @@ section files under [`schema-exceptions/`](schema-exceptions/):
 | 73 | A private trademark or single protected variety defines the marketable crop and dictates its production | OPEN | interactions-hazards-and-rules |
 | 74 | A harvested product that must stay alive to be usable | OPEN | postharvest-and-products |
 | 75 | A reproductive barrier to a sibling species that sets how the crop is bred | OPEN | reproduction-and-propagation |
+| 76 | A product that exists only because the plant carries a fungal infection | OPEN | postharvest-and-products |
+| 77 | The same crop supplied from wild stands and from fields under different rules | OPEN | stand-harvest-and-labour |
 
 ## Reviewed during the 2026-11-24 import and judged already covered
 

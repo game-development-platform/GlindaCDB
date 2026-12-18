@@ -20,7 +20,8 @@ No sanitized cereal crop files exist yet in this repository's `cereal/` subdirec
 | rice_upland | *Oryza sativa* (rainfed upland culture) | rice-upland.md | `rice`, `rice_glutinous`, `rice_japonica`, `rice_african` | 2026-12-17 | RESEARCHED |
 | rice_african | *Oryza glaberrima* | rice-african.md | `rice`, `rice_upland`, `rice_japonica`, `rice_floating` | 2026-12-17 | RESEARCHED |
 | rice_floating | *Oryza sativa* and *O. glaberrima* (deepwater and floating culture) |  | `rice`, `rice_african`, `rice_indica` |  | PROPOSED |
-| rice_wild | *Zizania spp.* |  | `rice` |  | OUT-OF-DATE |
+| rice_wild | *Zizania palustris* (grain); *Zizania* spp. | rice-wild.md | `rice`, `rice_african`, `rice_upland`, `rice_wild_water_bamboo` | 2026-12-17 | RESEARCHED |
+| rice_wild_water_bamboo | *Zizania latifolia* (jiaobai, gall vegetable) |  | `rice_wild`, `rice` |  | PROPOSED |
 | rice_aromatic | *Oryza sativa* (basmati/jasmine types) |  | `rice`, `rice_indica` |  | PROPOSED |
 | rice_aus | *Oryza sativa* (aus group) |  | `rice`, `rice_indica` |  | PROPOSED |
 | rice_hybrid | *Oryza sativa* (F1 hybrid rice) |  | `rice`, `rice_indica` |  | PROPOSED |

@@ -239,6 +239,9 @@ plain name with the cropID, doc and Finding.
   - `rice_african` (`rice-african.md`, Finding 3): unimproved *O. glaberrima* **shatters** (easy grain shedding kept
     from the wild progenitor), so grain is lost before harvest; two accessions (TOG 12303, TOG 9300) resist it and
     the loss is a named reason farmers drop the crop.
+  - `rice_wild` (`rice-wild.md`, Findings 2 and 3): wild-rice grain **shatters** as it ripens and the earliest seed drops
+    before later seed is ready, so a stand is harvested at least four times over 15-30 days; nonshattering cultivars
+    (K2, M1, Johnson) raised paddy yield from about 50 to about 1,000 lb/acre.
 - **Possible home:** a "Deterioration on the plant" line under "Harvest stages / windows".
 
 ## 39 — Disorders in the field from water or nutrient swings, and rain cracking
@@ -300,3 +303,16 @@ plain name with the cropID, doc and Finding.
     thorns downgrade otherwise-sound fruit and raise harvest labour.
 - **Possible home:** a "Harvest hazards to the product" note under "Labor" or "Harvest stages / windows":
   the structural feature, the damage it causes, and the handling it forces.
+
+## 77 — The same crop supplied from wild stands and from fields under different rules
+
+- **Status:** OPEN (first Glinda doc 2026-12-17).
+- **What doesn't fit:** "Harvest pattern" and "Establishment" assume one production system. Some crops are supplied at the
+  same time by a **managed wild or lake stand** (set by season, tool and licence rules, tribal rights and the stand's own
+  regeneration) and by **bred, planted fields** with a different yield, shatter behaviour and cost, and the two share a
+  market, so the supply is split between them.
+- **Seen in:**
+  - `rice_wild` (`rice-wild.md`, Findings 1-2): natural lake stands (about 50 lb/acre, a licensed hand harvest) and
+    paddies (about 1,000 lb/acre with nonshattering cultivars) both supply wild rice, and one source puts 60-90% of supply
+    from cultivated fields, with Canada largely lake-harvested.
+- **Possible home:** a "Supply systems" line under "Harvest pattern" (each system, its yield, its rules and its share).

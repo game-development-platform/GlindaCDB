@@ -262,6 +262,10 @@ plain name with the cropID, doc and Finding.
     coontie (wild-digging permit); American lotus (collecting limits where it is endangered or
     threatened); maca (export ban on propagation material); arrowhead (a related species is a US federal
     noxious weed; corms move only under permit).
+  - `rice_wild` (`rice-wild.md`, Hazards): a **harvest-season and method law** for natural stands: Minnesota allows
+    15 August-30 September, 9 a.m.-3 p.m., hand-held wooden flails of at most 30 in and 1 lb, boats of at most 18 ft or
+    36 in wide, no mechanical harvest, no unripe (green) harvest, licensed, tribal members exempt, fine up to $1,000;
+    plus the **10 mg/L sulfate water standard** and the EPPO and US FWS listings of *Z. latifolia*.
 - **Possible home:** a "Legal limits" line, separate from biosecurity and IP.
 
 ## 65 — Religious and cultural rules and uses
@@ -300,6 +304,9 @@ plain name with the cropID, doc and Finding.
   - `rice_african` (`rice-african.md`, Religious block): Jola (*Awasena*) hold African rice **sacred**, a gift of
     Emitai, with the rule that the species must **always be planted**; Suriname Maroons use the unmilled grain in
     baths, ancestor offerings, **sprinkled on newly cut fields before burning**, and cooked at funerals.
+  - `rice_wild` (`rice-wild.md`, Religious block): Anishinaabe hold *manoomin* **sacred**, the "food that grows on water"
+    of the westward prophecy, with a ceremonial meal on the first harvest day, rice dancing, return to the same bed each
+    year and reciprocal re-seeding of beds; specific rules not sourced.
 - **Possible home:** a "Religious and cultural use" line under "Uses and processing", with any production
   rules noted under the bullet they affect.
 
