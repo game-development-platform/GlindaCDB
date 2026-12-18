@@ -114,6 +114,9 @@ plain name with the cropID, doc and Finding.
   (curing improves keeping and quality); persimmon tannin, *kakishibu* (aged 1-3 years).
   - `rice_aromatic` (`rice-aromatic.md`, Finding 4): **aged basmati** elongates more on cooking and is the trade grade; the same months of
     storage lower aroma, so ageing raises one quality and lowers another; the commercial ageing period was not sourced.
+  - `rice_risotto` (`rice-risotto.md`, Finding 6): Carnaroli and other risotto rice is sold **aged** 12 months to
+    several years in silos, said to make the grain hold shape and absorb more liquid; all claims are from sellers,
+    with no independent measurement (snippet only).
 - **Possible home:** a note under "Storage" or the processing chain (ageing period and value change).
 
 ## 44 — Very long keeping without cold storage
@@ -221,6 +224,9 @@ plain name with the cropID, doc and Finding.
 - **What doesn't fit:** "Composition" gives amounts, not structure. Starch granule size changes how a
   starch settles and gels, and so what it is used for.
 - **Seen in:**
+  - `rice_risotto` (`rice-risotto.md`, Finding 1): the class is set by a **white-belly** opacity on one lateral
+    face of the kernel (against the white **core** of Spanish pearled and sake rice), tied to creaminess and to
+    breakage in milling (snippet only).
   - `wheat` (`wheat.md`, Finding 4): the end-use class is set by **structural** grain traits, not the
     composition figure — **grain hardness** and **gluten (gliadin+glutenin) strength**, not protein
     percentage alone, decide whether a wheat becomes bread flour (hard, strong gluten), pasta semolina

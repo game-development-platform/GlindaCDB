@@ -38,7 +38,8 @@ subspecies is in `rice-indica.md`. **This doc covers only what is specific to ja
     `rice-sake.md`.
   - **`rice_risotto`** — Italian risotto types (Arborio, Carnaroli). Italian trade classes them as
     long-grain "A" risotto types [9]; **whether they sit inside japonica was not confirmed here**, so this
-    is a flag, not a claim.
+    is a flag, not a claim. **Promoted and researched 2026-12-18** (gate passed): see `rice-risotto.md`. It
+    places them in japonica (subgroup still inferred) and defines the class by a white-belly grain.
 - **Cross-links:** `rice_glutinous` (the waxy *wx* allele; many glutinous cultivars are japonica-type),
   `rice_aromatic` (genome studies trace it to a japonica cross, see `rice-indica.md`), `rice_upland`
   (tropical japonica is a common upland type; not sourced here) and `rice_indica` are sibling rows and
@@ -230,7 +231,7 @@ paddy against a national figure of unstated basis), so the gap is indicative onl
 - **Seed dormancy and pre-harvest sprouting** in japonica were not found.
 - **Cadmium limits for rice** (Codex, EU, China, Japan) and how they apply by subspecies. Not sourced.
 - **Photoperiod, duration, salinity and pH** for japonica were not sourced.
-- **Decisions needed:** the proposed `rice_risotto` row (`rice_tropical_japonica` and `rice_sake` are now researched).
+- **Decisions needed:** (none open: `rice_tropical_japonica`, `rice_sake` and `rice_risotto` are now researched).
 - **Source conflicts:** japonica's world share (8.8% area / 14.2% output [3] against ~10% of trade in
   `rice-indica.md`), and cooking-water ratio (1:1.1-1.2 against 5:4) [16]; both unresolved.
 

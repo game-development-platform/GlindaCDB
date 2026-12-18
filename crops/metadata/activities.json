@@ -845,7 +845,8 @@
         "rice_japonica",
         "rice_glutinous",
         "rice_aromatic",
-        "rice_sake"
+        "rice_sake",
+        "rice_risotto"
       ],
       "note": "Surfaced by barley research (pot and pearl barley). No accepted id covers abrasive pearling/polishing of a whole kernel: dehull_grain pops the loose glumes off hulled wheats to free the kernel, mill_dry grinds to flour/meal, and trim_grade sorts/grades - none abrades hull+bran off a whole grain to whiten/round it. Will also apply to polished rice. Awaiting review."
     },
@@ -914,7 +915,8 @@
       "description": "Hold dried grain for months so that its cooking quality changes (for example, basmati elongating more) before sale.",
       "status": "proposed",
       "seenIn": [
-        "rice_aromatic"
+        "rice_aromatic",
+        "rice_risotto"
       ],
       "note": "Deliberate ageing is a value-adding step whose point is the change itself, and which also loses aroma (rice-aromatic.md, Finding 4). Closest accepted id is store_produce (holding produce under controlled conditions), rejected because it treats storage as preserving quality; dry_produce and cure_produce do not fit either. Period and yield not sourced."
     },

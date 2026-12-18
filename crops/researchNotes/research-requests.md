@@ -2487,6 +2487,36 @@ only, and yield by region, planted area, the grading rules and the sake mass bal
   - **Where:** Japanese breeding-history monographs and the NARO plant genetic resources database (gene.affrc.go.jp).
   - **Needs:** the 60% Omachi claim is one trade source.
 
+### rice_risotto (2026-12-18)
+
+First research of `rice-risotto.md` (Italian long-A risotto rice: Arborio, Carnaroli), promoted from `PROPOSED`
+after the distinctiveness gate passed. Strong on the white-belly grain trait, the Po-valley paddy system, EU
+milling benchmarks and protected names; every source was read at search-snippet depth only, and variety-specific
+yield, amylose, subgroup placement, ageing and the mass balance were not reached.
+
+- [ ] **`rice_risotto--ente-risi-variety-data`** (Online): variety-level area, yield, heading date, height and
+  lodging for Carnaroli, Arborio, Baldo and Roma, and their pedigrees.
+  - **Where:** Ente Nazionale Risi (enterisi.it) variety registry, *RiceNews* and the Castello d'Agogna research
+    centre variety trials.
+  - **Needed for:** the Yield, Cultivars and Days-to-bearing lines and Finding 3.
+- [ ] **`rice_risotto--amylose-and-gelatinisation`** (Open): measured amylose, gelatinisation temperature and
+  cooking-quality values for Arborio, Carnaroli, Baldo and Roma on one method.
+  - **Keywords:** Simonelli physicochemical Italian rice varieties amylose; Carnaroli Arborio amylose apparent; risotto
+    rice RVA gelatinisation.
+  - **Needs:** Finding 2 has sources that disagree by a factor of two for Arborio.
+- [ ] **`rice_risotto--genomic-subgroup`** (Open): whether Arborio and Carnaroli fall in temperate or tropical
+  japonica in a genome-wide panel.
+  - **Keywords:** Italian rice germplasm population structure temperate japonica; Arborio Carnaroli SNP panel.
+  - **Needs:** the Naming and scope subgroup, currently an inference.
+- [ ] **`rice_risotto--ageing-study`** (Open): independent measurements of how silo ageing changes cooking quality
+  and the commercial ageing period.
+  - **Keywords:** aged rice storage starch pasting cooking quality Carnaroli; riso invecchiato.
+  - **Needs:** Finding 6 rests on seller claims only.
+- [ ] **`rice_risotto--milling-mass-balance`** (Open): husk, bran, broken-grain and head-rice fractions from
+  paddy to *superfino* by variety, and the spoilage limits for paddy, milled and cooked rice.
+  - **Keywords:** resa alla lavorazione riso risone Carnaroli; Italian rice mill by-products bran broken.
+  - **Needs:** Finding 5 and the Chain have only an EU benchmark.
+
 ### Backlog from docs already committed
 
 - [ ] **`lychee--isenberg-2016`** (Online): Isenberg, Carter, Hayes and others,

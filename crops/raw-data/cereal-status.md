@@ -29,7 +29,8 @@ No sanitized cereal crop files exist yet in this repository's `cereal/` subdirec
 | rice_hybrid | *Oryza sativa* (F1 hybrid rice) | rice-hybrid.md | `rice`, `rice_indica`, `rice_aus`, `rice_hybrid_seed`, `rice_ratoon` | 2026-12-18 | RESEARCHED |
 | rice_tropical_japonica | *Oryza sativa* subsp. *japonica* (tropical group) | rice-tropical-japonica.md | `rice`, `rice_japonica`, `rice_upland`, `rice_glutinous`, `rice_aromatic`, `rice_ratoon`, `rice_rojo` | 2026-12-18 | RESEARCHED |
 | rice_sake | *Oryza sativa* subsp. *japonica* (sake-brewing cultivars, *shuzo kotekimai*) | rice-sake.md | `rice`, `rice_japonica`, `rice_glutinous` | 2026-12-18 | RESEARCHED |
-| rice_risotto | *Oryza sativa* (Arborio/Carnaroli types; subspecies unconfirmed) |  | `rice`, `rice_japonica` |  | PROPOSED |
+| rice_risotto | *Oryza sativa* (Italian long-A risotto types: Arborio, Carnaroli; japonica, subgroup inferred) | rice-risotto.md | `rice`, `rice_japonica`, `rice_sake`, `rice_bomba` | 2026-12-18 | RESEARCHED |
+| rice_bomba | *Oryza sativa* (Spanish pearled white-core paella rice: Bomba, Montsianell) |  | `rice`, `rice_japonica`, `rice_risotto` |  | PROPOSED |
 | rice_glutinous_black | *Oryza sativa* (black/pigmented glutinous types) |  | `rice`, `rice_glutinous`, `rice_pigmented` |  | PROPOSED |
 | rice_pigmented | *Oryza sativa* (red/black bran) |  | `rice` |  | PROPOSED |
 | rice_boro | *Oryza sativa* (dry-season irrigated ecotype of Bangladesh and Assam; overlaps the aus group genetically) |  | `rice`, `rice_aus`, `rice_indica` |  | PROPOSED |

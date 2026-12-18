@@ -347,6 +347,8 @@ plain name with the cropID, doc and Finding.
   - `rice_sake` (`rice-sake.md`, Findings 4 and 5): brewing brown rice is inspected and graded as its own class;
     Hyogo is the home district of Yamada Nishiki and Omachi is about 95% Okayama-grown, with a brewer-reported
     price premium (30% or more) for top-grade rice; a district grade ("Special A") was not found (snippet only).
+  - `rice_risotto` (`rice-risotto.md`, Finding 7): the Delta del Po PGI lists Arborio, Carnaroli and Baldo groups
+    and their newer cultivars; the Baraggia PDO is tied to a named Piedmont plain (snippet only).
   - Imported: bergamot (protected origin; microclimate); arrowhead (a geographic indication, with intact
     sprouts as a grade).
   - `rice_aromatic` (`rice-aromatic.md`, Finding 5): basmati (Indian GI since 2016 for seven states; EU PGI applications by India and Pakistan, disputed)
