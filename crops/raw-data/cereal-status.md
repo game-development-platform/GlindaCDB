@@ -27,14 +27,15 @@ No sanitized cereal crop files exist yet in this repository's `cereal/` subdirec
 | rice_aromatic | *Oryza sativa* (aromatic group: basmati/jasmine types) | rice-aromatic.md | `rice`, `rice_indica`, `rice_japonica`, `rice_glutinous`, `rice_aus` | 2026-12-18 | RESEARCHED |
 | rice_aus | *Oryza sativa* (aus group) | rice-aus.md | `rice`, `rice_indica`, `rice_aromatic`, `rice_boro`, `rice_upland`, `rice_floating` | 2026-12-18 | RESEARCHED |
 | rice_hybrid | *Oryza sativa* (F1 hybrid rice) | rice-hybrid.md | `rice`, `rice_indica`, `rice_aus`, `rice_hybrid_seed`, `rice_ratoon` | 2026-12-18 | RESEARCHED |
-| rice_tropical_japonica | *Oryza sativa* subsp. *japonica* (tropical group) |  | `rice`, `rice_japonica` |  | PROPOSED |
+| rice_tropical_japonica | *Oryza sativa* subsp. *japonica* (tropical group) | rice-tropical-japonica.md | `rice`, `rice_japonica`, `rice_upland`, `rice_glutinous`, `rice_aromatic`, `rice_ratoon`, `rice_rojo` | 2026-12-18 | RESEARCHED |
 | rice_sake | *Oryza sativa* (sake-brewing cultivars) |  | `rice`, `rice_japonica` |  | PROPOSED |
 | rice_risotto | *Oryza sativa* (Arborio/Carnaroli types; subspecies unconfirmed) |  | `rice`, `rice_japonica` |  | PROPOSED |
 | rice_glutinous_black | *Oryza sativa* (black/pigmented glutinous types) |  | `rice`, `rice_glutinous`, `rice_pigmented` |  | PROPOSED |
 | rice_pigmented | *Oryza sativa* (red/black bran) |  | `rice` |  | PROPOSED |
 | rice_boro | *Oryza sativa* (dry-season irrigated ecotype of Bangladesh and Assam; overlaps the aus group genetically) |  | `rice`, `rice_aus`, `rice_indica` |  | PROPOSED |
 | rice_hybrid_seed | *Oryza sativa* (F1 hybrid seed-production crop: A-line female and R-line male) |  | `rice_hybrid`, `rice_indica` |  | PROPOSED |
-| rice_ratoon | *Oryza sativa* (ratoon / second-harvest rice; hybrid ratoon figures found, practice applies to inbreds too) |  | `rice`, `rice_hybrid` |  | PROPOSED |
+| rice_ratoon | *Oryza sativa* (ratoon / second-harvest rice; hybrid ratoon figures found, practice applies to inbreds too) |  | `rice`, `rice_hybrid`, `rice_tropical_japonica` |  | PROPOSED |
+| rice_rojo | *Oryza sativa* (Rojo group of Madagascar; atypical group from indica-aus × bulu japonica recombination) |  | `rice`, `rice_tropical_japonica`, `rice_japonica`, `rice_indica`, `rice_aus` |  | PROPOSED |
 | maize | *Zea mays* |  |  |  | OUT-OF-DATE |
 | maize_dent | *Zea mays indentata* |  | `maize` |  | OUT-OF-DATE |
 | maize_sweet | *Zea mays saccharata* |  | `maize` |  | OUT-OF-DATE |

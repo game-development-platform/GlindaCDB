@@ -97,6 +97,8 @@ plain name with the cropID, doc and Finding.
     seasons); porang; witloof chicory (field roots then forced in the dark); maca, ahipa, jicama, salsify
     (selected roots replanted for seed); chuin (the root top replanted after harvest flowers and seeds but
     forms no new root); lowbush blueberry (prune year then crop year).
+  - `rice_tropical_japonica` (`rice-tropical-japonica.md`, Finding 3 and Harvest stages): the southern US long-grain crop is **ratooned** (about 50-75% of Texas
+    acres): a second harvest from the same planting, 5.90-6.53 t/ha in a Texas trial, only possible if the main crop is cut early (Louisiana: before about 15 August) and fed 75-99 kg N/ha straight after.
 - **Possible home:** a "Production cycle" line: phases, where each happens, and its length.
 
 ## 32 — Harvests on one plant that compete or exclude each other

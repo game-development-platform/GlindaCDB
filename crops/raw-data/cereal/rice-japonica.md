@@ -30,7 +30,8 @@ subspecies is in `rice-indica.md`. **This doc covers only what is specific to ja
   northeast's rice area rose from 11% in 1980 to 29% by 2000 [3].
 - **Newly proposed rows (not researched this pass):**
   - **`rice_tropical_japonica`** — the tropical subgroup, with its own geography, *Wx* allele
-    and lower grain cadmium than temperate japonica [2][8].
+    and lower grain cadmium than temperate japonica [2][8]. **Promoted and researched 2026-12-18** (gate passed): see
+    `rice-tropical-japonica.md`. The two groups differ in more than cadmium: the tropical group is the southern US long-grain crop and the upland type.
   - **`rice_sake`** — brewing rice (*shuzo kotekimai*, e.g. Yamada Nishiki): a cultivar class with large
     kernels, a heavy polishing ratio, its own grade law and a fermented-beverage chain (Finding 6). Only
     about 1% of Japan's rice is sake rice [7].
@@ -228,7 +229,7 @@ paddy against a national figure of unstated basis), so the gap is indicative onl
 - **Seed dormancy and pre-harvest sprouting** in japonica were not found.
 - **Cadmium limits for rice** (Codex, EU, China, Japan) and how they apply by subspecies. Not sourced.
 - **Photoperiod, duration, salinity and pH** for japonica were not sourced.
-- **Decisions needed:** the proposed `rice_tropical_japonica`, `rice_sake` and `rice_risotto` rows.
+- **Decisions needed:** the proposed `rice_sake` and `rice_risotto` rows (`rice_tropical_japonica` is now researched).
 - **Source conflicts:** japonica's world share (8.8% area / 14.2% output [3] against ~10% of trade in
   `rice-indica.md`), and cooking-water ratio (1:1.1-1.2 against 5:4) [16]; both unresolved.
 

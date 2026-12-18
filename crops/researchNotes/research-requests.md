@@ -46,6 +46,29 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### rice_tropical_japonica (2026-12-18)
+
+First research of `rice-tropical-japonica.md`, promoted from PROPOSED after the distinctiveness check passed. Every source was read at search-snippet depth only.
+
+- [ ] **`rice_tropical_japonica--area-and-yield-by-country`** (Open): area, share and yield of tropical japonica in the US, Indonesia, Brazil, Madagascar and Africa.
+  - **Keywords:** tropical japonica share of rice area world; bulu javanica area Indonesia; Latin America tropical japonica upland irrigated share.
+  - **Needs:** a world or regional share and non-US yields (Open research questions; Findings 1, 6 and 10).
+- [ ] **`rice_tropical_japonica--us-long-grain-amylose`** (Online): apparent-amylose range and gel-consistency figures for US long-grain cultivars by *Waxy* allele.
+  - **Where:** Ayres et al. 1997, *Crop Science* (US *Waxy* microsatellite pedigree study); USDA-ARS Dale Bumpers National Rice Research Center publications; sites that block scripts.
+  - **Needed for:** Finding 4, where the FAO survey contradicts itself.
+- [ ] **`rice_tropical_japonica--ratoon-ratio-and-main-crop`** (Online): main-crop and ratoon yields from the same Texas and Louisiana trials.
+  - **Where:** Eagle Lake, Texas ratoon study, *Journal of Integrative Agriculture* 2021; LSU AgCenter Rice Research Station annual reports (2009 and later).
+  - **Needed for:** Finding 3; the ratio of ratoon to main yield and the cutoff dates.
+- [ ] **`rice_tropical_japonica--delayed-flood-water-use`** (Library): water applied (inches or m3/ha) in Arkansas and Louisiana delayed-flood rice.
+  - **Where:** University of Arkansas Division of Agriculture, *Arkansas Rice Production Handbook* MP192 (water-management chapter); full text.
+  - **Needed for:** the Water use line.
+- [ ] **`rice_tropical_japonica--bulu-classification`** (Open): whether Indonesian bulu (javanica) varieties are all tropical japonica, with their yield, duration and market.
+  - **Keywords:** bulu javanica rice tropical japonica genotyping Indonesia; padi bulu yield duration.
+  - **Needs:** the Name-conflict note and Indonesian data (Naming and scope).
+- [ ] **`rice_tropical_japonica--booting-cold-and-heat`** (Open): booting-stage cold threshold and heat-chalk response of tropical japonica against temperate japonica.
+  - **Keywords:** tropical japonica booting stage cold sterility threshold; tropical japonica heat tolerance chalk.
+  - **Needs:** Finding 7 and the Weather response line, now missing for the group.
+
 ### rice_hybrid (2026-12-18)
 
 First research of `rice-hybrid.md`, promoted from PROPOSED after the distinctiveness check passed. Every source was read at search-snippet depth only.

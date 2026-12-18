@@ -218,6 +218,7 @@ plain name with the cropID, doc and Finding.
   mustard (cadmium uptake); arrowroot (lead arsenate left in the soil from past spraying).
   - `rice_aromatic` (`rice-aromatic.md`, Finding 7): white basmati from California, India and Pakistan had about half the inorganic arsenic of most
     other rice in one 2014 US survey (brown basmati about a third less); the explanation offered was soil, not the cultivar.
+  - `rice_tropical_japonica` (`rice-tropical-japonica.md`, Hazards): South Central US long-grain rice carried more arsenic (about 41% more than California in a 2007 survey) and Texas the most cadmium; flooding lowers cadmium and raises arsenic. Region and grain type are confounded, so the subspecies effect is not isolated (snippet only).
 - **Possible home:** a "Site contamination" line under "Hazards" or "Soil".
 
 ## 63 — Growing or storage conditions that raise a toxin
