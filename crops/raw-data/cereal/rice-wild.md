@@ -252,8 +252,8 @@ restore beds [9][16].
 - **Sulfate conflict:** 10 mg/L standard against 105-575 mg/L growth in Saskatchewan (Finding 6). Unresolved.
 - **Pollination, photoperiod, seed rate, spacing, labour** for *palustris* paddy culture. Not sourced.
 - **Ergot in harvested grain** and **heavy-metal uptake**. Not found.
-- ***Z. latifolia* yield, harvest labour and the infection mechanism** by variety; whether it is a separate row
-  (`rice_wild_water_bamboo`) is proposed, **not decided**.
+- ***Z. latifolia* yield, harvest labour and the infection mechanism** by variety; the separate row `rice_wild_water_bamboo`
+  is now researched (`rice-wild-water-bamboo.md`).
 - **Anishinaabe harvest rules** beyond the prophecy and the ceremonial meal.
 - **Identified, not yet read:** the UMN wild rice breeding and genetics pages (harvesting, diseases, nutrition profile); the
   1982 Minnesota extension bulletin (820772) in full; the NASA record on *Z. palustris* environment effects; the

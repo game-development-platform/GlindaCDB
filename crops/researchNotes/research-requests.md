@@ -83,7 +83,7 @@ First research of `rice-hybrid-seed.md`, promoted from PROPOSED after the distin
   - **Needs:** Finding 3 and E5.
 - [ ] **`rice_hybrid_seed--a-line-multiplication-yield`** (Open): yield, labour and calendar of A-line multiplication against the maintainer line.
   - **Keywords:** male sterile line multiplication yield maintainer rice; A line seed yield t/ha.
-  - **Needs:** the proposed row `rice_a_line_multiplication`.
+  - **Needs:** the foundation tier of `rice_hybrid_seed` (the row `rice_a_line_multiplication` was rejected at the gate, 2026-12-19).
 - [ ] **`rice_hybrid_seed--seed-crop-labour-water-duration`** (Open): man-days, irrigation water and days to harvest of the seed crop on a consistent base.
   - **Needs:** Agronomic data (labour, water use, duration: not sourced).
 - [ ] **`rice_hybrid_seed--male-parent-grain-fate`** (Open): what happens to the male parent's grain after it is harvested and removed, and its value.
@@ -571,7 +571,7 @@ yield by region, sake mass balance and current cold-tolerance figures were not r
 - [ ] **`rice_japonica--arborio-subspecies`** (Open): whether Arborio and Carnaroli are japonica, and Italian
   area, yield and classes (Ente Risi).
   - **Keywords:** Arborio japonica; Ente Risi varietà classificazione; Italian rice area by class.
-  - **Needs:** the proposed `rice_risotto` row's subspecies placement.
+  - **Needs:** the subspecies placement of `rice_risotto` (now researched, `rice-risotto.md`).
 
 ### rice_indica (2026-12-17)
 

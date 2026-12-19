@@ -1,6 +1,6 @@
 # cereal crop status
 
-No sanitized cereal crop files exist yet in this repository's `cereal/` subdirectory. The rows below are sourced from the private source project's own crop-tracking index, which has a first-pass write-up for every row except Sorghum (which also has an in-game implementation) — but that research was done under a legacy, pre-repo format and has never been transcribed into a public-ready file, so every row is marked OUT-OF-DATE rather than LISTED.
+Cereal progress as of 2026-12-19: **the wheat group (9 rows), barley, rye, triticale and the whole rice group (29 rows) are researched** (40 rows `RESEARCHED`; the rice group has 28 researched rows plus `rice_a_line_multiplication`, which is `REJECTED` and folded into `rice-hybrid-seed.md`). No rice row is `PROPOSED`. The remaining 26 rows (maize, sorghum, oats, millets, teff, amaranth, buckwheat, quinoa, canary seed, kernza and others) are sourced from the private source project's crop-tracking index, whose research was done under a legacy, pre-repo format and has never been transcribed into a public-ready file, so they are marked `OUT-OF-DATE` rather than `LISTED`.
 
 | cropID | Scientific name | Raw data file name | Related crops | Date of last update | Status |
 |---|---|---|---|---|---|
@@ -13,7 +13,7 @@ No sanitized cereal crop files exist yet in this repository's `cereal/` subdirec
 | wheat_spelt | *Triticum spelta* | wheat-spelt.md | `wheat`, `wheat_bread`, `wheat_emmer`, `wheat_einkorn` | 2026-12-07 | RESEARCHED |
 | wheat_khorasan | *Triticum turanicum* | wheat-khorasan.md | `wheat`, `wheat_durum` | 2026-12-07 | RESEARCHED |
 | wheat_club | *Triticum compactum* | wheat-club.md | `wheat`, `wheat_bread`, `wheat_spelt` | 2026-12-08 | RESEARCHED |
-| rice | *Oryza sativa* | rice.md | `rice_indica`, `rice_japonica`, `rice_glutinous`, `rice_upland`, `rice_african`, `rice_wild`, `rice_aromatic`, `rice_pigmented`, `rice_aus`, `rice_hybrid`, `rice_tropical_japonica`, `rice_sake`, `rice_risotto` | 2026-12-17 | RESEARCHED |
+| rice | *Oryza sativa* | rice.md | `rice_indica`, `rice_japonica`, `rice_glutinous`, `rice_upland`, `rice_african`, `rice_floating`, `rice_wild`, `rice_aromatic`, `rice_pigmented`, `rice_aus`, `rice_hybrid`, `rice_tropical_japonica`, `rice_sake`, `rice_risotto`, `rice_bomba`, `rice_weedy`, `rice_njavara`, `rice_highland_cold`, `rice_boro`, `rice_hybrid_seed`, `rice_ratoon`, `rice_perennial`, `rice_rojo` | 2026-12-19 | RESEARCHED |
 | rice_indica | *Oryza sativa indica* | rice-indica.md | `rice`, `rice_japonica`, `rice_aus`, `rice_hybrid`, `rice_aromatic` | 2026-12-17 | RESEARCHED |
 | rice_japonica | *Oryza sativa japonica* | rice-japonica.md | `rice`, `rice_indica`, `rice_tropical_japonica`, `rice_sake`, `rice_risotto`, `rice_bomba`, `rice_glutinous`, `rice_aromatic` | 2026-12-17 | RESEARCHED |
 | rice_glutinous | *Oryza sativa var. glutinosa* | rice-glutinous.md | `rice`, `rice_japonica`, `rice_indica`, `rice_upland`, `rice_aromatic`, `rice_glutinous_black` | 2026-12-17 | RESEARCHED |

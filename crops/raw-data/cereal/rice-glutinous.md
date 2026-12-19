@@ -35,7 +35,7 @@ specific to the glutinous (waxy) type.**
   in `rice-indica.md`), `rice_pigmented` (non-waxy red and black bran; black glutinous rice is `rice_glutinous_black`, `rice-glutinous-black.md`), `rice_sake`
   (some sake brewing uses glutinous rice for specific steps; not sourced) and **Job's tears** (*Coix*), which
   also has waxy forms (a different genus, not a rice row).
-- **Newly proposed rows (not researched this pass):**
+- **Newly proposed rows (now researched):**
   - **`rice_glutinous_black`** — pigmented waxy rice (e.g. Khao Niew Dam, a Thai black glutinous rice named
     in a Chiang Mai highland-lowland study [5]); gate passed and researched 2026-12-18 in
     `rice-glutinous-black.md` (whole-grain-only product, pigment lost in milling and cooking, own markets).

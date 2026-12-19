@@ -135,6 +135,7 @@ section files under [`schema-exceptions/`](schema-exceptions/):
 | 91 | Grower paid under a company contract with a price and expected yield set before sowing | OPEN | stand-harvest-and-labour |
 | 92 | Time of day of flower opening must match between two parent lines | OPEN | phenology-and-weather |
 | 93 | A second harvest whose size depends on how the first was taken | OPEN | stand-harvest-and-labour |
+| 94 | Genetic group whose trait is inferred from genome content, not measured | OPEN | reproduction-and-propagation |
 
 ## Reviewed during the 2026-11-24 import and judged already covered
 

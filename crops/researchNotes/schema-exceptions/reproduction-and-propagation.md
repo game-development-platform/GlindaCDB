@@ -349,7 +349,7 @@ plain name with the cropID, doc and Finding.
   - `rice_pigmented` (`rice-pigmented.md`, Findings 1 and 4): white rice is the *rc* mutant, red is dominant, and weedy red rice and Camargue red rice both carry functional *Rc*.
 - **Possible home:** a "Genetic basis of the trait" line under Pollination, stating which allele is ancestral and whether the trait is dominant over the commodity form.
 
-## Genetic group whose trait is inferred from genome content, not measured
+## 94 — Genetic group whose trait is inferred from genome content, not measured
 
 - **Status:** OPEN (logged 2026-12-19).
 - **What doesn't fit:** the template has stress-tolerance fields that expect a measured response. For a group whose value is a trait inferred from genome content (enriched cold-acclimation genes, 78.5-fold) and its habitat elevation, there is no field to mark "inferred, not measured", and elevation of the group's accessions has no field of its own.

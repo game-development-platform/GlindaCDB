@@ -40,7 +40,7 @@ tropical group.**
 - **Name conflict.** *Javanica* (the older name) is not a formal species or subspecies today. Indonesian bulu
   rices are described as javanica and (in one study) as tropical japonica, but one search did not confirm that
   every bulu variety falls inside the tropical group [1].
-- **Newly proposed rows (not researched this pass):**
+- **Newly proposed rows (now researched):**
   - **`rice_rojo`** (gate run 2026-12-19: PASSED; now `rice-rojo.md`) — the *Rojo* group of Madagascar, an atypical, genetically separate Malagasy *O. sativa* group
     found mostly on the central high plateaux, from recombination between indica-aus admixes and bulu-type
     japonica; a cold-tolerance resource for tropical highlands (Finding 6) [5].
@@ -215,7 +215,7 @@ with Arkansas long-grain area the smallest since 1977/78 [19].
 - **Delayed-flood water use** (inches or m³/ha) for Arkansas and Louisiana. Request filed.
 - **Cultivar-level US long-grain yields and traits** (Cypress, Katy and later releases). Not returned by search.
 - **NPT outcome**: yield of the new-plant-type lines. Not sourced.
-- **Decisions needed:** whether the US long-grain ratoon system should drive `rice_ratoon`.
+- **Decisions needed:** none open. `rice_ratoon` and `rice_rojo` are researched (`rice-ratoon.md`, `rice-rojo.md`).
 - **Source conflicts:** FAO survey on US amylose (intermediate versus low) [13]; Malagasy diversity loss (10-25% against 30-40%) [5]; irrigated Brazilian rice as
   indica (IRRI) against 91% irrigated (market report), which counts different things [21].
 
