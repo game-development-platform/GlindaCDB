@@ -2821,3 +2821,24 @@ no usable text through the page fetcher; the trial preprint was read from its PD
   - **Where:** extension.umaine.edu/blueberries → enterprise budget page.
     The Excel links aren't exposed to scripts.
   - **Needed for:** labour hours by operation, costs, yields assumed.
+
+### rice_perennial (2026-12-19)
+
+- [ ] **`rice_perennial--zhang-2023-supplement`** (Online): Zhang S et al.
+  (2023), *Nature Sustainability* 6:28-38, doi:10.1038/s41893-022-00997-3,
+  Supplementary Tables 1-12 and Extended Data.
+  - **Where:** the journal's supplementary-information page (login-gated).
+  - **Needed for:** per-cycle durations, spacing, nitrogen schedule,
+    labour table, per-site yields.
+- [ ] **`rice_perennial--rice-2023`** (Online): Rice (journal) 2023, article
+  s12284-023-00630-7 on perennial rice.
+  - **Where:** https://link.springer.com/article/10.1186/s12284-023-00630-7
+    (redirects to a login page).
+  - **Needed for:** later breeding, rhizome genetics, Uganda and rainfed
+    results. Not opened.
+- [ ] **`rice_perennial--grain-quality`** (Open): Keywords: perennial rice PR23
+  PR107 amylose protein milling cooking quality. Needs: amylose, protein and
+  head-rice figures for released cultivars, and seed production cost.
+- [ ] **`rice_perennial--stubble-pests`** (Open): Keywords: perennial rice
+  ratoon stubble tungro blast planthopper weed multi-year stand. Needs:
+  measured disease, virus and weed carry-over across regrowth cycles.

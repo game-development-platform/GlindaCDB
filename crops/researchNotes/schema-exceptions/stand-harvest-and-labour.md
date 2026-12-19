@@ -45,6 +45,7 @@ plain name with the cropID, doc and Finding.
     years); nutmeg (7-9 years to bear, peak at 35-40); coconut (6-10 years to bear, 60-100-year life);
     Kernza (land preparation and planting recur only once per stand); Texas and American persimmon
     (re-sprout from the root crown after fire).
+  - `rice_perennial` (`rice-perennial.md`, Finding 2): a four-year, eight-harvest stand (6.8 Mg/ha per harvest), then regrowth falls under 75% and yield drops in year 5; restart by direct seeding or rotation.
 - **Possible home:** a "Stand life" bullet: juvenile years, yield by age, peak, decline, economic replant
   point, what limits it, and establishment-only operations.
 
@@ -59,6 +60,7 @@ plain name with the cropID, doc and Finding.
   horseradish, edible canna, tacca (perennials dug as annuals); Kernza (perennial grain); asparagus and
   wild rocket (herbaceous perennials cut like annual greens); maypop (top dies back each year); cornmint
   (moved from perennial to annual culture to cut cost).
+  - `rice_perennial` (`rice-perennial.md`, Findings 1-2): an annual-type grain bred to be perennial from a wild relative, and still managed as a 4-year stand of two seasons a year.
 - **Possible home:** let "Life form / season" carry the biological habit and the grown habit separately,
   with the climate that decides it.
 

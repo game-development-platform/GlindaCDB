@@ -39,7 +39,7 @@ No sanitized cereal crop files exist yet in this repository's `cereal/` subdirec
 | rice_boro | *Oryza sativa* (boro season rice: irrigated dry-season crop of Bangladesh, Assam and West Bengal; a season and farming system, mostly aus-1 genetically) | rice-boro.md | `rice`, `rice_aus`, `rice_indica`, `rice_hybrid`, `rice_japonica` | 2026-12-19 | RESEARCHED |
 | rice_hybrid_seed | *Oryza sativa* (F1 hybrid seed-production crop: A-line female and R-line male) | rice-hybrid-seed.md | `rice`, `rice_hybrid`, `rice_indica`, `rice_a_line_multiplication` | 2026-12-19 | RESEARCHED |
 | rice_ratoon | *Oryza sativa* (ratoon / second-harvest rice from the stubble of the main crop; a harvest system, not a genetic group) | rice-ratoon.md | `rice`, `rice_hybrid`, `rice_tropical_japonica`, `rice_perennial` | 2026-12-19 | RESEARCHED |
-| rice_perennial | *Oryza sativa* × *O. longistaminata* (perennial rice: several harvests from one planting) |  | `rice_ratoon`, `rice` |  | PROPOSED |
+| rice_perennial | *Oryza sativa* × *O. longistaminata* (perennial rice: eight harvests from one planting, irrigated, frost-free) | rice-perennial.md | `rice_ratoon`, `rice`, `rice_hybrid`, `rice_indica`, `rice_upland` | 2026-12-19 | RESEARCHED |
 | rice_a_line_multiplication | *Oryza sativa* (multiplication of the male-sterile A line against its maintainer B line, the tier above hybrid seed production) |  | `rice_hybrid_seed`, `rice_hybrid`, `rice_indica` |  | PROPOSED |
 | rice_rojo | *Oryza sativa* (Rojo group of Madagascar; atypical group from indica-aus × bulu japonica recombination) |  | `rice`, `rice_tropical_japonica`, `rice_japonica`, `rice_indica`, `rice_aus` |  | PROPOSED |
 | maize | *Zea mays* |  |  |  | OUT-OF-DATE |
