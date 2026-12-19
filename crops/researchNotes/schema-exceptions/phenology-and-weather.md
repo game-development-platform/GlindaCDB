@@ -256,6 +256,7 @@ plain name with the cropID, doc and Finding.
     bloom (base 45 °F), e.g. days from full bloom = 147.5 − 0.0353 × heat units for 'Bartlett'.
   - Imported: grape (maturity groups by degree-days, base 10 °C); date palm (base 18 °C); Andean potato
     (base 0 °C).
+  - `maize` (`maize.md`, Finding 8): maturity is counted in growing degree days with a **50 °F base, an 86 °F cap on the daily maximum and a 50 °F floor on the minimum**; about 1,420 GDD to silking and 2,650 GDD to black layer, and late planting compresses the requirement.
 - **Possible home:** a degree-day line beside the days-to-maturity figure (base, cap, sum by cultivar
   group).
 

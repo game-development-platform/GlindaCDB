@@ -242,6 +242,7 @@ plain name with the cropID, doc and Finding.
   - Imported: potato (light raises glycoalkaloids from 12-20 to 250-280 mg/kg); cassava (drought raises
     cyanogens); taioba (sun and heat raise oxalate; also higher in the dry season); celeriac (pink rot
     raises psoralens); sweet potato (mouldy roots form a lung toxin).
+  - `maize` (`maize.md`, Hazards): damaged or stressed ears and warm, moist storage raise aflatoxin and fumonisin; the grain limits found conflict by source and are dated.
 - **Possible home:** a "Raised by" field on each hazard.
 
 ## 64 — Legal limits on the product or the harvest
@@ -284,6 +285,7 @@ plain name with the cropID, doc and Finding.
     Codex and India) that reshaped basmati trade; a **name-use law** (basmati GI for seven Indian states, disputed with Pakistan at the EU);
     and a **legal planting calendar** (Punjab's 2009 Subsoil Water Act bars nursery sowing and transplanting before notified dates, 5 July for
     basmati in a 2014 notice). A dated sowing rule is a new shape of limit, alongside the harvest-season law in `rice_wild`.
+  - `maize` (`maize.md`, Hazards): **content limits** on the grain, EU fumonisin 4,000 / 1,000 / 800 ppb by end use and aflatoxin limits that differ by source, plus a non-binding US fumonisin guidance on the sum of B1+B2+B3; current text not confirmed.
 - **Possible home:** a "Legal limits" line, separate from biosecurity and IP.
 
 ## 65 — Religious and cultural rules and uses
@@ -332,6 +334,7 @@ plain name with the cropID, doc and Finding.
     ritual use can attach to the colour and not to the crop; Indonesian *tape ketan hitam* at ceremonies uses the real
     pigmented grain; rules not sourced.
   - `rice_pigmented` (`rice-pigmented.md`, Uses): Shinto shrine red rice (customary), Meitei Chak-hao kheer at weddings and harvest (customary), Sri Lankan Pachchaperumal named for the Buddha's colour. Rules not sourced for any.
+  - `maize` (`maize.md`, Religious block): Maya Maize God, Aztec Centeōtl and Chicomecōātl with cobs before images, and Andean chicha de jora as a ritual beverage; required or customary and rules not sourced.
 - **Possible home:** a "Religious and cultural use" line under "Uses and processing", with any production
   rules noted under the bullet they affect.
 
@@ -430,6 +433,7 @@ plain name with the cropID, doc and Finding.
 - **Seen in:**
   - `rice_weedy` (`rice-weedy.md`, Finding 5): imidazolinone tolerance crossing from Clearfield rice to red rice at
     0.003-0.25% per generation, higher at 54% relative humidity or more; resistant weeds carrying crop ALS haplotypes.
+  - `maize` (`maize.md`, Invasiveness): transgenes and traits reaching Mexican landraces and teosinte; Mexico's moratorium dates from 1998 and the 2001 Oaxaca report is disputed.
 - **Possible home:** a "Gene flow to relatives" line under "Pollination" (rate, conditions, consequence).
 
 ## 90 — The harvested crop is applied to the body, not eaten

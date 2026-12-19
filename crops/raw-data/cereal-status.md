@@ -1,6 +1,6 @@
 # cereal crop status
 
-Cereal progress as of 2026-12-19: **the wheat group (9 rows), barley, rye, triticale and the whole rice group (29 rows) are researched** (40 rows `RESEARCHED`; the rice group has 28 researched rows plus `rice_a_line_multiplication`, which is `REJECTED` and folded into `rice-hybrid-seed.md`). No rice row is `PROPOSED`. The remaining 26 rows (maize, sorghum, oats, millets, teff, amaranth, buckwheat, quinoa, canary seed, kernza and others) are sourced from the private source project's crop-tracking index, whose research was done under a legacy, pre-repo format and has never been transcribed into a public-ready file, so they are marked `OUT-OF-DATE` rather than `LISTED`.
+Cereal progress as of 2026-12-19: **the wheat group (9 rows), maize (umbrella row only), barley, rye, triticale and the whole rice group (29 rows) are researched** (41 rows `RESEARCHED`; the rice group has 28 researched rows plus `rice_a_line_multiplication`, which is `REJECTED` and folded into `rice-hybrid-seed.md`). No rice row is `PROPOSED`. The remaining 25 `OUT-OF-DATE` rows (maize, sorghum, oats, millets, teff, amaranth, buckwheat, quinoa, canary seed, kernza and others) are sourced from the private source project's crop-tracking index, whose research was done under a legacy, pre-repo format and has never been transcribed into a public-ready file, so they are marked `OUT-OF-DATE` rather than `LISTED`.
 
 | cropID | Scientific name | Raw data file name | Related crops | Date of last update | Status |
 |---|---|---|---|---|---|
@@ -42,13 +42,18 @@ Cereal progress as of 2026-12-19: **the wheat group (9 rows), barley, rye, triti
 | rice_perennial | *Oryza sativa* × *O. longistaminata* (perennial rice: eight harvests from one planting, irrigated, frost-free) | rice-perennial.md | `rice_ratoon`, `rice`, `rice_hybrid`, `rice_indica`, `rice_upland` | 2026-12-19 | RESEARCHED |
 | rice_a_line_multiplication | *Oryza sativa* (multiplication of the male-sterile A line against its maintainer B line, the tier above hybrid seed production) | rice-hybrid-seed.md | `rice_hybrid_seed`, `rice_hybrid`, `rice_indica` | 2026-12-19 | REJECTED |
 | rice_rojo | *Oryza sativa* (Rojo group of Madagascar; atypical group from indica-aus × bulu japonica recombination) | rice-rojo.md | `rice`, `rice_tropical_japonica`, `rice_japonica`, `rice_indica`, `rice_aus`, `rice_upland`, `rice_highland_cold` | 2026-12-19 | RESEARCHED |
-| maize | *Zea mays* |  |  |  | OUT-OF-DATE |
+| maize | *Zea mays* | maize.md | `maize_dent`, `maize_sweet`, `maize_flint`, `maize_flour`, `maize_popcorn`, `maize_waxy`, `maize_pigmented`, `maize_qpm`, `maize_silage`, `maize_baby_corn`, `teosinte` | 2026-12-19 | RESEARCHED |
 | maize_dent | *Zea mays indentata* |  | `maize` |  | OUT-OF-DATE |
 | maize_sweet | *Zea mays saccharata* |  | `maize` |  | OUT-OF-DATE |
 | maize_flint | *Zea mays indurata* |  | `maize` |  | OUT-OF-DATE |
 | maize_flour | *Zea mays amylacea* |  | `maize` |  | OUT-OF-DATE |
 | maize_popcorn | *Zea mays everta* |  | `maize` |  | OUT-OF-DATE |
 | maize_waxy | *Zea mays ceratina* |  | `maize` |  | OUT-OF-DATE |
+| maize_pigmented | *Zea mays* (blue, purple and red anthocyanin maize) |  | `maize`, `maize_flour` |  | PROPOSED |
+| maize_qpm | *Zea mays* (quality protein maize, opaque-2 with hard-kernel modifiers) |  | `maize`, `maize_dent` |  | PROPOSED |
+| maize_silage | *Zea mays* (whole-plant forage harvested at 30-35% dry matter) |  | `maize`, `maize_dent` |  | PROPOSED |
+| maize_baby_corn | *Zea mays* (immature ear sold as a vegetable) |  | `maize`, `maize_sweet` |  | PROPOSED |
+| teosinte | *Zea mays* subsp. *parviglumis* and subsp. *mexicana* (wild relative) |  | `maize` |  | PROPOSED |
 | barley | *Hordeum vulgare* | barley.md | `wheat`, `rye`, `triticale` | 2026-12-08 | RESEARCHED |
 | sorghum | *Sorghum bicolor* |  |  |  | OUT-OF-DATE |
 | sorghum_grain | *Sorghum bicolor* |  | `sorghum` |  | OUT-OF-DATE |

@@ -295,7 +295,8 @@
         "rice_wild_water_bamboo",
         "rice_wild_water_bamboo_single_season",
         "rice_wild_water_bamboo_double_season",
-        "rice_aromatic"
+        "rice_aromatic",
+        "maize"
       ],
       "note": ""
     },
@@ -424,7 +425,8 @@
         "triticale",
         "rye",
         "barley",
-        "rice_aromatic"
+        "rice_aromatic",
+        "maize"
       ],
       "note": ""
     },
@@ -486,7 +488,9 @@
       "group": "processing",
       "description": "Remove a natural toxin by soaking, leaching, fermenting or cooking (cassava, acorn, konjac).",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "maize"
+      ],
       "note": ""
     },
     {
@@ -586,7 +590,8 @@
         "rice_japonica",
         "rice_glutinous",
         "rice_sake",
-        "rice_glutinous_black"
+        "rice_glutinous_black",
+        "maize"
       ],
       "note": ""
     },
@@ -637,7 +642,8 @@
         "rye",
         "barley",
         "rice_glutinous",
-        "rice_aromatic"
+        "rice_aromatic",
+        "maize"
       ],
       "note": ""
     },
@@ -828,7 +834,8 @@
         "wheat",
         "triticale",
         "rye",
-        "barley"
+        "barley",
+        "maize"
       ],
       "note": "Surfaced by triticale research (whole-crop silage is a primary use). No accepted id covers lactic ensiling of bulk forage: ferment_alcohol is fermentation to alcohol, pickle_preserve is brine/vinegar/lactic preservation of food (not bulk feed silage), and harvest_crop/dry_produce cover cutting and haymaking but not ensiling. Also fits wheat's whole-crop silage (wheat.md). Awaiting review."
     },

@@ -206,6 +206,7 @@ plain name with the cropID, doc and Finding.
   categories); carrot (crosses with Queen Anne's lace); parsnip (with wild parsnip); salsify (wild crosses
   formed a new species); potato (hybrid true seed of a normally clonal crop); brown mustard (certified
   isolation 50 m, foundation 100 m) vs yellow mustard (self-incompatible).
+  - `maize` (`maize.md`, Finding 3): an **obligate wind-pollinated outcrosser** sold as F1 hybrid seed; outcrossing is 12.9% at 1 m and about 0.23% at 46 m, with no consistent 0.1% even at 500 m, and seed fields use detasseling (60-90% by machine) or border male rows; it also crosses with teosinte.
 - **Possible home:** a "Seed production" bullet: breeding system, hybrid system, isolation distance and
   which other rows or wild plants it crosses with.
 

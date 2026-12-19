@@ -2869,3 +2869,22 @@ no usable text through the page fetcher; the trial preprint was read from its PD
 - [ ] **`rice_rojo--tahiry-2012`** (Library): Tahiry 2012 CIRAD report and Ahmadi et al. 2012,
   *Genetic Resources and Crop Evolution* (s10722-012-9837-3, login-gated).
   - **Needed for:** the 1,250-1,750 m habitat statement and the village-level variance figures.
+
+### maize (2026-12-19)
+
+- [ ] **`maize--faostat-table`** (Online): FAOSTAT crops and livestock products, maize, area, yield and production by country.
+  - **Where:** the FAOSTAT data portal.
+  - **Needed for:** a primary replacement for the secondary 2023 market figures.
+- [ ] **`maize--fao-56-chapter`** (Online): FAO Irrigation and Drainage Paper 56, crop coefficient tables.
+  - **Where:** the FAO document repository.
+  - **Needed for:** a primary check of the Kc and stage-length values, which came from a garbled page.
+- [ ] **`maize--rotation-rootworm`** (Open): Keywords: corn after corn yield penalty rotation western corn rootworm. Needs: yield penalty by year of continuous maize and the rotation effect.
+- [ ] **`maize--seeding-density-maturity`** (Open): Keywords: corn seeding rate plants per acre relative maturity days hybrid. Needs: seeding density and relative-maturity classes.
+- [ ] **`maize--volunteer-teosinte-weed`** (Open): Keywords: volunteer corn weed soybean teosinte weed crosses. Needs: volunteer persistence and teosinte weed status.
+- [ ] **`maize--ear-rot-huitlacoche`** (Open): Keywords: corn ear rot Fusarium Aspergillus Ustilago maydis huitlacoche. Needs: ear-rot severity figures and huitlacoche as a food.
+- [ ] **`maize--highland-flowering`** (Open): Keywords: highland maize elevation 3000 m flowering delay days. Needs: flowering delay and elevation limits.
+- [ ] **`maize--milling-masa-yields`** (Open): Keywords: corn dry milling yield grits meal flour masa kg per kg wet milling fractions. Needs: grit, meal, flour, masa and wet-milling yield fractions.
+- [ ] **`maize--field-loss`** (Open): Keywords: standing corn field drydown harvest loss per week lodging. Needs: weekly field loss for grain left standing.
+- [ ] **`maize--aflatoxin-limits`** (Open): Keywords: EU aflatoxin maize limit regulation 2023/915, FDA corn aflatoxin action level 20 ppb. Needs: current limits to settle the conflict.
+- [ ] **`maize--ritual-ethnography`** (Library): Hopi, Maya, Aztec and Andean maize ritual ethnography.
+  - **Needed for:** required-or-customary and the rules on which parts, timing and preparation.

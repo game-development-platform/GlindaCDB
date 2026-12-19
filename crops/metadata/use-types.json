@@ -35,7 +35,8 @@
         "rice_wild_water_bamboo_single_season",
         "rice_wild_water_bamboo_double_season",
         "rice_aromatic",
-        "rice_glutinous_black"
+        "rice_glutinous_black",
+        "maize"
       ],
       "note": ""
     },
@@ -57,7 +58,8 @@
         "triticale",
         "rye",
         "barley",
-        "rice_glutinous"
+        "rice_glutinous",
+        "maize"
       ],
       "note": ""
     },
@@ -105,7 +107,8 @@
         "rice_sake",
         "rice_risotto",
         "rice_bomba",
-        "rice_glutinous_black"
+        "rice_glutinous_black",
+        "maize"
       ],
       "note": ""
     },
@@ -121,7 +124,8 @@
         "wheat_durum_spring",
         "triticale",
         "rye",
-        "barley"
+        "barley",
+        "maize"
       ],
       "note": ""
     },
@@ -158,7 +162,8 @@
       "status": "accepted",
       "seenIn": [
         "wheat",
-        "wheat_bread"
+        "wheat_bread",
+        "maize"
       ],
       "note": ""
     },
@@ -220,7 +225,8 @@
         "wheat_bread",
         "wheat_durum",
         "wheat_durum_spring",
-        "triticale"
+        "triticale",
+        "maize"
       ],
       "note": ""
     },
@@ -256,7 +262,8 @@
         "rice_wild_water_bamboo_double_season",
         "rice_aromatic",
         "rice_glutinous_black",
-        "rice_pigmented"
+        "rice_pigmented",
+        "maize"
       ],
       "note": ""
     },

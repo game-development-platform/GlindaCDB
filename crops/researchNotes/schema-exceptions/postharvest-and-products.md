@@ -265,6 +265,7 @@ plain name with the cropID, doc and Finding.
     sets a second axis, the hardening rate.
 - **Seen in (imported):** edible canna (30-100 µm granules, among the largest known; fast settling, clear
   firm gels for glass noodles) vs arrowroot (fine granules).
+  - `maize` (`maize.md`, Finding 5): kernel endosperm type (dent, flint, flour, waxy) and the *opaque-2* soft kernel against the hard-kernel QPM modifiers decide milling, cooking, nutrition and survival through harvest and storage.
 - **Possible home:** a note under "Composition".
 
 ## 69 — A luxury product defined by extreme hand-processing labour
