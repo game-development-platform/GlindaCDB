@@ -49,6 +49,7 @@ plain name with the cropID, doc and Finding.
     irrigation is used to force/synchronise flowering in this long-day CAM cactus (so the natural long-day
     cue is reinforced by an imposed water stress); compare the sibling dragon fruit, forced instead by
     night lighting.
+  - `rice_hybrid_seed` (`rice-hybrid-seed.md`, Findings 3 and 4): male parent sown in three or four staggered sowings so pollen lasts the female's flowering; GA3 sprayed at 5-10% panicle emergence (75 g/ha in one standard against 250-300 g/ha in trials) to push the panicle out of the sheath.
 - **Seen in (imported):** pineapple (ethylene forcing); guava and pomegranate (water withheld to choose
   the flowering season, the Indian bahar system); lychee (cool spell below about 20 °C at the flush,
   plus cincturing); durian, mango, champedak (a dry spell; rain then gives shoots, not flowers; mango also
@@ -308,4 +309,15 @@ plain name with the cropID, doc and Finding.
 - **Seen in:**
   - `rice_hybrid` (`rice-hybrid.md`, Finding 3): thermo-sensitive genic male sterile lines revert to fertile in cool weather (critical temperature needs to
     be below about 24 °C), driven by cumulative effective low temperature rather than the daily mean; heat of about 35 °C at flowering cut seed-crop yield 60-80% in severe events.
+  - `rice_hybrid_seed` (`rice-hybrid-seed.md`, Findings 4 and Hazards): heat at 35 °C or more cuts opening of sterile-line spikelets (strongest 11:00-14:00); hot rainy weather at maturity sprouts TGMS seed on the panicle, so the safest season for sterility is the riskiest for sprouting (snippet depth).
 - **Possible home:** a "Control-system window" line: the switch, its threshold, the shape of the trigger (mean, cumulative, stage) and the consequence.
+
+## 92 — Time of day of flower opening must match between two parent lines
+
+- **Status:** OPEN (logged 2026-12-19).
+- **What doesn't fit:** "Photoperiod sensitivity" and flowering season record the day or the month. A hybrid seed crop depends on the **hour** at which each parent's
+  spikelets open (indica about 10 am, japonica after noon; male-sterile lines spread with an afternoon peak), on how long a floret stays open (28-162 min
+  among three CMS lines and ten restorers) and on heat that stops opening between 11:00 and 14:00. Mismatch lowers cross-pollination and raises seed cost.
+- **Seen in:**
+  - `rice_hybrid_seed` (`rice-hybrid-seed.md`, Finding 4): daily floret opening time review (PMC10341841); Egyptian line-by-tester study (PMC9280222).
+- **Possible home:** a "Daily flowering window" line under "Pollination": opening hour, duration open, heat limit, and how growers shift it.

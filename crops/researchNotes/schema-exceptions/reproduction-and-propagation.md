@@ -79,6 +79,7 @@ plain name with the cropID, doc and Finding.
     collected and hand-applied, 15-20 g per female; the pollen parent shifts ripening by up to two
     weeks); fig (caprifigs carrying the fig wasp, for Smyrna types); muscadine (female cultivars, 3:1
     within 50 ft); American persimmon (one male per 23 or more females, of the same chromosome race).
+  - `rice_hybrid_seed` (`rice-hybrid-seed.md`, Finding 3 and Harvest stages): the male parent is a planted pollinizer (R line, 8:2 to 10:2 rows) harvested first and removed so it cannot enter the seed lot; the value of its grain is not sourced.
 - **Possible home:** a "Pollinizer share" line under "Pollination" (non-bearing fraction, layout,
   bought or hand-applied pollen).
 
@@ -195,6 +196,7 @@ plain name with the cropID, doc and Finding.
   - `rice_glutinous_black` (`rice-glutinous-black.md`, Naming, Pollination and Hazards): the same isolation applies twice, to the waxy
     trait and to the pigment, and a black grain in a white crop is a weedy-rice-type contaminant; which trait is dominant in F1
     seed was not found.
+  - `rice_hybrid_seed` (`rice-hybrid-seed.md`, Finding 2): certification numbers for a seed crop: isolation 200 m (foundation) / 100 m (certified) or 25-day time isolation or a 30 m barrier; off-types 0.05% / 0.20%; pollen-shedding earheads 0.05% / 0.10%; weedy rice 0.010% / 0.020%; four inspections. Third-generation system (Finding 7): genic male sterile line kept by a transgenic maintainer with a fluorescence marker, sorted at about 35 kg seed/h.
 - **Seen in (imported):** *Beta vulgaris* rows (sugar beet, table beet, swiss chard; isolation about
   3 km); *Brassica oleracea* rows; all *B. rapa* rows (turnip, bok choy, napa cabbage, mizuna, komatsuna,
   choy sum, rapini) cross with each other; *B. juncea* mustards (CMS hybrids dominate); radish (its Ogura
@@ -265,6 +267,7 @@ plain name with the cropID, doc and Finding.
   - Imported: date-plum (rootstock seed for Asian persimmon); golden
     currant; sour orange (classic citrus stock; tristeza kills sweet orange on it); cherry plum; squash
     as a graft stock for oriental melon.
+  - `rice_hybrid_seed` (`rice-hybrid-seed.md`, whole doc): the crop is grown only as planting material for the commercial hybrid rice crop, about 15-23 kg seed per hectare of commercial crop (Estimates E2).
 - **Possible home:** a "Role as rootstock for other crops" line under "Propagation".
 
 ## 26 — Graft compatibility rules
@@ -334,6 +337,7 @@ plain name with the cropID, doc and Finding.
 - **Seen in:**
   - `rice_hybrid` (`rice-hybrid.md`, Findings 2 and 6): F1 seed crop about 2.3 t/ha (0.95-2.95 t/ha in trials), about 100-500 man-days/ha, area ratio
     about 1:50:6,000 (A-line multiplication : seed production : commercial), seed germination below 70% within 6-12 months.
+  - `rice_hybrid_seed` (`rice-hybrid-seed.md`, Findings 1 and 6): the seed crop **is** the row. China 2,410 kg/ha (2,161-2,433 over 2022/23-2025/26) against 7,846 kg/ha for an inbred seed crop (0.31 times); 150,000 ha; 1.0-1.5 t/ha elsewhere in Asia; storage regimes of 8-9 to over 15 months by moisture and bag; the A-line tier is proposed as `rice_a_line_multiplication`.
 - **Possible home:** a "Seed crop" block: parents, yield, labour, calendar, hazards, area ratio to the commercial crop, and the seed's shelf life.
 
 

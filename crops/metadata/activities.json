@@ -102,7 +102,9 @@
       "group": "care",
       "description": "Transfer pollen by hand where natural pollination is insufficient.",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "rice_hybrid_seed"
+      ],
       "note": ""
     },
     {
@@ -238,7 +240,8 @@
       "seenIn": [
         "rice_wild",
         "rice_glutinous_black",
-        "rice_pigmented"
+        "rice_pigmented",
+        "rice_hybrid_seed"
       ],
       "note": ""
     },
@@ -370,7 +373,8 @@
         "rye",
         "barley",
         "rice_wild",
-        "rice_aromatic"
+        "rice_aromatic",
+        "rice_hybrid_seed"
       ],
       "note": ""
     },
@@ -396,7 +400,8 @@
         "rice_wild_water_bamboo",
         "rice_wild_water_bamboo_single_season",
         "rice_wild_water_bamboo_double_season",
-        "rice_aromatic"
+        "rice_aromatic",
+        "rice_hybrid_seed"
       ],
       "note": ""
     },
@@ -429,7 +434,9 @@
       "group": "post_harvest",
       "description": "Trim, sort and grade produce by size and quality.",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "rice_hybrid_seed"
+      ],
       "note": ""
     },
     {
@@ -937,7 +944,8 @@
       "description": "Spray a plant hormone at a set stage and dose to change growth or flowering behaviour (for example gibberellic acid on a male-sterile rice parent).",
       "status": "proposed",
       "seenIn": [
-        "rice_hybrid"
+        "rice_hybrid",
+        "rice_hybrid_seed"
       ],
       "note": "Gibberellic acid (about 250-300 g/ha, in splits from 5% heading) raises seed yield of the female parent in hybrid rice seed production (rice-hybrid.md, Finding 2). Closest accepted ids are induce_flowering (rejected: the aim is panicle exsertion and outcrossing, not triggering flowering) and apply_amendment (rejected: a soil amendment, not a foliar hormone)."
     },
@@ -949,7 +957,8 @@
       "status": "proposed",
       "seenIn": [
         "rice_hybrid",
-        "rice_pigmented"
+        "rice_pigmented",
+        "rice_hybrid_seed"
       ],
       "note": "Seed-certification inspection covers volunteers, outcrosses and pollen shedders (rice-hybrid.md, Finding 2). Closest accepted id is inspect_crop (rejected: inspection records, it does not remove plants) and weed_plot (rejected: removes other species). Labour and timing not sourced."
     },

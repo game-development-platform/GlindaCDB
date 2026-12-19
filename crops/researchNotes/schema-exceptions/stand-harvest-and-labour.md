@@ -203,6 +203,7 @@ plain name with the cropID, doc and Finding.
   - Imported: oriental melon (fruit-set hormones); Korla pear (paclobutrazol to shed the calyx);
     artichoke and citrus (gibberellin); pineapple (ethephon forcing); blueberry (gibberellin for seedless
     fruit); mango (paclobutrazol); low-chill apple and grape (hydrogen cyanamide, see entry 9).
+  - `rice_hybrid_seed` (`rice-hybrid-seed.md`, Finding 3): GA3 (75 g/ha in two splits, in 70% ethyl alcohol) and 2% DAP foliar sprays as routine seed-crop operations; supplementary pollination by rope or stick 3-4 times a day for 7-10 days.
 - **Possible home:** a "Growth regulators" line under "Labor" or "Field operations" (product, timing,
   purpose).
 
@@ -357,3 +358,15 @@ plain name with the cropID, doc and Finding.
     cost; a consumer-press source says growers nearly abandoned it when cooperatives paid by weight.
 - **Possible home:** a "Yield against price" note under "Yield" (yield ratio, price ratio and gross income per hectare against the
   standard cultivar of the same crop).
+
+## 91 — Grower paid under a company contract with a price and expected yield set before sowing
+
+- **Status:** OPEN (logged 2026-12-19).
+- **What doesn't fit:** the template has "Labor" and "Yield" but no place for who **organises and pays** for the crop. In seed production the grower is a
+  contractor: the company supplies the parent lines and quotes a procurement price per 100 kg and an expected yield at the start of the season, organizers
+  recruit and supervise growers for a commission, advances are deducted from the final payment, and compensation for a shortfall depends on the company.
+  The money, risk and supervision structure sets the grower's margin as much as the yield does.
+- **Seen in:**
+  - `rice_hybrid_seed` (`rice-hybrid-seed.md`, Finding 6): Telangana tiers (company, organizer, grower); organizer commission USD 0.04-0.09/kg; advance USD 116-155/ha;
+    150-300 farmers per organizer; payment in 45-90 days; one study puts 53.64% of gains with companies and 10.26% with growers (snippet depth).
+- **Possible home:** a "Contract structure" block under "Labor" or "Markets": tiers, price basis, advance, payment delay, shortfall rule, and the grower's share of costs and gains.

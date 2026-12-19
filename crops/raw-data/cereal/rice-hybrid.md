@@ -30,8 +30,8 @@ adoption record outside China.
   - **Harvest and use:** the commercial paddy is used as ordinary food rice, so this axis is not different. Hybrid seed is a second harvested product (`propagation`).
   - The gate passes on farming system, propagation, range and hazards. Taxonomy and use do not support it.
 - **Relatives considered:**
-  - **`rice_hybrid_seed`** (newly proposed): the **seed-production crop** (A-line female and R-line male, harvested for F1 seed). It has different yield,
-    labour, calendar and hazards from the commercial crop. This doc covers both, so a split is a decision, not a gap.
+  - **`rice_hybrid_seed`** (gate run 2026-12-19: PASSED; now `rice-hybrid-seed.md`): the **seed-production crop** (A-line female and R-line male, harvested for F1 seed). It has different yield,
+    labour, calendar and hazards from the commercial crop. This doc keeps the seed-crop findings already made (Findings 2, 3 and 6); the separate doc adds the seed standards, flowering-time and grower-contract findings.
   - **`rice_ratoon`** (newly proposed): ratoon (second-harvest) rice. The ratoon figure found here is for hybrids (Finding 6), but the practice applies to inbreds too, so it
     is a harvest-system row, not a hybrid one.
   - **China's "super hybrid" lines** and named hybrids: cultivars, in "Agronomic data".
@@ -139,7 +139,7 @@ Not sourced. No hybrid-specific ritual use was found; see `rice.md` for the umbr
 - **Seed-crop drying, cleaning and packing yield fractions** and the seed-crop duration. Request filed.
 - **Labour in the seed crop** with a consistent base (100-500 man-days/ha, Finding 2).
 - **Pre-harvest sprouting and dormancy** of F1 seed: no result found.
-- **Proposed rows:** `rice_hybrid_seed` and `rice_ratoon` are in the status table as PROPOSED; their distinctiveness checks are still to run.
+- **Proposed rows:** `rice_hybrid_seed` was promoted and researched on 2026-12-19 (`rice-hybrid-seed.md`). `rice_ratoon` is in the status table as PROPOSED; its distinctiveness check is still to run.
 - **Search-depth caveat:** every source here was read at **search-snippet depth**; no full paper was opened.
 
 ## Estimates and derivations

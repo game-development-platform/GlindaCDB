@@ -37,8 +37,9 @@ No sanitized cereal crop files exist yet in this repository's `cereal/` subdirec
 | rice_njavara | *Oryza sativa* (Njavara, Kerala medicinal landrace of 60-90 days, GI-registered; red grain per one snippet) | rice-njavara.md | `rice_pigmented`, `rice`, `rice_aus`, `rice_indica`, `rice_highland_cold` | 2026-12-18 | RESEARCHED |
 | rice_highland_cold | *Oryza sativa* (highland cold-water terrace rice: Jumli Marshi of Nepal to about 3,050 m, Bhutan maap/kaap rice to about 2,600 m, Ifugao Tinawon lower) | rice-highland-cold.md | `rice_pigmented`, `rice_japonica`, `rice_upland`, `rice_njavara`, `rice_tropical_japonica` | 2026-12-19 | RESEARCHED |
 | rice_boro | *Oryza sativa* (boro season rice: irrigated dry-season crop of Bangladesh, Assam and West Bengal; a season and farming system, mostly aus-1 genetically) | rice-boro.md | `rice`, `rice_aus`, `rice_indica`, `rice_hybrid`, `rice_japonica` | 2026-12-19 | RESEARCHED |
-| rice_hybrid_seed | *Oryza sativa* (F1 hybrid seed-production crop: A-line female and R-line male) |  | `rice_hybrid`, `rice_indica` |  | PROPOSED |
+| rice_hybrid_seed | *Oryza sativa* (F1 hybrid seed-production crop: A-line female and R-line male) | rice-hybrid-seed.md | `rice`, `rice_hybrid`, `rice_indica`, `rice_a_line_multiplication` | 2026-12-19 | RESEARCHED |
 | rice_ratoon | *Oryza sativa* (ratoon / second-harvest rice; hybrid ratoon figures found, practice applies to inbreds too) |  | `rice`, `rice_hybrid`, `rice_tropical_japonica` |  | PROPOSED |
+| rice_a_line_multiplication | *Oryza sativa* (multiplication of the male-sterile A line against its maintainer B line, the tier above hybrid seed production) |  | `rice_hybrid_seed`, `rice_hybrid`, `rice_indica` |  | PROPOSED |
 | rice_rojo | *Oryza sativa* (Rojo group of Madagascar; atypical group from indica-aus × bulu japonica recombination) |  | `rice`, `rice_tropical_japonica`, `rice_japonica`, `rice_indica`, `rice_aus` |  | PROPOSED |
 | maize | *Zea mays* |  |  |  | OUT-OF-DATE |
 | maize_dent | *Zea mays indentata* |  | `maize` |  | OUT-OF-DATE |

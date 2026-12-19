@@ -132,6 +132,8 @@ section files under [`schema-exceptions/`](schema-exceptions/):
 | 88 | A weed that is a row in its own right, not a crop | OPEN | interactions-hazards-and-rules |
 | 89 | Trait gene passes from the tolerant crop to a weedy relative | OPEN | interactions-hazards-and-rules |
 | 90 | The harvested crop is applied to the body, not eaten | OPEN | interactions-hazards-and-rules |
+| 91 | Grower paid under a company contract with a price and expected yield set before sowing | OPEN | stand-harvest-and-labour |
+| 92 | Time of day of flower opening must match between two parent lines | OPEN | phenology-and-weather |
 
 ## Reviewed during the 2026-11-24 import and judged already covered
 

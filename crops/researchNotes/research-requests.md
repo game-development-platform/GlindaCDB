@@ -46,6 +46,31 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### rice_hybrid_seed (2026-12-19)
+
+First research of `rice-hybrid-seed.md`, promoted from PROPOSED after the distinctiveness check passed. The TNAU standard, the Rice Today article, the USDA report and four PMC papers were opened; the Telangana economics, province shares, panicle rot, sprouting and Hainan items were read at search-snippet depth only.
+
+- [ ] **`rice_hybrid_seed--kaviraju-2025-oryza`** (Online): full text of the *ORYZA* 62(1):92-103 (2025) study of hybrid seed growers, organizers and companies in Telangana.
+  - **Where:** the journal site or the ICAR e-pubs record.
+  - **Needed for:** Finding 6: yields, prices, costs and the 53.64% / 10.26% benefit shares.
+- [ ] **`rice_hybrid_seed--china-seed-base-statistics`** (Open): hybrid seed area and output by province and the Hainan winter-season calendar.
+  - **Keywords:** hybrid rice seed production base area province Hainan Hunan Fujian; two-line seed production suitable period Hainan.
+  - **Needs:** Finding 5 and the seed-crop calendar (currently the 70% share is snippet depth).
+- [ ] **`rice_hybrid_seed--ga3-dose-reconciliation`** (Open): trials comparing 75 g/ha with 250-300 g/ha of GA3 on one line.
+  - **Keywords:** GA3 dose hybrid rice seed production female parent yield; gibberellic acid 75 g/ha.
+  - **Needs:** Finding 3 and E5.
+- [ ] **`rice_hybrid_seed--a-line-multiplication-yield`** (Open): yield, labour and calendar of A-line multiplication against the maintainer line.
+  - **Keywords:** male sterile line multiplication yield maintainer rice; A line seed yield t/ha.
+  - **Needs:** the proposed row `rice_a_line_multiplication`.
+- [ ] **`rice_hybrid_seed--seed-crop-labour-water-duration`** (Open): man-days, irrigation water and days to harvest of the seed crop on a consistent base.
+  - **Needs:** Agronomic data (labour, water use, duration: not sourced).
+- [ ] **`rice_hybrid_seed--male-parent-grain-fate`** (Open): what happens to the male parent's grain after it is harvested and removed, and its value.
+  - **Needs:** Harvest stages and the Uses chain.
+- [ ] **`rice_hybrid_seed--seed-processing-fractions`** (Open): mass lost in drying, grading and packing hybrid seed beyond the 90-92% grading recovery.
+  - **Needs:** Uses and processing (yield fractions).
+- [ ] **`rice_hybrid_seed--gm-maintainer-regulation`** (Open): legal status of third-generation (transgenic maintainer) hybrid seed systems and seed phytosanitary rules by country.
+  - **Needs:** Finding 7 and Invasiveness / biosecurity.
+
 ### rice_njavara (2026-12-18)
 
 First research of `rice-njavara.md`, promoted from PROPOSED after the distinctiveness check passed. Every source was read at search-snippet depth only.
