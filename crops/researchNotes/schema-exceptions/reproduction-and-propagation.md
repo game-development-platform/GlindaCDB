@@ -365,3 +365,11 @@ plain name with the cropID, doc and Finding.
 - **Seen in:**
   - `rice_rojo` (`rice-rojo.md`, Finding 3 and Finding 4): cold tolerance is argued from the haplotype mosaic and a gene-ontology enrichment; no phenotype was measured. Elevation bands (800-1,600 m for Rojo, below 800 m for Malagasy indica, below 750 m for upland japonica) differ between groups on one island, and a second source gives 1,250-1,750 m.
 - **Possible home:** a "Trait evidence level" tag (measured / inferred) on tolerance lines, and an "Elevation range of cultivation" line under Climate zones.
+
+## 95 — Emergence from depth: sowing depth set by soil moisture, and a seedling trait that allows it
+
+- **Status:** OPEN (logged 2026-12-19).
+- **What doesn't fit:** the template has "Establishment" for seeding rate and spacing, and seed germination figures, but no field for sowing depth, or for a seedling trait (here a long mesocotyl) that lets seed emerge from far deeper than the standard crop. Depth is also chosen each year from stored soil moisture, so it is a decision, not a constant.
+- **Seen in:**
+  - `maize_flour` (`maize-flour.md`, Finding 1): Hopi maize is sown 6-18 inches deep (against 1-2 inches for conventional corn) with a selected long mesocotyl that keeps growing to the surface from over 20 cm; depth is judged from spring vegetation, soil texture and the elevation of the dry wash.
+- **Possible home:** a "Sowing depth" line under Establishment (standard and extreme, and the seedling trait that allows it), with a note when depth is chosen by soil moisture.

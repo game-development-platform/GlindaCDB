@@ -136,6 +136,7 @@ section files under [`schema-exceptions/`](schema-exceptions/):
 | 92 | Time of day of flower opening must match between two parent lines | OPEN | phenology-and-weather |
 | 93 | A second harvest whose size depends on how the first was taken | OPEN | stand-harvest-and-labour |
 | 94 | Genetic group whose trait is inferred from genome content, not measured | OPEN | reproduction-and-propagation |
+| 95 | Emergence from depth: sowing depth set by soil moisture, and a seedling trait that allows it | OPEN | reproduction-and-propagation |
 
 ## Reviewed during the 2026-11-24 import and judged already covered
 

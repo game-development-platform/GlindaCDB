@@ -28,7 +28,8 @@
       "status": "accepted",
       "seenIn": [
         "maize_sweet",
-        "maize_flint"
+        "maize_flint",
+        "maize_flour"
       ],
       "note": ""
     },
@@ -55,7 +56,8 @@
         "rice_aromatic",
         "rice_hybrid",
         "maize_sweet",
-        "maize_flint"
+        "maize_flint",
+        "maize_flour"
       ],
       "note": ""
     },
@@ -213,7 +215,8 @@
       "seenIn": [
         "rice_aromatic",
         "maize_sweet",
-        "maize_flint"
+        "maize_flint",
+        "maize_flour"
       ],
       "note": ""
     },
@@ -252,7 +255,8 @@
         "rice_pigmented",
         "rice_hybrid_seed",
         "maize_sweet",
-        "maize_flint"
+        "maize_flint",
+        "maize_flour"
       ],
       "note": ""
     },
@@ -310,7 +314,8 @@
         "maize",
         "maize_dent",
         "maize_sweet",
-        "maize_flint"
+        "maize_flint",
+        "maize_flour"
       ],
       "note": ""
     },
@@ -321,7 +326,8 @@
       "description": "Hand-pick fruit or other organs selectively, often over several passes.",
       "status": "accepted",
       "seenIn": [
-        "maize_sweet"
+        "maize_sweet",
+        "maize_flour"
       ],
       "note": ""
     },
@@ -424,7 +430,8 @@
         "rice_hybrid_seed",
         "maize_dent",
         "maize_sweet",
-        "maize_flint"
+        "maize_flint",
+        "maize_flour"
       ],
       "note": ""
     },
@@ -450,7 +457,8 @@
         "rice_aromatic",
         "maize",
         "maize_dent",
-        "maize_flint"
+        "maize_flint",
+        "maize_flour"
       ],
       "note": ""
     },
@@ -496,7 +504,8 @@
       "description": "Cook with sugar or heat to preserve (jam, jelly, syrup, canning).",
       "status": "accepted",
       "seenIn": [
-        "maize_sweet"
+        "maize_sweet",
+        "maize_flour"
       ],
       "note": ""
     },
@@ -672,7 +681,8 @@
         "rice_aromatic",
         "maize",
         "maize_dent",
-        "maize_flint"
+        "maize_flint",
+        "maize_flour"
       ],
       "note": ""
     },

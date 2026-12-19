@@ -182,6 +182,7 @@ plain name with the cropID, doc and Finding.
   product, or resistance to them.
 - **Seen in (imported):** pigeon pea (bruchids and weevils); rice bean (resistant); chuin (seed beetle
   controlled by smoke, camphor and harvest timing).
+  - `maize_flour` (`maize-flour.md`, Finding 4): whether soft kernels are more weevil-prone is unresolved across studies; no Andean or Hopi flour race was tested.
 - **Possible home:** a "Storage pests" line under "Storage".
 
 ## 49 — Product eaten in grams
@@ -273,6 +274,7 @@ plain name with the cropID, doc and Finding.
     it is lost after picking.
   - `maize_flint` (`maize-flint.md`, Findings 1 and 3): the hard vitreous endosperm sets milling behaviour (large grits, polenta, hominy) and
     costs 10-20% of yield against dent; screen retention is the milling measure and nitrogen shortage lowers it.
+  - `maize_flour` (`maize-flour.md`, Findings 4 and 5): soft floury starch is the type's defining trait (against flint's hard shell); it is said to set grinding ease and storage-pest exposure, but only the pest evidence was found, and it conflicts (soft opaque-2 line more susceptible in one study, hardness unrelated in another).
 - **Possible home:** a note under "Composition".
 
 ## 69 — A luxury product defined by extreme hand-processing labour

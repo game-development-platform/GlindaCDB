@@ -39,7 +39,8 @@
         "maize",
         "maize_dent",
         "maize_sweet",
-        "maize_flint"
+        "maize_flint",
+        "maize_flour"
       ],
       "note": ""
     },
@@ -62,7 +63,8 @@
         "rye",
         "barley",
         "rice_glutinous",
-        "maize"
+        "maize",
+        "maize_flour"
       ],
       "note": ""
     },
@@ -158,7 +160,8 @@
         "rice_hybrid",
         "rice_hybrid_seed",
         "maize_sweet",
-        "maize_flint"
+        "maize_flint",
+        "maize_flour"
       ],
       "note": ""
     },
@@ -271,7 +274,8 @@
         "rice_aromatic",
         "rice_glutinous_black",
         "rice_pigmented",
-        "maize"
+        "maize",
+        "maize_flour"
       ],
       "note": ""
     },

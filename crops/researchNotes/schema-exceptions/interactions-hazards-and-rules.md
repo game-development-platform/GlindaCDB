@@ -336,6 +336,7 @@ plain name with the cropID, doc and Finding.
     pigmented grain; rules not sourced.
   - `rice_pigmented` (`rice-pigmented.md`, Uses): Shinto shrine red rice (customary), Meitei Chak-hao kheer at weddings and harvest (customary), Sri Lankan Pachchaperumal named for the Buddha's colour. Rules not sourced for any.
   - `maize` (`maize.md`, Religious block): Maya Maize God, Aztec Centeōtl and Chicomecōātl with cobs before images, and Andean chicha de jora as a ritual beverage; required or customary and rules not sourced.
+  - `maize_flour` (`maize-flour.md`, Finding 5): blue maize is used in Hopi ritual and in *piki* bread; the practice of keeping two to five years of seed and grain is also cultural.
 - **Possible home:** a "Religious and cultural use" line under "Uses and processing", with any production
   rules noted under the bullet they affect.
 

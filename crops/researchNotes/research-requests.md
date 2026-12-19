@@ -2927,3 +2927,18 @@ no usable text through the page fetcher; the trial preprint was read from its PD
   - **Where:** University of Vermont Northwest Crops and Soils Program reports, 2019 and 2023.
   - **Needed for:** a yield figure for the heirloom flint niche.
 - [ ] **`maize_flint--seed-system`** (Open): Keywords: Argentina flint maize hybrid share seed isolation non-GM contamination. Needs: hybrid versus open-pollinated share and isolation from GM maize.
+
+### maize_flour (2026-12-19)
+
+- [ ] **`maize_flour--hopi-dryland-yield`** (Online): grain yield in kg/ha and failure rate for Hopi dry-farmed flour maize, by planting depth.
+  - **Where:** University of Arizona Indigenous crops project reports and Hopi agricultural extension work.
+  - **Needed for:** a yield figure and risk figure for the no-irrigation niche.
+- [ ] **`maize_flour--mesocotyl-depth`** (Open): Keywords: mesocotyl length emergence planting depth Hopi maize landrace seedling. Needs: emergence percent by sowing depth against standard maize.
+- [ ] **`maize_flour--andean-yield-and-days`** (Open): Keywords: maíz amiláceo Cusco rendimiento kg/ha días a madurez siembra altitud variedad. Needs: dry-grain yield, days to maturity and sowing dates by altitude band.
+- [ ] **`maize_flour--soft-kernel-storage`** (Open): Keywords: floury maize storage weevil mould Andean Hopi flour corn storage life. Needs: whether flour races store worse than flint or dent, in damage percent.
+- [ ] **`maize_flour--peru-statistics`** (Online): the Peruvian ministry's current area, production and yield series for amiláceo maize, split into dry grain and fresh.
+  - **Where:** the ministry's agrarian statistics portal.
+  - **Needed for:** settling the 226,000 ha against 195,000 ha conflict and a dry-grain yield.
+- [ ] **`maize_flour--grinding-and-choclo`** (Library): hand-grinding rates for soft kernels, and fresh choclo handling and shelf life.
+  - **Where:** Andean food-processing texts and Peruvian national agrarian research bulletins.
+  - **Needed for:** the processing chain fractions and the fresh-product deadline.

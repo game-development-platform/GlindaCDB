@@ -274,6 +274,7 @@ plain name with the cropID, doc and Finding.
     post-harvest is safest; a combined strategy cuts 600 mm to 400 mm.
   - `rice_upland` (`rice-upland.md`, Finding 3): **rain-fed** with a water rule, not a schedule: 20 mm in any
     5 days from sowing to about 15 days before harvest; stress at panicle initiation lengthens time to maturity.
+  - `maize_flour` (`maize-flour.md`, Finding 1): no irrigation at all; the whole season runs on moisture stored in the soil from winter snow, with sowing depth chosen from that moisture and grain from wet years stored against dry ones (6 in or more of rain in only 3 years of 10).
 - **Possible home:** a "Deficit tolerance by stage" line under "Water use" (threshold, measure, safe and
   costly stages, water saved, yield and revenue slopes).
 
