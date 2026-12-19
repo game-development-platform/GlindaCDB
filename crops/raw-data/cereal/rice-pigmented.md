@@ -55,7 +55,7 @@ paddy hazards). The waxy variant is the already-researched **`rice_glutinous_bla
   - **`rice_njavara`** (now researched, `rice-njavara.md`): Njavara, the Kerala medicinal rice of about 60 days, GI-registered, used in the Navarakizhi
     treatment (Finding 9, Uses). Its kernel pigmentation was **not established** in this pass, which is part of why it is
     proposed and not folded in.
-  - **`rice_highland_cold`**: cold-water, high-altitude paddy rice (Bhutan red rice up to about 2,600 m; the Philippine
+  - **`rice_highland_cold`** (now researched, `rice-highland-cold.md`; widened to include Jumli Marshi of Nepal): cold-water, high-altitude paddy rice (Bhutan red rice up to about 2,600 m; the Philippine
     Cordillera terraces are a likely second member, not shown to be pigmented), with a seedling cold-stress limit and a
     single short season (Finding 5).
   - `rice_matta` was considered and **not** proposed: parboiled Matta is a processing route (`parboil_grain`) applied to

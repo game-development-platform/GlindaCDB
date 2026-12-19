@@ -158,7 +158,7 @@ not the registered proprietor in the results read [8].
 5. **Which subgroup Njavara sits nearest** and the 2018 paper's full results (Finding 1): identified, not yet read.
 6. **GI certificate number, dates and the rules of the GI** (Finding 6).
 7. **Dehusking yield, storage life and authenticity testing.**
-8. **Whether the Wayanad black-glumed type belongs here or in `rice_highland_cold`** (proposed row; decision needed).
+8. **Whether the Wayanad black-glumed type belongs here or in `rice_highland_cold`** (now researched, `rice-highland-cold.md`): nothing found there shows it is a cold-water crop, so it stays here unless a source shows otherwise.
 
 ## Estimates and derivations
 

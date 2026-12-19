@@ -2704,6 +2704,30 @@ no usable text through the page fetcher; the trial preprint was read from its PD
   - **Keywords:** Rc Rd Kala4 genotype pigmented rice cultivars F1 dominance black pericarp.
   - **Needs:** Finding 1 and the Pollination line.
 
+### rice_highland_cold (2026-12-19)
+
+- [ ] **`rice_highland_cold--undp-jumla-marshi`** (Online): UNDP Nepal, "Jumla's golden harvest and the revival of Marshi Rice."
+  - **Where:** https://www.undp.org/nepal/stories/jumlas-golden-harvest-and-revival-marshi-rice (returned a refusal to scripts).
+  - **Needed for:** Jumla season calendar, area, practice and price (read at snippet depth only).
+- [ ] **`rice_highland_cold--fao-jumla-marshy-rice`** (Online): FAO Mountain Partnership product page "Jumla Marshy Rice."
+  - **Where:** https://www.fao.org/mountain-partnership/projects/mountain-partnership-products-initiative/jumla-marshy-rice/en (a login page was served instead).
+  - **Needed for:** the 2,400 to 3,050 m band and the product description.
+- [ ] **`rice_highland_cold--gautam-heliyon-2022`** (Online): Gautam and others (2022), Jumli Marshi study, *Heliyon*.
+  - **Where:** the *Heliyon* article on Jumli Marshi at Chumchaur (title and DOI to be confirmed); PMC copy if any.
+  - **Needed for:** the 3,050 m provenance, yield, practice and the decline in area.
+- [ ] **`rice_highland_cold--paudel-agron-nepal-2011`** (Online): Paudel (2011), *Agronomy Journal of Nepal*, on rice at the highest altitude (Chhumjul, Jumla; nepjol.info AJN 7519).
+  - **Where:** https://nepjol.info/index.php/AJN/article/view/7519/6105
+  - **Needed for:** the 3,000 m versus 3,050 m figures and Jumla yield.
+- [ ] **`rice_highland_cold--nbc-bhutan-paddy-booklet`** (Library): National Biodiversity Centre, Bhutan, paddy landrace booklet (41 local varieties with collection altitudes).
+  - **Where:** the nbc.gov.bt PDF link found by search returned not-found; the Centre or the Department of Agriculture.
+  - **Needed for:** cultivar altitude, maturity and seedling cold tolerance. Also covers `rice_pigmented--bhutan-elevation-cultivars`.
+- [ ] **`rice_highland_cold--marshi-pericarp-maturity`** (Open): pericarp colour, days to maturity and farm yield of Jumli Marshi.
+  - **Keywords:** Jumli Marshi grain colour pericarp; Marshi days to maturity Jumla; Jumla rice yield per hectare.
+  - **Needs:** whether Marshi belongs in `rice_pigmented` too, and the cycle length (Findings 3, 4, 5).
+- [ ] **`rice_highland_cold--tinawon-cold-yield`** (Open): whether Tinawon is cold-limited, its maturity and yield per hectare.
+  - **Keywords:** Tinawon rice maturity days yield per hectare Ifugao altitude; Cordillera heirloom rice cold.
+  - **Needs:** Open question 8.
+
 ### Backlog from docs already committed
 
 - [ ] **`lychee--isenberg-2016`** (Online): Isenberg, Carter, Hayes and others,
