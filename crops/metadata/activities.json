@@ -26,7 +26,9 @@
       "group": "land_preparation",
       "description": "Break up and prepare the soil before planting.",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "maize_sweet"
+      ],
       "note": ""
     },
     {
@@ -50,7 +52,8 @@
         "barley",
         "rice_wild",
         "rice_aromatic",
-        "rice_hybrid"
+        "rice_hybrid",
+        "maize_sweet"
       ],
       "note": ""
     },
@@ -193,7 +196,8 @@
         "rice_wild_water_bamboo",
         "rice_wild_water_bamboo_single_season",
         "rice_wild_water_bamboo_double_season",
-        "rice_aromatic"
+        "rice_aromatic",
+        "maize_sweet"
       ],
       "note": ""
     },
@@ -204,7 +208,8 @@
       "description": "Remove weeds from the plot.",
       "status": "accepted",
       "seenIn": [
-        "rice_aromatic"
+        "rice_aromatic",
+        "maize_sweet"
       ],
       "note": ""
     },
@@ -241,7 +246,8 @@
         "rice_wild",
         "rice_glutinous_black",
         "rice_pigmented",
-        "rice_hybrid_seed"
+        "rice_hybrid_seed",
+        "maize_sweet"
       ],
       "note": ""
     },
@@ -297,7 +303,8 @@
         "rice_wild_water_bamboo_double_season",
         "rice_aromatic",
         "maize",
-        "maize_dent"
+        "maize_dent",
+        "maize_sweet"
       ],
       "note": ""
     },
@@ -307,7 +314,9 @@
       "group": "harvesting",
       "description": "Hand-pick fruit or other organs selectively, often over several passes.",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "maize_sweet"
+      ],
       "note": ""
     },
     {
@@ -334,7 +343,9 @@
       "group": "observation",
       "description": "Scout the crop for pests, disease, maturity or condition.",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "maize_sweet"
+      ],
       "note": ""
     },
     {
@@ -405,7 +416,8 @@
         "rice_wild_water_bamboo_double_season",
         "rice_aromatic",
         "rice_hybrid_seed",
-        "maize_dent"
+        "maize_dent",
+        "maize_sweet"
       ],
       "note": ""
     },
@@ -475,7 +487,9 @@
       "group": "processing",
       "description": "Cook with sugar or heat to preserve (jam, jelly, syrup, canning).",
       "status": "accepted",
-      "seenIn": [],
+      "seenIn": [
+        "maize_sweet"
+      ],
       "note": ""
     },
     {

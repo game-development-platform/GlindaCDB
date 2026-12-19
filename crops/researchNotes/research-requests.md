@@ -2902,3 +2902,16 @@ no usable text through the page fetcher; the trial preprint was read from its PD
 - [ ] **`maize_dent--national-yields`** (Online): USDA NASS and FAOSTAT dent or field-corn yield by country and year.
   - **Where:** the NASS Quick Stats and FAOSTAT portals.
   - **Needed for:** average yields to set against the 260-269 bu/ac trial figures.
+
+### maize_sweet (2026-12-19)
+
+- [ ] **`maize_sweet--cut-kernel-recovery`** (Online): cut-kernel recovery from husked and unhusked ears, and blanching times for canning and freezing.
+  - **Where:** USDA AMS sweet corn for processing standards, and state processing-vegetable extension bulletins.
+  - **Needed for:** the yield fraction at each step of the processing chain.
+- [ ] **`maize_sweet--shelf-life-days`** (Open): Keywords: sweet corn shelf life days 32F su1 se sh2 sugar retention. Needs: days of acceptable quality by genotype class at 0°C.
+- [ ] **`maize_sweet--earworm-loss`** (Open): Keywords: corn earworm sweet corn percent ears damaged yield loss unsprayed. Needs: loss in percent with no insecticide, and residue limits on sprayed ears.
+- [ ] **`maize_sweet--days-sowing-to-harvest`** (Open): Keywords: sweet corn days to maturity cultivar su1 se sh2 growing degree days. Needs: sowing-to-harvest days or heat units by genotype class.
+- [ ] **`maize_sweet--seed-saving`** (Library): open-pollinated sugary seed saving, Golden Bantam isolation and dry-seed block.
+  - **Where:** seed-saving handbooks and university seed-production bulletins.
+  - **Needed for:** propagation, labour and isolation for the seed block.
+- [ ] **`maize_sweet--water-and-labour`** (Open): Keywords: sweet corn crop coefficient irrigation hand harvest labour hours per acre. Needs: sweet-corn water use and harvest labour per hectare.

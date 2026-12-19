@@ -37,7 +37,8 @@
         "rice_aromatic",
         "rice_glutinous_black",
         "maize",
-        "maize_dent"
+        "maize_dent",
+        "maize_sweet"
       ],
       "note": ""
     },
@@ -127,7 +128,8 @@
         "rye",
         "barley",
         "maize",
-        "maize_dent"
+        "maize_dent",
+        "maize_sweet"
       ],
       "note": ""
     },
@@ -153,7 +155,8 @@
         "rice_indica",
         "rice_aromatic",
         "rice_hybrid",
-        "rice_hybrid_seed"
+        "rice_hybrid_seed",
+        "maize_sweet"
       ],
       "note": ""
     },

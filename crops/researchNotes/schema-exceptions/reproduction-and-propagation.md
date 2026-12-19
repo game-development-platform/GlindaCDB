@@ -100,6 +100,9 @@ plain name with the cropID, doc and Finding.
   parthenocarpic cucumber (seedy if pollinated); pineapple (seeds from hummingbird pollination, which is
   why hummingbirds are banned in Hawaii); Asian persimmon (pollination-variant cultivars lose astringency
   only when seeded).
+  - `maize_sweet` (`maize-sweet.md`, Finding 2): the mirror of a wanted-pollination case. Pollen from field, pop or
+    ornamental corn (or, for supersweet, from normal or *se* sweet corn) turns this season's kernels starchy, so
+    isolation protects the current crop, not only seed purity; Purdue gives 700 ft, patents 100-400 ft.
 - **Possible home:** a "Pollination effect on product" line under "Pollination", including isolation
   from pollinators.
 
@@ -207,6 +210,8 @@ plain name with the cropID, doc and Finding.
   formed a new species); potato (hybrid true seed of a normally clonal crop); brown mustard (certified
   isolation 50 m, foundation 100 m) vs yellow mustard (self-incompatible).
   - `maize` (`maize.md`, Finding 3): an **obligate wind-pollinated outcrosser** sold as F1 hybrid seed; outcrossing is 12.9% at 1 m and about 0.23% at 46 m, with no consistent 0.1% even at 500 m, and seed fields use detasseling (60-90% by machine) or border male rows; it also crosses with teosinte.
+  - `maize_sweet` (`maize-sweet.md`, Finding 2): isolation distances for a vegetable crop disagree by source (30-213 m),
+    and *se* and *su1* types need not be isolated from each other while *sh2* must be isolated from both.
 - **Possible home:** a "Seed production" bullet: breeding system, hybrid system, isolation distance and
   which other rows or wild plants it crosses with.
 
@@ -302,6 +307,9 @@ plain name with the cropID, doc and Finding.
     independent genes** (pigmented pericarp, *Kala4*/*Pp*/*Pb*, and null *Wx*); the colour and the waxy trait can each
     be lost by outcrossing, and no direct test of their joint segregation was found.
 - **Seen in (imported):** nectarine (peach with a recessive allele; peach branches sport to nectarine).
+  - `maize_sweet` (`maize-sweet.md`, Naming and Finding 2): three product classes (*su1*, *se*, *sh2*) separated by single
+    endosperm alleles that block sugar-to-starch conversion; a stray pollen grain from the wrong class changes the ear.
+    Whether they are rows or cultivar groups was not decided.
 - **Possible home:** a note under "Cultivars" on the genetic link to the sibling row.
 
 ## 75 — A reproductive barrier to a sibling species that sets how the crop is bred

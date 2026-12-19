@@ -103,6 +103,8 @@ plain name with the cropID, doc and Finding.
     months frozen; blog-grade figures).
   - `rice_aromatic` (`rice-aromatic.md`, Finding 4): grain aroma (2AP) falls in store, fast in the first five weeks and by about 40-50% in three months at
     30 °C, while cold storage (4 °C) preserves it.
+  - `maize_sweet` (`maize-sweet.md`, Finding 3): kernel sugar converts to starch after picking, half lost within
+    24 h above 86 °F against 8% a day near freezing (Utah State); *se* and *sh2* types hold sweetness longer.
 - **Possible home:** a "Change in store" line under "Storage" (what changes, rate, threshold, reversible
   or not).
 
@@ -267,6 +269,8 @@ plain name with the cropID, doc and Finding.
   firm gels for glass noodles) vs arrowroot (fine granules).
   - `maize` (`maize.md`, Finding 5): kernel endosperm type (dent, flint, flour, waxy) and the *opaque-2* soft kernel against the hard-kernel QPM modifiers decide milling, cooking, nutrition and survival through harvest and storage.
   - `maize_dent` (`maize-dent.md`, Findings 1 and 2): the horny-to-floury endosperm ratio, read as test weight, density or floating kernels, sets dry-milling yield and breakage, and the grade table prices the lot on test weight, damage and BCFM.
+  - `maize_sweet` (`maize-sweet.md`, Findings 1-3): the *su1*/*se*/*sh2* endosperm genotype sets sugar level and how fast
+    it is lost after picking.
 - **Possible home:** a note under "Composition".
 
 ## 69 — A luxury product defined by extreme hand-processing labour
