@@ -35,7 +35,7 @@ contrasts are in `rice-indica.md` and `rice-japonica.md`. **This doc covers only
   sold for the aus season (Finding 3) were not shown here to be aus-group. This doc covers the **genetic group**, and reports
   season figures under the label "aus season" (Schema exception 81).
 - **Relatives considered:**
-  - **`rice_boro`** (newly proposed): the dry-season (winter, irrigated) Bangladeshi and Assamese rice, which overlaps aus
+  - **`rice_boro`** (now researched, `rice-boro.md`): the dry-season (winter, irrigated) Bangladeshi and Assamese rice, which overlaps aus
     genetically [2]. A season and ecotype row; not covered here.
   - **`rice_aromatic`** (researched): the nearest genetic relative, a hybrid of local wild rice and japonica that sits closer to aus than to indica [1].
     A fragrant aus type exists in north-east India (a population-genetics paper on north-east Indian landraces argues for a separate origin of aroma in aus) [7];

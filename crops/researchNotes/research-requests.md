@@ -2728,6 +2728,27 @@ no usable text through the page fetcher; the trial preprint was read from its PD
   - **Keywords:** Tinawon rice maturity days yield per hectare Ifugao altitude; Cordillera heirloom rice cold.
   - **Needs:** Open question 8.
 
+### rice_boro (2026-12-19)
+
+- [ ] **`rice_boro--bbs-area-production`** (Online): Bangladesh Bureau of Statistics yearbook or crop estimates giving boro area, production and yield by year, and the boro share of national rice.
+  - **Where:** bbs.gov.bd Yearbook of Agricultural Statistics (blocks scripts), or the Department of Agricultural Extension season estimates.
+  - **Needed for:** Finding 2 and E1 (4.65 and 4.75 Mha, 3.80 and 4.08 t/ha disagree by year).
+- [ ] **`rice_boro--haor-boro-brri-review`** (Library): BRRI scientists' 2017 review of boro rice in the haor basins (low temperature at the reproductive stage, flash flood at maturity).
+  - **Where:** the BRRI review found by search (only abstract and introduction read); title and DOI to be confirmed.
+  - **Needed for:** Findings 4 and 5: yield lost in an average year and the variety-duration trade-off.
+- [ ] **`rice_boro--irrigation-number-depth`** (Open): number of irrigations and depth per irrigation for boro by soil and pump type, and the water saved by alternate wetting and drying.
+  - **Keywords:** boro rice irrigation requirement mm number of irrigations AWD water saving Bangladesh; BRRI irrigation scheduling boro.
+  - **Needs:** Finding 3 and E2 (a planning 1,000 mm against a quoted 500 to 3,000 mm).
+- [ ] **`rice_boro--brri-variety-release`** (Online): BRRI variety release descriptions (dhan28, dhan29, dhan58, dhan67, dhan89): duration, seedling age, yield, cold tolerance.
+  - **Where:** brri.gov.bd rice variety pages (the PDF found by search was not opened).
+  - **Needed for:** Finding 6, the Cultivars line and seedling age.
+- [ ] **`rice_boro--assam-boro-area-yield`** (Open): area, yield, named landraces and cropping system of boro rice in Assam.
+  - **Keywords:** Assam boro rice area production yield; Assam Agricultural University boro varieties; Bodo boro landraces.
+  - **Needs:** Finding 8.
+- [ ] **`rice_boro--boro-arsenic-grain`** (Library): grain arsenic in boro against aman by water source, and any regulatory limit.
+  - **Keywords:** boro rice grain inorganic arsenic groundwater irrigation Bangladesh aman comparison.
+  - **Needs:** Finding 7 (one correlation read at snippet depth).
+
 ### Backlog from docs already committed
 
 - [ ] **`lychee--isenberg-2016`** (Online): Isenberg, Carter, Hayes and others,
