@@ -986,6 +986,17 @@
         "rice_pigmented"
       ],
       "note": "Black-rice bran is extracted for its anthocyanin (rice-glutinous-black.md, Uses). No accepted id covers a pigment extraction; closest rejected: extract_starch (starch, not pigment), extract_saponin (saponin), press_juice (no solvent step). Pairs with the proposed use-type dye_colorant."
+    },
+    {
+      "id": "stale_seedbed",
+      "name": "Prepare stale seedbed",
+      "group": "weeding",
+      "description": "Irrigate or flush the field to germinate weed seed, kill the seedlings with a non-selective herbicide or tillage, then sow the crop.",
+      "status": "proposed",
+      "seenIn": [
+        "rice_weedy"
+      ],
+      "note": "California rice control of weedy red rice: moist bed, enough days for emergence, then glyphosate or tillage, delaying planting (rice-weedy.md, Finding 6). Closest accepted ids are weed_plot (rejected: it removes weeds from the plot, with no pre-plant germination step) and till_soil (rejected: it does not trigger emergence). Timing and delay in days not sourced."
     }
   ]
 }

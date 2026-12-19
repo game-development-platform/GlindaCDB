@@ -43,14 +43,14 @@ paddy hazards). The waxy variant is the already-researched **`rice_glutinous_bla
   - **Red yeast rice** is rice (often indica) fermented with *Monascus* fungus, red from the fungal pigment and valued for
     monacolin K (identical to lovastatin) [21]. The colour is **not** from the grain. A separate fermented product, not a
     crop row; noted, not covered.
-  - **Weedy red rice** has the same pericarp but is a weed, not a crop (Finding 4); proposed as `rice_weedy`.
+  - **Weedy red rice** has the same pericarp but is a weed, not a crop (Finding 4); researched as `rice_weedy` (`rice-weedy.md`).
   - **Matta rice** is red-brown partly from **parboiling**, not only from pericarp pigment (Finding 10) [8].
   - **Chak-hao** includes non-pigmented (white, *angouba*) kernel types as well as black (*amubi*, *poireiton*) [9].
   - **Dyed and ash-blackened "black rice"** (Zhuang, Tay) is white glutinous rice and is in `rice-glutinous-black.md`.
 - **Cross-links:** `rice` (parent), `rice_glutinous_black`, `rice_tropical_japonica` and `rice_japonica` (where the
   trait arose), `rice_aromatic` (Chak-hao, Sang Yod, Mali Daeng are fragrant types), `rice_indica`.
 - **Newly proposed rows (added to the status table as `PROPOSED`):**
-  - **`rice_weedy`**: weedy red rice and weedy rice generally (*O. sativa* f. *spontanea* and de-domesticated types), a
+  - **`rice_weedy`** (now researched, `rice-weedy.md`): weedy red rice and weedy rice generally (*O. sativa* f. *spontanea* and de-domesticated types), a
     weed with its own biology, losses and control, not a crop (Finding 4).
   - **`rice_njavara`**: Njavara, the Kerala medicinal rice of about 60 days, GI-registered, used in the Navarakizhi
     treatment (Finding 9, Uses). Its kernel pigmentation was **not established** in this pass, which is part of why it is
@@ -312,7 +312,7 @@ so **the two disagree and neither is adopted**. Market-size reports range from *
 - **Source conflicts:** world black rice by country against the 62% China claim (Finding 11); Chak-hao GI year (2019 against
   2020) [9]; Karuppu Kavuni duration (130, 155, 150-170 days) and use (sweets only against idli and dosa) [12]; Riceberry
   parentage (Jao Hom Nin against Hom Nil) [10]; Bhutan elevation. None resolved.
-- **Decisions needed:** the three proposed rows (`rice_weedy`, `rice_njavara`, `rice_highland_cold`); whether pigment
+- **Decisions needed:** the two proposed rows (`rice_njavara`, `rice_highland_cold`; `rice_weedy` is now researched); whether pigment
   extraction belongs on a crop row at all.
 
 ## Estimates and derivations

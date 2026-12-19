@@ -46,6 +46,29 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### rice_weedy (2026-12-18)
+
+First research of `rice-weedy.md`, promoted from PROPOSED after the distinctiveness check passed. Every source was read at search-snippet depth only.
+
+- [ ] **`rice_weedy--us-cfr-361-seed-list`** (Online): current text of 7 CFR 361.6 and Part 360, to confirm whether red rice is a no-tolerance seed and a federal noxious weed.
+  - **Where:** eCFR, Title 7 Part 361 section 361.6 and Part 360 section 360.200 (ecfr.gov; blocks scripts).
+  - **Needed for:** Finding 8 and the invasiveness line.
+- [ ] **`rice_weedy--fao-red-rice-monograph`** (Online): full FAO red rice monograph (publication a1023e).
+  - **Where:** https://www.fao.org/docrep/pdf/010/a1023e/a1023e.pdf (only fragments read).
+  - **Needed for:** Findings 3, 4 and 6: losses by country, seed-bank life, spread routes.
+- [ ] **`rice_weedy--seed-longevity-years`** (Open): years weedy rice seed stays viable in soil by depth and climate.
+  - **Keywords:** weedy rice seed longevity soil years; red rice seedbank half-life.
+  - **Needs:** a persistence figure in years for the seed bank (Finding 4); only emergence by depth was read.
+- [ ] **`rice_weedy--colour-sorting-yield`** (Open): mass fraction removed and the fate of rejects when mills colour-sort red kernels.
+  - **Keywords:** colour sorter red rice reject milled rice dockage percentage.
+  - **Needs:** the yield fraction of the contaminant stream (Uses).
+- [ ] **`rice_weedy--control-cost-and-cultivars`** (Open): cost of stale seedbed, drill seeding and rotation, and competitive cultivars.
+  - **Keywords:** weedy rice control cost per hectare; competitive rice cultivars weedy rice.
+  - **Needs:** Finding 6.
+- [ ] **`rice_weedy--outcrossing-non-imi-traits`** (Library): gene-flow data for herbicide-tolerance traits other than imidazolinone.
+  - **Keywords:** glufosinate glyphosate tolerant rice weedy rice gene flow.
+  - **Needs:** Finding 5.
+
 ### rice_tropical_japonica (2026-12-18)
 
 First research of `rice-tropical-japonica.md`, promoted from PROPOSED after the distinctiveness check passed. Every source was read at search-snippet depth only.

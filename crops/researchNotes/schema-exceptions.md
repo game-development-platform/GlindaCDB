@@ -129,6 +129,8 @@ section files under [`schema-exceptions/`](schema-exceptions/):
 | 85 | A cultivar kept in production by a price premium that offsets a large yield penalty | OPEN | stand-harvest-and-labour |
 | 86 | A processing step that destroys the trait that defines the product | OPEN | postharvest-and-products |
 | 87 | Product trait is the ancestral wild-type state; the commodity crop is the loss-of-function mutant | OPEN | reproduction-and-propagation |
+| 88 | A weed that is a row in its own right, not a crop | OPEN | interactions-hazards-and-rules |
+| 89 | Trait gene passes from the tolerant crop to a weedy relative | OPEN | interactions-hazards-and-rules |
 
 ## Reviewed during the 2026-11-24 import and judged already covered
 

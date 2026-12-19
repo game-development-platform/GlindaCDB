@@ -286,6 +286,16 @@
         "barley"
       ],
       "note": "Surfaced by rye research (rye whiskey, vodka and gin are a signature use). The distill_spirit activity is accepted, but no use-type names the spirit product: beverage_fermented covers fermented drinks (wine, beer, cider, kvass), not distilled ones. Also seen in wheat/wheat_bread (both distilled - wheat.md, wheat-bread.md). Awaiting review."
+    },
+    {
+      "id": "breeding_germplasm",
+      "name": "Breeding germplasm",
+      "description": "A plant kept or collected as a donor of genes or traits for breeding other crops, not for its own harvest.",
+      "status": "proposed",
+      "seenIn": [
+        "rice_weedy"
+      ],
+      "note": "Weedy rice strains are proposed as donors of salt, blast, heat and submergence tolerance (rice-weedy.md, Finding 7). Closest accepted id is propagation (rejected: planting stock for the next crop, not a trait source). Awaiting review."
     }
   ]
 }

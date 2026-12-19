@@ -222,7 +222,7 @@ Religious block.
   chased.
 - **Eucharistic status** of rice not sourced.
 - **Domestication origin** (single versus multiple) remains disputed [2].
-- **Proposed rows** `rice_weedy`, `rice_njavara` and `rice_highland_cold` (from `rice-pigmented.md`) need a decision.
+- **`rice_weedy`** is now researched (`rice-weedy.md`, gate passed 2026-12-18). **Proposed rows** `rice_njavara` and `rice_highland_cold` (from `rice-pigmented.md`) need a decision.
 
 ## Estimates and derivations
 

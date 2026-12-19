@@ -85,6 +85,7 @@ plain name with the cropID, doc and Finding.
   horseradish (left roots spread); tacca.
   - `rice_african` (`rice-african.md`, Finding 2): displaced *O. glaberrima* lingers in most places **only as a
     weed in fields of Asian rice**; no yield-loss figure sourced.
+  - `rice_weedy` (`rice-weedy.md`, Findings 3-4): a rice-like weed that sheds seed before harvest and keeps a seed bank of over 1,000 seeds per m²; losses under 5% to 100% by place. The whole row is this trait (no sown crop).
 - **Possible home:** a "Volunteer persistence" line under "Invasiveness / biosecurity" (effect on the
   next crop, years to clear).
 
@@ -250,6 +251,7 @@ plain name with the cropID, doc and Finding.
   licences and IP. Other legal limits apply to the product or the harvest: content limits, pre-harvest
   intervals, quarantine movement, protected-origin caps, collecting permits and export bans.
 - **Seen in:**
+  - `rice_weedy` (`rice-weedy.md`, Finding 8): US federal noxious-weed rule lists red rice *Oryza* species and a no-tolerance seed list (current text not confirmed); EU, Italy and Malaysia not found.
   - `pear` (`pear.md`, Finding 7 and Hazards): protected-origin composition rules (Poiré Domfront at
     least 40% 'Plant de Blanc'; Herefordshire Perry up to 25% cider apple juice, chaptalisation to about
     9.5% potential alcohol); the US and EU 50 µg/kg patulin limits found are written for apple products,
@@ -406,3 +408,25 @@ plain name with the cropID, doc and Finding.
     place-tied marks are at Entry 66).
 - **Possible home:** a "Trademark / protected-variety regime" note under "Cultivars" or "Uses and
   processing" (controlling body, mandated cultivar, growing method, purity/composition specs).
+
+## 88 — A weed that is a row in its own right, not a crop
+
+- **Status:** OPEN (logged 2026-12-18).
+- **What doesn't fit:** every template bullet assumes a plant that is sown, tended and harvested. Here nothing is planted: the
+  plant arrives in the seed lot or the seed bank, rides the host crop's calendar, sheds before harvest, and its "yield" is a
+  **loss to another crop** and its "uses" are mostly none. Establishment, harvest, yield and storage have no honest values.
+  Wanted: host crop(s), loss range by method, spread routes, seed-bank behaviour, control methods with their trade-offs.
+- **Seen in:**
+  - `rice_weedy` (`rice-weedy.md`, Findings 2-6): the whole row.
+- **Possible home:** a separate weed template, or a "Weed behaviour" block (host, emergence match, shattering, dormancy,
+  seed-bank life, loss range, control options).
+
+## 89 — Trait gene passes from the tolerant crop to a weedy relative
+
+- **Status:** OPEN (logged 2026-12-18).
+- **What doesn't fit:** "Pollination" and "Propagation" record the crop's own breeding system. They have no place for the rate
+  at which a **herbicide-tolerance or other crop gene crosses into a weedy relative** and what that does to control.
+- **Seen in:**
+  - `rice_weedy` (`rice-weedy.md`, Finding 5): imidazolinone tolerance crossing from Clearfield rice to red rice at
+    0.003-0.25% per generation, higher at 54% relative humidity or more; resistant weeds carrying crop ALS haplotypes.
+- **Possible home:** a "Gene flow to relatives" line under "Pollination" (rate, conditions, consequence).

@@ -321,6 +321,7 @@ plain name with the cropID, doc and Finding.
 - **Seen in:**
   - `rice_aus` (`rice-aus.md`, Finding 4): *Pup1*/*PSTOL1* (low phosphorus) from Kasalath, heat-at-flowering tolerance in N22,
     *SUB1A* submergence tolerance from an aus-type donor; *Pup1* is largely absent from irrigated varieties.
+  - `rice_weedy` (`rice-weedy.md`, Finding 7): weedy strains as donors of salt tolerance (Na⁺/K⁺ regulation), blast resistance and heat and submergence tolerance; loci not sourced.
 - **Possible home:** a "Breeding value" line: trait, locus, donor cultivar, where the trait is missing.
 
 
