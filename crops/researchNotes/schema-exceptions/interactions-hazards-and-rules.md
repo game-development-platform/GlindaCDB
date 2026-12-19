@@ -369,6 +369,7 @@ plain name with the cropID, doc and Finding.
   - `rice_aromatic` (`rice-aromatic.md`, Finding 5): basmati (Indian GI since 2016 for seven states; EU PGI applications by India and Pakistan, disputed)
     and **Khao Hom Mali Thung Kula Rong-Hai** (EU PGI, light-sensitive paddy rice of 'KDML105' and 'RD15'), plus Bengal GIs for Gobindobhog,
     Tulaipanji and Kalonunia; Thung Kula Rong-Hai's poor, sandy, mildly saline soil is praised for aroma.
+  - `rice_njavara` (`rice-njavara.md`, Finding 6): GI "Navara Rice", proprietor the Navara Rice Farmers Society, Palakkad (registered, 2008 report; certificate details not found).
   - `rice_pigmented` (`rice-pigmented.md`, Finding 5): Chak-hao (GI No. 602), Palakkadan Matta, Njavara, Sang Yod (Phatthalung) and the Camargue IGP; the Bhutan GI is being sought. GI inclusion of red rice in the Camargue IGP not confirmed.
 - **Possible home:** a "Protected origin" note under "Uses and processing".
 
@@ -430,3 +431,13 @@ plain name with the cropID, doc and Finding.
   - `rice_weedy` (`rice-weedy.md`, Finding 5): imidazolinone tolerance crossing from Clearfield rice to red rice at
     0.003-0.25% per generation, higher at 54% relative humidity or more; resistant weeds carrying crop ALS haplotypes.
 - **Possible home:** a "Gene flow to relatives" line under "Pollination" (rate, conditions, consequence).
+
+## 90 — The harvested crop is applied to the body, not eaten
+
+- **Status:** OPEN (logged 2026-12-18).
+- **What doesn't fit:** "Uses and processing" assumes a food, drink, material or supplement. Njavara rice is **cooked and tied into hot
+  boluses applied to the skin** in a treatment (Navarakizhi); the rice is a therapy medium, and what is wanted is the amount per
+  treatment, the form (dehusked, unpolished), the cooking and the fate of the spent rice.
+- **Seen in:**
+  - `rice_njavara` (`rice-njavara.md`, Finding 5): four boluses in linen bags; quantity not sourced.
+- **Possible home:** a "Therapeutic application" block under "Uses and processing" (treatment, form, quantity, spent product).

@@ -997,6 +997,17 @@
         "rice_weedy"
       ],
       "note": "California rice control of weedy red rice: moist bed, enough days for emergence, then glyphosate or tillage, delaying planting (rice-weedy.md, Finding 6). Closest accepted ids are weed_plot (rejected: it removes weeds from the plot, with no pre-plant germination step) and till_soil (rejected: it does not trigger emergence). Timing and delay in days not sourced."
+    },
+    {
+      "id": "make_kizhi_bolus",
+      "name": "Make treatment boluses",
+      "group": "processing",
+      "description": "Cook rice or herbs and tie the hot mass into cloth bundles (boluses) for external application in a therapy.",
+      "status": "proposed",
+      "seenIn": [
+        "rice_njavara"
+      ],
+      "note": "Navarakizhi: cooked Njavara rice is tied in linen as four boluses and applied hot to the body (rice-njavara.md, Finding 5). Closest accepted ids are cook_preserve (rejected: preserves food) and steam_grain (rejected: no bundling or application). Quantity and cooking time not sourced."
     }
   ]
 }

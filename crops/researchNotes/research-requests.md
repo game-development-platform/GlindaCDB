@@ -46,6 +46,32 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### rice_njavara (2026-12-18)
+
+First research of `rice-njavara.md`, promoted from PROPOSED after the distinctiveness check passed. Every source was read at search-snippet depth only.
+
+- [ ] **`rice_njavara--frontiers-2018-shashtika`** (Online): full text of "The Prehistoric Indian Ayurvedic Rice Shashtika Is an Extant Early Domesticate With a Distinct Selection History," *Frontiers in Plant Science* 2018.
+  - **Where:** https://pmc.ncbi.nlm.nih.gov/articles/PMC6102419/ (PMC shows scripts a challenge).
+  - **Needed for:** Finding 1: nearest subgroup, clade placement, origin evidence.
+- [ ] **`rice_njavara--kau-thesis-inputs`** (Online): the Kerala Agricultural University thesis on inputs, productivity and quality in njavara.
+  - **Where:** krishikosh.egranth.ac.in item 5810155567.
+  - **Needed for:** Finding 3 and E1: yields by sowing date, biotype and land type, days to maturity.
+- [ ] **`rice_njavara--deepa-2007-food-chemistry`** (Library): Deepa, Singh and Nidhi, "Quality evaluation of medicinal rice cv. Njavara," *Food Chemistry* (2007/2008).
+  - **Where:** the journal, with an ICAR copy listed on krishikosh.
+  - **Needed for:** Finding 4: composition figures and cooking time.
+- [ ] **`rice_njavara--gi-registry-record`** (Online): the GI certificate for Navara Rice (number, dates, rules of the GI).
+  - **Where:** IP India GI public search, application record for Navara Rice (ipindia.gov.in).
+  - **Needed for:** Finding 6.
+- [ ] **`rice_njavara--season-duration-and-sowing`** (Open): primary field figures for days to maturity and sowing season.
+  - **Keywords:** Njavara days to maturity; Njavara duration 60 days field trial; Shashtika sali.
+  - **Needs:** Finding 2: the 60, 70-75 and 90-day claims conflict.
+- [ ] **`rice_njavara--navarakizhi-rice-quantity`** (Library): rice quantity per bolus and per course in Navarakizhi, from an Ayurvedic clinical text.
+  - **Keywords:** Njavarakizhi shashtika shali pinda sweda quantity; Panchakarma rice bolus.
+  - **Needs:** Finding 5 and the treatment chain.
+- [ ] **`rice_njavara--dehusking-yield-storage`** (Open): husk fraction, shelf life of dehusked Njavara, and authenticity testing.
+  - **Keywords:** Njavara shelf life; Njavara husk percentage; Navara adulteration SSR test.
+  - **Needs:** the food chain, Storage line and Hazards.
+
 ### rice_weedy (2026-12-18)
 
 First research of `rice-weedy.md`, promoted from PROPOSED after the distinctiveness check passed. Every source was read at search-snippet depth only.

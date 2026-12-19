@@ -52,7 +52,7 @@ paddy hazards). The waxy variant is the already-researched **`rice_glutinous_bla
 - **Newly proposed rows (added to the status table as `PROPOSED`):**
   - **`rice_weedy`** (now researched, `rice-weedy.md`): weedy red rice and weedy rice generally (*O. sativa* f. *spontanea* and de-domesticated types), a
     weed with its own biology, losses and control, not a crop (Finding 4).
-  - **`rice_njavara`**: Njavara, the Kerala medicinal rice of about 60 days, GI-registered, used in the Navarakizhi
+  - **`rice_njavara`** (now researched, `rice-njavara.md`): Njavara, the Kerala medicinal rice of about 60 days, GI-registered, used in the Navarakizhi
     treatment (Finding 9, Uses). Its kernel pigmentation was **not established** in this pass, which is part of why it is
     proposed and not folded in.
   - **`rice_highland_cold`**: cold-water, high-altitude paddy rice (Bhutan red rice up to about 2,600 m; the Philippine
@@ -312,7 +312,7 @@ so **the two disagree and neither is adopted**. Market-size reports range from *
 - **Source conflicts:** world black rice by country against the 62% China claim (Finding 11); Chak-hao GI year (2019 against
   2020) [9]; Karuppu Kavuni duration (130, 155, 150-170 days) and use (sweets only against idli and dosa) [12]; Riceberry
   parentage (Jao Hom Nin against Hom Nil) [10]; Bhutan elevation. None resolved.
-- **Decisions needed:** the two proposed rows (`rice_njavara`, `rice_highland_cold`; `rice_weedy` is now researched); whether pigment
+- **Decisions needed:** the proposed row `rice_highland_cold` (`rice_njavara` and `rice_weedy` are now researched); whether pigment
   extraction belongs on a crop row at all.
 
 ## Estimates and derivations
