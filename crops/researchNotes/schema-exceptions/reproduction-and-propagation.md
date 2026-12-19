@@ -348,3 +348,11 @@ plain name with the cropID, doc and Finding.
 - **Seen in:**
   - `rice_pigmented` (`rice-pigmented.md`, Findings 1 and 4): white rice is the *rc* mutant, red is dominant, and weedy red rice and Camargue red rice both carry functional *Rc*.
 - **Possible home:** a "Genetic basis of the trait" line under Pollination, stating which allele is ancestral and whether the trait is dominant over the commodity form.
+
+## Genetic group whose trait is inferred from genome content, not measured
+
+- **Status:** OPEN (logged 2026-12-19).
+- **What doesn't fit:** the template has stress-tolerance fields that expect a measured response. For a group whose value is a trait inferred from genome content (enriched cold-acclimation genes, 78.5-fold) and its habitat elevation, there is no field to mark "inferred, not measured", and elevation of the group's accessions has no field of its own.
+- **Seen in:**
+  - `rice_rojo` (`rice-rojo.md`, Finding 3 and Finding 4): cold tolerance is argued from the haplotype mosaic and a gene-ontology enrichment; no phenotype was measured. Elevation bands (800-1,600 m for Rojo, below 800 m for Malagasy indica, below 750 m for upland japonica) differ between groups on one island, and a second source gives 1,250-1,750 m.
+- **Possible home:** a "Trait evidence level" tag (measured / inferred) on tolerance lines, and an "Elevation range of cultivation" line under Climate zones.

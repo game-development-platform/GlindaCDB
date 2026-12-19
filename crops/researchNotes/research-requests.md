@@ -2849,3 +2849,23 @@ no usable text through the page fetcher; the trial preprint was read from its PD
   multiplication maintainer B line row ratio seed yield foundation seed
   protocol. Needs: A-line seed yield per hectare, A:B row ratio, labour and
   calendar for the foundation tier.
+
+### rice_rojo (2026-12-19)
+
+- [ ] **`rice_rojo--ahmadi-2021-supplement`** (Online): Ahmadi N et al. (2021), *Rice* 14:49,
+  doi:10.1186/s12284-021-00479-8, Supplementary Figure 3 and Supplementary Tables 1-6.
+  - **Where:** the journal's supplementary-information page.
+  - **Needed for:** the altitude distribution of Rojo accessions, collection sites,
+    the candidate cold-tolerance gene list.
+- [ ] **`rice_rojo--rice-2023`** (Online): *Rice* 2023, article s12284-023-00625-4, on Malagasy rice.
+  - **Where:** https://link.springer.com/article/10.1186/s12284-023-00625-4 (login redirect for scripts).
+  - **Needed for:** later work on the group. Not opened.
+- [ ] **`rice_rojo--cold-phenotype`** (Open): Keywords: Madagascar Rojo atypical rice group
+  cold tolerance spikelet sterility Vakinankaratra irrigated 1500 m. Needs: measured cold
+  response of Rojo accessions against indica and japonica checks.
+- [ ] **`rice_rojo--yield-and-quality`** (Open): Keywords: Madagascar high plateau irrigated rice
+  landrace yield t/ha growth cycle amylose Merina Betsileo. Needs: yield, days to maturity and
+  grain-quality figures for plateau lowland landraces.
+- [ ] **`rice_rojo--tahiry-2012`** (Library): Tahiry 2012 CIRAD report and Ahmadi et al. 2012,
+  *Genetic Resources and Crop Evolution* (s10722-012-9837-3, login-gated).
+  - **Needed for:** the 1,250-1,750 m habitat statement and the village-level variance figures.

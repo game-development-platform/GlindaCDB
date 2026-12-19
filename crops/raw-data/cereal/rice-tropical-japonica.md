@@ -41,7 +41,7 @@ tropical group.**
   rices are described as javanica and (in one study) as tropical japonica, but one search did not confirm that
   every bulu variety falls inside the tropical group [1].
 - **Newly proposed rows (not researched this pass):**
-  - **`rice_rojo`** — the *Rojo* group of Madagascar, an atypical, genetically separate Malagasy *O. sativa* group
+  - **`rice_rojo`** (gate run 2026-12-19: PASSED; now `rice-rojo.md`) — the *Rojo* group of Madagascar, an atypical, genetically separate Malagasy *O. sativa* group
     found mostly on the central high plateaux, from recombination between indica-aus admixes and bulu-type
     japonica; a cold-tolerance resource for tropical highlands (Finding 6) [5].
   - **`rice_ratoon`** (gate run 2026-12-19: PASSED; now `rice-ratoon.md`): the Texas and Louisiana ratoon crop found here (Finding 3) is one of its cases.
@@ -102,7 +102,7 @@ japonica; one line (IR65600-87-2-2-3) came from a Chinese japonica crossed with 
 cultivar [7]. The yield outcome of NPT lines was **not sourced**.
 
 **Finding 6 — Madagascar: tropical japonica bulu types, a cold-tolerant highland form, and an atypical group.** A 2021
-study named the **Rojo** group, an *O. sativa* group specific to Madagascar and mostly on the central high plateaux; it is thought to have
+study named the **Rojo** group (full doc: `rice-rojo.md`), an *O. sativa* group specific to Madagascar and mostly on the central high plateaux; it is thought to have
 formed by recombination between indica-aus admixes and **bulu-type** tropical japonica landraces in sympatry, plus selection for lowland culture [5]. The
 authors describe it as valuable for breeding **cold tolerance in tropical highlands** [5]. A 2013 conference abstract
 mentions cold-tolerant tropical japonica of very long grain in Madagascar [5]. The Malagasy indica and japonica groups lost **10-25%** of diversity (2021 paper) or
@@ -215,7 +215,7 @@ with Arkansas long-grain area the smallest since 1977/78 [19].
 - **Delayed-flood water use** (inches or m³/ha) for Arkansas and Louisiana. Request filed.
 - **Cultivar-level US long-grain yields and traits** (Cypress, Katy and later releases). Not returned by search.
 - **NPT outcome**: yield of the new-plant-type lines. Not sourced.
-- **Decisions needed:** the proposed `rice_rojo` row; whether the US long-grain ratoon system should drive `rice_ratoon`.
+- **Decisions needed:** whether the US long-grain ratoon system should drive `rice_ratoon`.
 - **Source conflicts:** FAO survey on US amylose (intermediate versus low) [13]; Malagasy diversity loss (10-25% against 30-40%) [5]; irrigated Brazilian rice as
   indica (IRRI) against 91% irrigated (market report), which counts different things [21].
 
