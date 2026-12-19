@@ -2842,3 +2842,10 @@ no usable text through the page fetcher; the trial preprint was read from its PD
 - [ ] **`rice_perennial--stubble-pests`** (Open): Keywords: perennial rice
   ratoon stubble tungro blast planthopper weed multi-year stand. Needs:
   measured disease, virus and weed carry-over across regrowth cycles.
+
+### rice_a_line_multiplication (2026-12-19, row rejected; request kept for the foundation tier of rice_hybrid_seed)
+
+- [ ] **`rice_hybrid_seed--a-line-multiplication`** (Open): Keywords: rice CMS A line
+  multiplication maintainer B line row ratio seed yield foundation seed
+  protocol. Needs: A-line seed yield per hectare, A:B row ratio, labour and
+  calendar for the foundation tier.

@@ -29,7 +29,14 @@ flowering-time problem and grower economics.** Shared biology is in `rice.md`; t
   Four of five tests differ. The project rule is to keep a row when in doubt.
 - **A crop defined by what it is for, not by what it is.** Like `rice_boro` (a season) and `rice_weedy` (a weed), this row is defined by the role the plants play. The shared biology is the same plant.
 - **Relatives considered:**
-  - **`rice_a_line_multiplication`** (newly proposed): the crop that makes the **female parent's own seed** (A line crossed with its maintainer B line), one tier above this one. The area ratio is about 1:50:6,000 for A-line multiplication to seed production to commercial planting (`rice-indica.md`), so it is about 1/50 of the seed crop's area. Its yield, labour and calendar were **not sourced**; the Telangana source says only that companies "supply the parental lines or foundation seeds" [2].
+  - **`rice_a_line_multiplication`** (**gate run 2026-12-19: REJECTED**, folded into this doc): the crop that makes the **female parent's own seed** by crossing the A line with its **maintainer (B line)**, one tier above this one. Tests:
+    - *Taxonomy:* **fails.** Same species; the B line is genetically near-identical to the A line except that it carries normal fertile cytoplasm [13].
+    - *Farming system:* **fails.** It is the same operation as this crop: male-sterile rows in alternate rows with a fertile pollinator, the same row-ratio range (6-12 sterile rows to 1-2 pollinator rows in typical practice [13]), the same GA3 and supplementary pollination, the same isolation rule (foundation seed of A, B and R lines: at least 200 m, against 100 m for hybrid seed [13]). Only the pollen parent changes (B instead of R). No source treats it as a different operation, and none gave a separate yield, labour figure or calendar for it (searches 2026-12-19).
+    - *Harvest and product:* **fails.** The product is still a seed lot for sowing; the tier (foundation or breeder seed) is a seed-class label that rice-hybrid-seed already handles through the foundation and certified standards (Finding 2).
+    - *Range:* **fails, as far as sourced.** The same seed-growing regions and companies; no separate range found.
+    - *Hazards:* **fails.** Flowering mismatch, cold reversion and heat are the same (Findings 3 and 4); the one added concern is that a failure of synchronisation gives poor or no seed set (a review snippet) [13], which is Finding 4's hazard.
+    - *Uses:* **same.**
+    - Only the scale differs (about 1/50 of the seed crop's area, from `rice-indica.md`), and that is not a distinctness test. **Result: REJECTED.** Where a downstream model needs it, treat it as this crop with the B line as the pollen parent. The B line's own seed (a fertile inbred) is multiplied like inbred seed (see the next bullet). The status row stays so the decision is not re-litigated; if a source later shows a distinct A-line yield, labour or calendar, it can be reopened.
   - **Certified inbred seed** (not proposed): the Telangana source says that for inbred varieties "the main difference between grain and seed production is the removal of off-types" and that guidance from organizers is less needed [2]. China's inbred seed crop yields **7,846 kg/ha** [3]. This is a **note**, not a row; it is kept in the Yield line below.
   - **Two-line seed production** (not proposed): the same crop with a temperature- or day-length-switched sterile line. The extra hazard is in `rice-hybrid.md`, Finding 3. Treated here as a variant.
   - **Third-generation hybrid rice** (genic male sterile line kept by a transgenic maintainer): in Finding 7, not a row.
@@ -104,7 +111,7 @@ Not sourced. No hybrid-seed-specific use was found; see `rice.md`.
 
 - **Why the GA3 dose is 75 g/ha in one standard and 250-300 g/ha in the trials** (Finding 3): parents, season, formulation or measurement unit; a trial against the standard on one line would settle it. Request filed.
 - **Seed-crop yield with a consistent definition:** 2.3, 2.4 and 2.7 t/ha for China, 1.0-1.5 elsewhere (Finding 1). Request filed.
-- **A-line multiplication** yield, labour and calendar (proposed row `rice_a_line_multiplication`). Request filed.
+- **A-line multiplication** yield, labour and calendar (row `rice_a_line_multiplication` rejected as a separate crop; the figures are still wanted for this crop's foundation tier). Request filed.
 - **The seed crop's calendar and duration** in China (Hainan winter, Hunan summer), India (Telangana seasons) and elsewhere; staggered-sowing intervals. Request filed.
 - **Male-parent grain:** whether it is sold, fed or discarded, and its value (Harvest stages). Request filed.
 - **Drying, grading and packing yield fractions** (Uses and processing; 90-92% grading recovery is the only one found). Request filed.
@@ -146,3 +153,4 @@ Accessed 2026-12-19 unless stated. "Opened" means the page or file was fetched a
 [10] Seed-production climate items in `rice-hybrid.md` (sources 7 and 8 there) are reused for the cold and heat limits; **not re-opened**.
 [11] Pre-harvest sprouting in early-rice TGMS lines, *Agronomy* 2018 8(9):191, with a review of dormancy in rice (PMC8583970). **Snippet depth.**
 [12] A paper on panicle rot in rice male-sterile lines treated with flowering promoters and fungicides (Atlantis Press, PDF). **Snippet depth;** the text extraction was fragmented.
+[13] A-line multiplication and maintainer-line role, search snippets 2026-12-19: Vikaspedia hybrid rice production page; FAO hybrid rice paper (w8595t); a Frontiers in Plant Science 2025 hybrid seed article (10.3389/fpls.2025.1704773); Rice 2024 (s12284-024-00688-x). **Snippet depth.** Supplied: B line as maintainer, row ratios, 200 m foundation isolation. No A-line multiplication yield was found.
