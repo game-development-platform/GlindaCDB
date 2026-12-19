@@ -2915,3 +2915,15 @@ no usable text through the page fetcher; the trial preprint was read from its PD
   - **Where:** seed-saving handbooks and university seed-production bulletins.
   - **Needed for:** propagation, labour and isolation for the seed block.
 - [ ] **`maize_sweet--water-and-labour`** (Open): Keywords: sweet corn crop coefficient irrigation hand harvest labour hours per acre. Needs: sweet-corn water use and harvest labour per hectare.
+
+### maize_flint (2026-12-19)
+
+- [ ] **`maize_flint--grit-yield-and-premium`** (Online): dry-milling grit and flaking-grit yield per tonne of flint, and the premium paid over dent.
+  - **Where:** Argentine flint export and milling trade bodies, and the 2024 Crop Science paper on yield and milling trade-offs (Abdala et al., 64:149-163).
+  - **Needed for:** the yield fraction at each step of the milling chain, and the price premium that offsets the 10-20% yield gap.
+- [ ] **`maize_flint--cold-germination`** (Open): Keywords: flint dent cold test germination chilling tolerance emergence 10C seedling vigour. Needs: emergence percent in cold soil for flint against dent.
+- [ ] **`maize_flint--storage-life`** (Open): Keywords: flint corn storage life years mould weevil hardness field standing. Needs: whether flint keeps longer than dent, and field standing loss.
+- [ ] **`maize_flint--vermont-yields`** (Online): bushels per acre and test weight for heirloom Northern Flint varieties.
+  - **Where:** University of Vermont Northwest Crops and Soils Program reports, 2019 and 2023.
+  - **Needed for:** a yield figure for the heirloom flint niche.
+- [ ] **`maize_flint--seed-system`** (Open): Keywords: Argentina flint maize hybrid share seed isolation non-GM contamination. Needs: hybrid versus open-pollinated share and isolation from GM maize.

@@ -362,6 +362,8 @@ plain name with the cropID, doc and Finding.
   - `rice_bomba` (`rice-bomba.md`, Finding 4 and Estimates): about 3 t/ha against about 7.5 t/ha for other Spanish japonica, sold at about
     1,790 EUR/t against about 610 EUR/t (2.9 times the price), giving about 5,370 against about 4,575 EUR/ha gross at similar production
     cost; a consumer-press source says growers nearly abandoned it when cooperatives paid by weight.
+  - `maize_flint` (`maize-flint.md`, Findings 1 and 3): flint yields 10-20% below dent hybrids in Argentina, and growers are paid
+    premiums to cover the gap (amount Not sourced), so the dry-milling market, not the agronomy, keeps the type in production.
 - **Possible home:** a "Yield against price" note under "Yield" (yield ratio, price ratio and gross income per hectare against the
   standard cultivar of the same crop).
 

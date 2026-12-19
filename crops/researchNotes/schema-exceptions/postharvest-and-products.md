@@ -271,6 +271,8 @@ plain name with the cropID, doc and Finding.
   - `maize_dent` (`maize-dent.md`, Findings 1 and 2): the horny-to-floury endosperm ratio, read as test weight, density or floating kernels, sets dry-milling yield and breakage, and the grade table prices the lot on test weight, damage and BCFM.
   - `maize_sweet` (`maize-sweet.md`, Findings 1-3): the *su1*/*se*/*sh2* endosperm genotype sets sugar level and how fast
     it is lost after picking.
+  - `maize_flint` (`maize-flint.md`, Findings 1 and 3): the hard vitreous endosperm sets milling behaviour (large grits, polenta, hominy) and
+    costs 10-20% of yield against dent; screen retention is the milling measure and nitrogen shortage lowers it.
 - **Possible home:** a note under "Composition".
 
 ## 69 — A luxury product defined by extreme hand-processing labour

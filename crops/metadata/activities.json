@@ -27,7 +27,8 @@
       "description": "Break up and prepare the soil before planting.",
       "status": "accepted",
       "seenIn": [
-        "maize_sweet"
+        "maize_sweet",
+        "maize_flint"
       ],
       "note": ""
     },
@@ -53,7 +54,8 @@
         "rice_wild",
         "rice_aromatic",
         "rice_hybrid",
-        "maize_sweet"
+        "maize_sweet",
+        "maize_flint"
       ],
       "note": ""
     },
@@ -197,7 +199,8 @@
         "rice_wild_water_bamboo_single_season",
         "rice_wild_water_bamboo_double_season",
         "rice_aromatic",
-        "maize_sweet"
+        "maize_sweet",
+        "maize_flint"
       ],
       "note": ""
     },
@@ -209,7 +212,8 @@
       "status": "accepted",
       "seenIn": [
         "rice_aromatic",
-        "maize_sweet"
+        "maize_sweet",
+        "maize_flint"
       ],
       "note": ""
     },
@@ -247,7 +251,8 @@
         "rice_glutinous_black",
         "rice_pigmented",
         "rice_hybrid_seed",
-        "maize_sweet"
+        "maize_sweet",
+        "maize_flint"
       ],
       "note": ""
     },
@@ -304,7 +309,8 @@
         "rice_aromatic",
         "maize",
         "maize_dent",
-        "maize_sweet"
+        "maize_sweet",
+        "maize_flint"
       ],
       "note": ""
     },
@@ -417,7 +423,8 @@
         "rice_aromatic",
         "rice_hybrid_seed",
         "maize_dent",
-        "maize_sweet"
+        "maize_sweet",
+        "maize_flint"
       ],
       "note": ""
     },
@@ -442,7 +449,8 @@
         "barley",
         "rice_aromatic",
         "maize",
-        "maize_dent"
+        "maize_dent",
+        "maize_flint"
       ],
       "note": ""
     },
@@ -663,7 +671,8 @@
         "rice_glutinous",
         "rice_aromatic",
         "maize",
-        "maize_dent"
+        "maize_dent",
+        "maize_flint"
       ],
       "note": ""
     },
