@@ -40,7 +40,8 @@
         "maize_dent",
         "maize_sweet",
         "maize_flint",
-        "maize_flour"
+        "maize_flour",
+        "maize_popcorn"
       ],
       "note": ""
     },
@@ -161,7 +162,8 @@
         "rice_hybrid_seed",
         "maize_sweet",
         "maize_flint",
-        "maize_flour"
+        "maize_flour",
+        "maize_popcorn"
       ],
       "note": ""
     },

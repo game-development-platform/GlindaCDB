@@ -1,6 +1,6 @@
 # cereal crop status
 
-Cereal progress as of 2026-12-19: **the wheat group (9 rows), maize (umbrella, dent, sweet, flint and flour rows), barley, rye, triticale and the whole rice group (29 rows) are researched** (45 rows `RESEARCHED`; the rice group has 28 researched rows plus `rice_a_line_multiplication`, which is `REJECTED` and folded into `rice-hybrid-seed.md`). No rice row is `PROPOSED`. The remaining 21 `OUT-OF-DATE` rows (maize, sorghum, oats, millets, teff, amaranth, buckwheat, quinoa, canary seed, kernza and others) are sourced from the private source project's crop-tracking index, whose research was done under a legacy, pre-repo format and has never been transcribed into a public-ready file, so they are marked `OUT-OF-DATE` rather than `LISTED`.
+Cereal progress as of 2026-12-19: **the wheat group (9 rows), maize (umbrella, dent, sweet, flint, flour and popcorn rows), barley, rye, triticale and the whole rice group (29 rows) are researched** (46 rows `RESEARCHED`; the rice group has 28 researched rows plus `rice_a_line_multiplication`, which is `REJECTED` and folded into `rice-hybrid-seed.md`). No rice row is `PROPOSED`. The remaining 20 `OUT-OF-DATE` rows (maize, sorghum, oats, millets, teff, amaranth, buckwheat, quinoa, canary seed, kernza and others) are sourced from the private source project's crop-tracking index, whose research was done under a legacy, pre-repo format and has never been transcribed into a public-ready file, so they are marked `OUT-OF-DATE` rather than `LISTED`.
 
 | cropID | Scientific name | Raw data file name | Related crops | Date of last update | Status |
 |---|---|---|---|---|---|
@@ -47,7 +47,7 @@ Cereal progress as of 2026-12-19: **the wheat group (9 rows), maize (umbrella, d
 | maize_sweet | *Zea mays saccharata* | maize-sweet.md | `maize`, `maize_dent`, `maize_baby_corn`, `maize_flint`, `maize_popcorn` | 2026-12-19 | RESEARCHED |
 | maize_flint | *Zea mays indurata* | maize-flint.md | `maize`, `maize_dent`, `maize_flour`, `maize_popcorn`, `maize_pigmented` | 2026-12-19 | RESEARCHED |
 | maize_flour | *Zea mays amylacea* | maize-flour.md | `maize`, `maize_dent`, `maize_flint`, `maize_pigmented` | 2026-12-19 | RESEARCHED |
-| maize_popcorn | *Zea mays everta* |  | `maize` |  | OUT-OF-DATE |
+| maize_popcorn | *Zea mays everta* | maize-popcorn.md | `maize`, `maize_flint`, `maize_sweet` | 2026-12-19 | RESEARCHED |
 | maize_waxy | *Zea mays ceratina* |  | `maize` |  | OUT-OF-DATE |
 | maize_choclo | *Zea mays amylacea* (fresh immature Andean ears) |  | `maize`, `maize_flour`, `maize_sweet` |  | PROPOSED |
 | maize_pigmented | *Zea mays* (blue, purple and red anthocyanin maize) |  | `maize`, `maize_flour` |  | PROPOSED |

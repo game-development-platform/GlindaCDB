@@ -356,3 +356,11 @@ plain name with the cropID, doc and Finding.
   - `rice_pigmented` (`rice-pigmented.md`, Findings 2, 3 and 10): the red or black bran carries the pigment, so polishing removes the defining trait; Bhutan sells it semi-milled and Venere whole-grain. Bran-on rice keeps less well and cooks about 35-40 min. Parboiled Matta shows the reverse: a processing step (parboiling) supplies the colour. No red-bran milling curve sourced.
 - **Possible home:** a "Trait retention by step" note under "Uses and processing", giving the retained fraction of the
   defining trait after each step.
+
+## 96 — Quality set by a target moisture band, not by drier-is-safer
+
+- **Status:** OPEN (logged 2026-12-19).
+- **What doesn't fit:** "Storage" assumes the safe direction is drier. For popcorn, popping volume peaks in a band (12-14.5% across sources, 14.0% in one study), so the target is a band to hold, drying too fast cracks the endosperm, and a store in dry air can lose half a point in a day. The template has no field for a target moisture and a drying rate limit.
+- **Seen in:**
+  - `maize_popcorn` (`maize-popcorn.md`, Finding 1): target 13-14.5%; combine harvest at 14-18% and hand harvest at 18-20% so a drying step is required; store at 32-40°F with humidity control; whether going below the band ruins popping was not confirmed.
+- **Possible home:** a "Target moisture band" line under Storage (band, harvest moisture, and the drying rate or humidity that keeps it).

@@ -29,7 +29,8 @@
       "seenIn": [
         "maize_sweet",
         "maize_flint",
-        "maize_flour"
+        "maize_flour",
+        "maize_popcorn"
       ],
       "note": ""
     },
@@ -57,7 +58,8 @@
         "rice_hybrid",
         "maize_sweet",
         "maize_flint",
-        "maize_flour"
+        "maize_flour",
+        "maize_popcorn"
       ],
       "note": ""
     },
@@ -216,7 +218,8 @@
         "rice_aromatic",
         "maize_sweet",
         "maize_flint",
-        "maize_flour"
+        "maize_flour",
+        "maize_popcorn"
       ],
       "note": ""
     },
@@ -256,7 +259,8 @@
         "rice_hybrid_seed",
         "maize_sweet",
         "maize_flint",
-        "maize_flour"
+        "maize_flour",
+        "maize_popcorn"
       ],
       "note": ""
     },
@@ -315,7 +319,8 @@
         "maize_dent",
         "maize_sweet",
         "maize_flint",
-        "maize_flour"
+        "maize_flour",
+        "maize_popcorn"
       ],
       "note": ""
     },
@@ -431,7 +436,8 @@
         "maize_dent",
         "maize_sweet",
         "maize_flint",
-        "maize_flour"
+        "maize_flour",
+        "maize_popcorn"
       ],
       "note": ""
     },
@@ -458,7 +464,8 @@
         "maize",
         "maize_dent",
         "maize_flint",
-        "maize_flour"
+        "maize_flour",
+        "maize_popcorn"
       ],
       "note": ""
     },

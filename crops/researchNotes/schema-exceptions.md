@@ -137,6 +137,7 @@ section files under [`schema-exceptions/`](schema-exceptions/):
 | 93 | A second harvest whose size depends on how the first was taken | OPEN | stand-harvest-and-labour |
 | 94 | Genetic group whose trait is inferred from genome content, not measured | OPEN | reproduction-and-propagation |
 | 95 | Emergence from depth: sowing depth set by soil moisture, and a seedling trait that allows it | OPEN | reproduction-and-propagation |
+| 96 | Quality set by a target moisture band, not by drier-is-safer | OPEN | postharvest-and-products |
 
 ## Reviewed during the 2026-11-24 import and judged already covered
 

@@ -377,6 +377,7 @@ plain name with the cropID, doc and Finding.
 - **Seen in:**
   - `rice_hybrid_seed` (`rice-hybrid-seed.md`, Finding 6): Telangana tiers (company, organizer, grower); organizer commission USD 0.04-0.09/kg; advance USD 116-155/ha;
     150-300 farmers per organizer; payment in 45-90 days; one study puts 53.64% of gains with companies and 10.26% with growers (snippet depth).
+  - `maize_popcorn` (`maize-popcorn.md`, Finding 3): nearly all of about 250,000 U.S. acres are grown under contract, and the processor normally picks the variety and the acreage; price and yield terms Not sourced.
 - **Possible home:** a "Contract structure" block under "Labor" or "Markets": tiers, price basis, advance, payment delay, shortfall rule, and the grower's share of costs and gains.
 
 ## 93 — A second harvest whose size depends on how the first was taken
