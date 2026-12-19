@@ -266,6 +266,7 @@ plain name with the cropID, doc and Finding.
 - **Seen in (imported):** edible canna (30-100 µm granules, among the largest known; fast settling, clear
   firm gels for glass noodles) vs arrowroot (fine granules).
   - `maize` (`maize.md`, Finding 5): kernel endosperm type (dent, flint, flour, waxy) and the *opaque-2* soft kernel against the hard-kernel QPM modifiers decide milling, cooking, nutrition and survival through harvest and storage.
+  - `maize_dent` (`maize-dent.md`, Findings 1 and 2): the horny-to-floury endosperm ratio, read as test weight, density or floating kernels, sets dry-milling yield and breakage, and the grade table prices the lot on test weight, damage and BCFM.
 - **Possible home:** a note under "Composition".
 
 ## 69 — A luxury product defined by extreme hand-processing labour

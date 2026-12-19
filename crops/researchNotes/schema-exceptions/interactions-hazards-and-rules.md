@@ -111,6 +111,7 @@ plain name with the cropID, doc and Finding.
   bean, lupin, oats, buckwheat, sorghum-sudangrass, sunn hemp, annual ryegrass (cover crops
   or green manures).
   - `rice_pigmented` (`rice-pigmented.md`, Finding 4): the red pericarp that defines the crop also marks weedy red rice, with yield losses of 16-88% by country in white-rice crops; a deliberately grown pigmented crop is itself a contaminant of nearby white rice (Camargue red rice arose from a white x weedy red cross).
+  - `maize_dent` (`maize-dent.md`, Finding 4): corn after corn costs **2-27%** by study (4.3% over 748,374 records, 14% Iowa eight-year mean), the penalty grows for about 3 years then levels off, and corn rootworm builds up in continuous corn though it has adapted to rotation.
 - **Possible home:** a "Rotation" bullet: fallow or interval needed, effect on the next crop, cover-crop
   use.
 

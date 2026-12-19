@@ -296,7 +296,8 @@
         "rice_wild_water_bamboo_single_season",
         "rice_wild_water_bamboo_double_season",
         "rice_aromatic",
-        "maize"
+        "maize",
+        "maize_dent"
       ],
       "note": ""
     },
@@ -375,7 +376,8 @@
         "barley",
         "rice_wild",
         "rice_aromatic",
-        "rice_hybrid_seed"
+        "rice_hybrid_seed",
+        "maize_dent"
       ],
       "note": ""
     },
@@ -402,7 +404,8 @@
         "rice_wild_water_bamboo_single_season",
         "rice_wild_water_bamboo_double_season",
         "rice_aromatic",
-        "rice_hybrid_seed"
+        "rice_hybrid_seed",
+        "maize_dent"
       ],
       "note": ""
     },
@@ -426,7 +429,8 @@
         "rye",
         "barley",
         "rice_aromatic",
-        "maize"
+        "maize",
+        "maize_dent"
       ],
       "note": ""
     },
@@ -437,7 +441,8 @@
       "description": "Trim, sort and grade produce by size and quality.",
       "status": "accepted",
       "seenIn": [
-        "rice_hybrid_seed"
+        "rice_hybrid_seed",
+        "maize_dent"
       ],
       "note": ""
     },
@@ -643,7 +648,8 @@
         "barley",
         "rice_glutinous",
         "rice_aromatic",
-        "maize"
+        "maize",
+        "maize_dent"
       ],
       "note": ""
     },

@@ -2888,3 +2888,17 @@ no usable text through the page fetcher; the trial preprint was read from its PD
 - [ ] **`maize--aflatoxin-limits`** (Open): Keywords: EU aflatoxin maize limit regulation 2023/915, FDA corn aflatoxin action level 20 ppb. Needs: current limits to settle the conflict.
 - [ ] **`maize--ritual-ethnography`** (Library): Hopi, Maya, Aztec and Andean maize ritual ethnography.
   - **Needed for:** required-or-customary and the rules on which parts, timing and preparation.
+
+### maize_dent (2026-12-19)
+
+- [ ] **`maize_dent--grade-table-current`** (Online): US corn grades and grade requirements, current text of 7 CFR 810.404.
+  - **Where:** https://www.ecfr.gov/current/title-7/subtitle-B/chapter-VIII/subchapter-A/part-810/subpart-D
+  - **Needed for:** confirming the 54.0 lb/bu, 5.0%, 0.2% and 3.0% limits, which came from a 1996 table.
+- [ ] **`maize_dent--hardness-thresholds`** (Library): Cereal Chemistry 1990 hybrid hardness study (67:523) and the 1993 first-break grit lot study.
+  - **Where:** https://www.cerealsgrains.org/publications/cc/backissues/1990/Documents/67_523.pdf
+  - **Needed for:** the 58.0 lb/bu, 36% floaters and 16% broken thresholds, and grit yield fractions.
+- [ ] **`maize_dent--field-loss-and-drying-cost`** (Open): Keywords: corn harvest moisture field loss lodging ear drop per week grain drying fuel per point. Needs: weekly field loss for standing corn, and drying fuel per point of moisture removed.
+- [ ] **`maize_dent--rootworm-share`** (Open): Keywords: continuous corn yield penalty rootworm share Bt rotation-resistant. Needs: the part of the corn-after-corn penalty that is rootworm.
+- [ ] **`maize_dent--national-yields`** (Online): USDA NASS and FAOSTAT dent or field-corn yield by country and year.
+  - **Where:** the NASS Quick Stats and FAOSTAT portals.
+  - **Needed for:** average yields to set against the 260-269 bu/ac trial figures.

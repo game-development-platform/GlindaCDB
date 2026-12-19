@@ -81,6 +81,7 @@ plain name with the cropID, doc and Finding.
     alternative to lifting); coontie (starch 20% in winter vs 8% in summer); avocado (never ripens on the
     tree, so fruit is stored there for months); grapefruit (late harvest lowers the next crop, see entry 1).
   - `maize` (`maize.md`, Finding 9): the husked, non-shattering ear stands on the plant and dries in the field after black layer, so the field is the store; the weekly loss was not sourced.
+  - `maize_dent` (`maize-dent.md`, Finding 3): grain is left to dry on the plant at 0.5-0.7 points of moisture a day from black layer at 26-39% down to a 14-23% plateau, so the harvest date sets the drying bill; field loss was not sourced.
 - **Possible home:** a "Field holding" line under "Harvest stages / windows" (maximum days, quality
   change, losses).
 

@@ -36,7 +36,8 @@
         "rice_wild_water_bamboo_double_season",
         "rice_aromatic",
         "rice_glutinous_black",
-        "maize"
+        "maize",
+        "maize_dent"
       ],
       "note": ""
     },
@@ -125,7 +126,8 @@
         "triticale",
         "rye",
         "barley",
-        "maize"
+        "maize",
+        "maize_dent"
       ],
       "note": ""
     },
@@ -226,7 +228,8 @@
         "wheat_durum",
         "wheat_durum_spring",
         "triticale",
-        "maize"
+        "maize",
+        "maize_dent"
       ],
       "note": ""
     },
