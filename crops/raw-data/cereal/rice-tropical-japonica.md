@@ -44,8 +44,7 @@ tropical group.**
   - **`rice_rojo`** — the *Rojo* group of Madagascar, an atypical, genetically separate Malagasy *O. sativa* group
     found mostly on the central high plateaux, from recombination between indica-aus admixes and bulu-type
     japonica; a cold-tolerance resource for tropical highlands (Finding 6) [5].
-  - **`rice_ratoon`** is already `PROPOSED`; the Texas and Louisiana ratoon crop found here (Finding 3) is added to
-    its cross-links. No new row.
+  - **`rice_ratoon`** (gate run 2026-12-19: PASSED; now `rice-ratoon.md`): the Texas and Louisiana ratoon crop found here (Finding 3) is one of its cases.
 - **Considered and not proposed:** **US long-grain** as a market class (the crop itself, so it is this row), and
   named US cultivars (cultivar notes only).
 - **Cross-links:** `rice`, `rice_japonica`, `rice_upland`, `rice_glutinous`, `rice_aromatic`, `rice_indica`,

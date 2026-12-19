@@ -46,6 +46,28 @@ are never committed: this project keeps citations and findings only.
 
 ## Outstanding requests
 
+### rice_ratoon (2026-12-19)
+
+First research of `rice-ratoon.md`, promoted from PROPOSED after the distinctiveness check passed. The tropics review, the China review and the central-China energy paper were opened in part; mechanisation, stubble-height, nitrogen-timing, Indian and area items were read at search-snippet depth only.
+
+- [ ] **`rice_ratoon--saito-2024-fcr-tables`** (Online): the data tables and figures of the 68-study review in *Field Crops Research* 314:109414.
+  - **Where:** https://pmc.ncbi.nlm.nih.gov/articles/PMC11203393/ (tables and supplementary data).
+  - **Needed for:** Finding 1: main and ratoon yields by study, so ratios can be recomputed.
+- [ ] **`rice_ratoon--stubble-height-trials`** (Library): the Cambridge *Experimental Agriculture* paper on early harvesting and stubble height, and the Korean stubble-height study.
+  - **Needed for:** Finding 3: the conflicting optimum heights.
+- [ ] **`rice_ratoon--mechanised-ratoon-loss`** (Online): *Journal of Integrative Agriculture* 2024 and *Agronomy* trials on combine rolling and stubble righting.
+  - **Needed for:** Finding 4: the 3.8-20.1% loss range by machine type.
+- [ ] **`rice_ratoon--china-ratoon-area-series`** (Open): ratoon rice area by province and year (1.0, 1.1 and 1.24 Mha reported).
+  - **Keywords:** ratoon rice planting area China 2020 2022 hectares province.
+  - **Needs:** Finding 6.
+- [ ] **`rice_ratoon--indian-farming-icar`** (Online): the ICAR *Indian Farming* article on ratoon rice.
+  - **Where:** epubs.icar.org.in (IndFarm article 105778).
+  - **Needed for:** the 50-60% labour saving, the 19 of 43 Mha figure and the flood-loss claim (Finding 5).
+- [ ] **`rice_ratoon--grain-quality`** (Open): milling, amylose and protein of ratoon against main-crop grain.
+  - **Needs:** Agronomic data (Composition).
+- [ ] **`rice_ratoon--labour-water-pests`** (Open): man-days, water m³/ha, and pest and weedy-rice carry-over in ratoon systems.
+  - **Needs:** Agronomic data and Hazards (Not sourced).
+
 ### rice_hybrid_seed (2026-12-19)
 
 First research of `rice-hybrid-seed.md`, promoted from PROPOSED after the distinctiveness check passed. The TNAU standard, the Rice Today article, the USDA report and four PMC papers were opened; the Telangana economics, province shares, panicle rot, sprouting and Hainan items were read at search-snippet depth only.

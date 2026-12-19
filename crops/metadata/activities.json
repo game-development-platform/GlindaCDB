@@ -969,9 +969,10 @@
       "description": "After the main grain harvest, cut or leave the stubble, apply nitrogen straight away and re-flood so the same plants make a second crop.",
       "status": "proposed",
       "seenIn": [
-        "rice_tropical_japonica"
+        "rice_tropical_japonica",
+        "rice_ratoon"
       ],
-      "note": "Texas and Louisiana long-grain rice is ratooned: 75-90 lb N/acre (Louisiana) or about 99 kg N/ha (Texas) right after the main harvest, only if the main crop is cut before about 15 August (rice-tropical-japonica.md, Finding 3). Closest accepted ids are harvest_crop (rejected: it ends the planting) and apply_amendment (rejected: omits the stubble and re-flood timing). Labour and timing not sourced."
+      "note": "Texas and Louisiana long-grain rice is ratooned: 75-90 lb N/acre (Louisiana) or about 99 kg N/ha (Texas) right after the main harvest, only if the main crop is cut before about 15 August (rice-tropical-japonica.md, Finding 3). Closest accepted ids are harvest_crop (rejected: it ends the planting) and apply_amendment (rejected: omits the stubble and re-flood timing). Labour and timing not sourced. Also in rice-ratoon.md (Findings 2-4): bud nitrogen about two weeks before, tiller nitrogen within 3 days after the main harvest; stubble height 0-50 cm tested; wheel-rolled stubble righted or dried before harvest."
     },
     {
       "id": "manage_paddy_water",

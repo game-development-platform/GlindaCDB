@@ -134,6 +134,7 @@ section files under [`schema-exceptions/`](schema-exceptions/):
 | 90 | The harvested crop is applied to the body, not eaten | OPEN | interactions-hazards-and-rules |
 | 91 | Grower paid under a company contract with a price and expected yield set before sowing | OPEN | stand-harvest-and-labour |
 | 92 | Time of day of flower opening must match between two parent lines | OPEN | phenology-and-weather |
+| 93 | A second harvest whose size depends on how the first was taken | OPEN | stand-harvest-and-labour |
 
 ## Reviewed during the 2026-11-24 import and judged already covered
 

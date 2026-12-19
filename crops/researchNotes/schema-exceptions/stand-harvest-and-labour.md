@@ -99,6 +99,7 @@ plain name with the cropID, doc and Finding.
     forms no new root); lowbush blueberry (prune year then crop year).
   - `rice_tropical_japonica` (`rice-tropical-japonica.md`, Finding 3 and Harvest stages): the southern US long-grain crop is **ratooned** (about 50-75% of Texas
     acres): a second harvest from the same planting, 5.90-6.53 t/ha in a Texas trial, only possible if the main crop is cut early (Louisiana: before about 15 August) and fed 75-99 kg N/ha straight after.
+  - `rice_ratoon` (`rice-ratoon.md`, Findings 1-3): one planting, two grain harvests: a main crop of about 139 days and a ratoon of about 78 days from stubble regrowth, with bud and tiller nitrogen doses before and within 3 days after the main harvest.
 - **Possible home:** a "Production cycle" line: phases, where each happens, and its length.
 
 ## 32 — Harvests on one plant that compete or exclude each other
@@ -333,6 +334,7 @@ plain name with the cropID, doc and Finding.
     1,600 kg/mu against a double-season year of about 4,030-4,090 kg/mu.
   - `rice_wild_water_bamboo_double_season` (`rice-wild-water-bamboo-double-season.md`, Findings 1, 2, 4 and 7): two calendars under one ecotype (spring planting with an autumn and a summer cut;
     24 November planting with one May-June cut and a late rice); the summer cut is about twice the autumn cut (1,325-1,368 + 2,704-2,719 kg/mu).
+  - `rice_ratoon` (`rice-ratoon.md`, Finding 1): ratoon yield is 0.13-0.67 of the main crop (mean 0.36 tropical, 0.50 non-tropical); the second harvest is an option on the same genetic group, not an ecotype.
 - **Possible home:** an "Ecotype / harvest-count" line beside "Harvest pattern" (ecotype, harvests per cycle, season, rotation partner).
 
 ## 81 — One name for both a season and a genetic group
@@ -370,3 +372,11 @@ plain name with the cropID, doc and Finding.
   - `rice_hybrid_seed` (`rice-hybrid-seed.md`, Finding 6): Telangana tiers (company, organizer, grower); organizer commission USD 0.04-0.09/kg; advance USD 116-155/ha;
     150-300 farmers per organizer; payment in 45-90 days; one study puts 53.64% of gains with companies and 10.26% with growers (snippet depth).
 - **Possible home:** a "Contract structure" block under "Labor" or "Markets": tiers, price basis, advance, payment delay, shortfall rule, and the grower's share of costs and gains.
+
+## 93 — A second harvest whose size depends on how the first was taken
+
+- **Status:** OPEN (logged 2026-12-19).
+- **What doesn't fit:** "Harvest pattern" and "Yield" treat each harvest as independent. In ratoon rice the **second** crop depends on the method and timing of the **first**: stubble height (zero to 50 cm tested; effect mixed), how early the main crop is cut (3.5 days shorter ratoon per 10 days earlier), nitrogen within 3 days, and wheel rolling by a combine (3.8-20.1% loss).
+- **Seen in:**
+  - `rice_ratoon` (`rice-ratoon.md`, Findings 2-4): the yield, duration and calendar of the second crop are functions of the first harvest's height, date and machine.
+- **Possible home:** a "Dependent harvest" block under "Harvest stages / windows": the first harvest's controls and the second harvest's response to each.
